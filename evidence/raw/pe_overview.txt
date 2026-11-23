@@ -1,0 +1,611 @@
+G:\REA\Hard Disk Sentinel\REA_HDSentinel_Report\evidence\scripts\pe_overview.py:39: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.fromtimestamp(timestamp, datetime.UTC).
+  w(f"TimeDateStamp   : 0x{ts:08x} = {datetime.datetime.utcfromtimestamp(ts)} UTC")
+==============================================================================
+FILE / HASHES
+==============================================================================
+path            : HDSentinel.exe
+size            : 5535824 bytes
+md5             : ae34ee2e05f3451c723eef185797abb1
+sha1            : 50cb2f077f4acb4a09ed0423744606df3fe4edaa
+sha256          : 6cd06467cb38f9f116ba1425af8acfd4fe3bdc15009c587827915f4bbaf047aa
+
+==============================================================================
+COFF / OPTIONAL HEADER
+==============================================================================
+machine         : 0x14c (i386)
+numberOfSections: 8
+TimeDateStamp   : 0x2a425e19 = 1992-06-19 22:22:17 UTC
+characteristics : 0x818e
+   flag         : EXECUTABLE_IMAGE
+   flag         : LINE_NUMS_STRIPPED
+   flag         : LOCAL_SYMS_STRIPPED
+   flag         : 32BIT_MACHINE
+Magic           : 0x10b (PE32)
+linker version : 2.25
+AddressOfEntryPoint : 0x003d8b04  (RVA)
+ImageBase       : 0x400000
+SectionAlignment: 0x1000  FileAlignment: 0x200
+SizeOfImage     : 0x10ca000  SizeOfHeaders: 0x400
+CheckSum        : 0x0054d057 (computed 0x0054d057)
+Subsystem       : 2 (IMAGE_SUBSYSTEM_WINDOWS_GUI)
+OS version      : 4.0
+Subsystem ver   : 4.0
+DllCharacteristics: 0x0000
+Stack reserve   : 0x4000000  commit 0x4000
+Heap reserve    : 0x100000  commit 0x1000
+LoaderFlags     : 0x0
+NumberOfRvaAndSizes: 16
+
+==============================================================================
+SECTIONS
+==============================================================================
+name           vaddr       vsize    rawptr   rawsize       chars  entropy  md5
+CODE      0x00001000     40335000x00000400   40335360x60000020    6.473  f7ba29548eb3eab0
+           flags: CODE,MEM_EXECUTE,MEM_READ
+DATA      0x003da000       518920x003d9000     522240xc0000040    5.063  d186592a94a4102e
+           flags: INIT_DATA,MEM_READ,MEM_WRITE
+BSS       0x003e7000    120591170x003e5c00         00xc0000000    0.000  d41d8cd98f00b204
+           flags: MEM_READ,MEM_WRITE
+.idata    0x00f68000       163320x003e5c00     163840xc0000040    5.074  67efcf50340b60a3
+           flags: INIT_DATA,MEM_READ,MEM_WRITE
+.tls      0x00f6c000          160x003e9c00         00xc0000000    0.000  d41d8cd98f00b204
+           flags: MEM_READ,MEM_WRITE
+.rdata    0x00f6d000          240x003e9c00       5120x50000040    0.259  b21619d3262fbc82
+           flags: INIT_DATA,MEM_SHARED,MEM_READ
+.reloc    0x00f6e000      2180040x003e9e00    2181120x50000040    6.766  2b5892cd28919e41
+           flags: INIT_DATA,MEM_SHARED,MEM_READ
+.rsrc     0x00fa4000     12011520x0041f200   12011520x50000040    5.983  2e54a6f46dfd172d
+           flags: INIT_DATA,MEM_SHARED,MEM_READ
+
+overlay (after last section): 12880 bytes at file offset 0x544600
+
+==============================================================================
+IMPORTS
+==============================================================================
+total imported DLLs: 18  total imported functions: 702
+
+  [advapi32.dll]  (12 functions)
+    CloseServiceHandle ControlService CreateServiceA DeleteService OpenSCManagerA OpenServiceA 
+    QueryServiceConfigA QueryServiceStatus RegisterServiceCtrlHandlerA SetServiceStatus StartServiceA 
+    StartServiceCtrlDispatcherA 
+
+  [comctl32.dll]  (25 functions)
+    ImageList_Add ImageList_BeginDrag ImageList_Create ImageList_Destroy ImageList_DragEnter 
+    ImageList_DragLeave ImageList_DragMove ImageList_DragShowNolock ImageList_Draw ImageList_DrawEx 
+    ImageList_EndDrag ImageList_GetBkColor ImageList_GetDragImage ImageList_GetIcon ImageList_GetIconSize 
+    ImageList_GetImageCount ImageList_Read ImageList_Remove ImageList_Replace ImageList_ReplaceIcon 
+    ImageList_SetBkColor ImageList_SetDragCursorImage ImageList_SetIconSize ImageList_Write InitCommonControls 
+
+  [comdlg32.dll]  (4 functions)
+    ChooseColorA ChooseFontA GetOpenFileNameA GetSaveFileNameA 
+
+  [gdi32.dll]  (113 functions)
+    Arc BeginPath BitBlt CloseEnhMetaFile CombineRgn CopyEnhMetaFileA CreateBitmap CreateBrushIndirect 
+    CreateCompatibleBitmap CreateCompatibleDC CreateDCA CreateDIBitmap CreateDIBSection CreateEnhMetaFileA 
+    CreateFontIndirectA CreateHalftonePalette CreateICA CreatePalette CreatePatternBrush CreatePen 
+    CreatePenIndirect CreatePolygonRgn CreateRectRgn CreateRectRgnIndirect CreateSolidBrush DeleteDC 
+    DeleteEnhMetaFile DeleteObject Ellipse EndDoc EndPage EndPath ExcludeClipRect ExtCreatePen 
+    ExtSelectClipRgn ExtTextOutA ExtTextOutW GdiFlush GetBitmapBits GetBkColor GetBkMode GetBrushOrgEx 
+    GetClipBox GetCurrentObject GetCurrentPositionEx GetDCOrgEx GetDeviceCaps GetDIBColorTable GetDIBits 
+    GetEnhMetaFileBits GetEnhMetaFileDescriptionA GetEnhMetaFileHeader GetEnhMetaFilePaletteEntries GetMapMode 
+    GetObjectA GetPaletteEntries GetPixel GetRgnBox GetStockObject GetSystemPaletteEntries GetTextAlign 
+    GetTextColor GetTextExtentPoint32A GetTextExtentPoint32W GetTextExtentPointA GetTextMetricsA 
+    GetWindowOrgEx GetWinMetaFileBits IntersectClipRect LineTo LPtoDP MaskBlt MoveToEx OffsetRgn PatBlt Pie 
+    PlayEnhMetaFile Polygon Polyline PolyPolyline RealizePalette Rectangle RectVisible RestoreDC RoundRect 
+    SaveDC SelectClipRgn SelectObject SelectPalette SetAbortProc SetBkColor SetBkMode SetBrushOrgEx 
+    SetDIBColorTable SetEnhMetaFileBits SetMapMode SetPixel SetROP2 SetStretchBltMode SetTextAlign 
+    SetTextColor SetViewportExtEx SetViewportOrgEx SetWindowExtEx SetWindowOrgEx SetWinMetaFileBits StartDocA 
+    StartPage StretchBlt StretchDIBits StrokePath TextOutA UnrealizeObject 
+
+  [GDI32.DLL]  (1 functions)
+    GetRandomRgn 
+
+  [icmp.dll]  (3 functions)
+    IcmpCloseHandle IcmpCreateFile IcmpSendEcho 
+
+  [kernel32.dll]  (1 functions)
+    MulDiv 
+
+  [mpr.dll]  (4 functions)
+    WNetAddConnection2A WNetCloseEnum WNetEnumResourceA WNetOpenEnumA 
+
+  [netapi32.dll]  (1 functions)
+    Netbios 
+
+  [ole32.dll]  (25 functions)
+    CoCreateGuid CoCreateInstance CoGetClassObject CoInitialize CoInitializeEx CoInitializeSecurity 
+    CoTaskMemAlloc CoTaskMemFree CoUninitialize CreateDataAdviseHolder CreateStreamOnHGlobal DoDragDrop 
+    IsAccelerator IsEqualGUID OleDraw OleGetClipboard OleInitialize OleSetClipboard OleSetMenuDescriptor 
+    OleUninitialize ProgIDFromCLSID RegisterDragDrop ReleaseStgMedium RevokeDragDrop StringFromCLSID 
+
+  [oleaut32.dll]  (5 functions)
+    GetActiveObject GetErrorInfo SysFreeString VariantClear VariantInit 
+
+  [shell32.dll]  (6 functions)
+    SHBrowseForFolderA SHChangeNotify SHGetDesktopFolder SHGetMalloc SHGetPathFromIDListA 
+    SHGetSpecialFolderLocation 
+
+  [user32.dll]  (212 functions)
+    ActivateKeyboardLayout AdjustWindowRectEx BeginDeferWindowPos BeginPaint CallNextHookEx CallWindowProcA 
+    CharLowerA CharLowerBuffA CharNextA CharToOemA CharUpperBuffA CheckMenuItem ChildWindowFromPoint 
+    ClientToScreen CloseClipboard CloseDesktop CloseWindowStation CopyImage CreateIcon CreateMenu 
+    CreatePopupMenu CreateWindowExA DeferWindowPos DefFrameProcA DefMDIChildProcA DefWindowProcA DeleteMenu 
+    DestroyCursor DestroyIcon DestroyMenu DestroyWindow DispatchMessageA DrawEdge DrawFocusRect 
+    DrawFrameControl DrawIcon DrawIconEx DrawMenuBar DrawTextA DrawTextExA DrawTextW EmptyClipboard 
+    EnableMenuItem EnableScrollBar EnableWindow EndDeferWindowPos EndPaint EnumClipboardFormats 
+    EnumThreadWindows EnumWindows EqualRect ExitWindowsEx FillRect FindWindowA FrameRect GetActiveWindow 
+    GetCapture GetCaretPos GetClassInfoA GetClassNameA GetClientRect GetClipboardData GetClipboardFormatNameA 
+    GetCursor GetCursorPos GetDC GetDCEx GetDesktopWindow GetDlgItem GetDoubleClickTime GetFocus 
+    GetForegroundWindow GetIconInfo GetKeyboardLayout GetKeyboardLayoutList GetKeyboardState GetKeyNameTextA 
+    GetKeyState GetLastActivePopup GetMenu GetMenuItemCount GetMenuItemID GetMenuItemInfoA GetMenuItemRect 
+    GetMenuState GetMenuStringA GetMessageA GetMessagePos GetMessageTime GetParent GetProcessWindowStation 
+    GetPropA GetScrollInfo GetScrollPos GetScrollRange GetSubMenu GetSysColor GetSysColorBrush GetSystemMenu 
+    GetSystemMetrics GetThreadDesktop GetTopWindow GetUpdateRect GetWindow GetWindowDC GetWindowLongA 
+    GetWindowPlacement GetWindowRect GetWindowRgn GetWindowTextA GetWindowThreadProcessId InflateRect 
+    InsertMenuA InsertMenuItemA IntersectRect InvalidateRect IsCharAlphaA IsCharAlphaNumericA IsChild 
+    IsDialogMessageA IsIconic IsRectEmpty IsWindow IsWindowEnabled IsWindowVisible IsZoomed keybd_event 
+    KillTimer LoadBitmapA LoadCursorA LoadIconA LoadImageA LoadKeyboardLayoutA LoadStringA LockWindowUpdate 
+    MapVirtualKeyA MapWindowPoints MessageBeep MessageBoxA mouse_event MsgWaitForMultipleObjects OemToCharA 
+    OffsetRect OpenClipboard OpenDesktopA OpenWindowStationA PeekMessageA PostMessageA PostQuitMessage 
+    PostThreadMessageA PtInRect RedrawWindow RegisterClassA RegisterClipboardFormatA RegisterHotKey 
+    RegisterWindowMessageA ReleaseCapture ReleaseDC RemoveMenu RemovePropA ScreenToClient ScrollDC 
+    ScrollWindow ScrollWindowEx SendDlgItemMessageA SendMessageA SendMessageTimeoutA SetActiveWindow 
+    SetCapture SetClassLongA SetClipboardData SetCursor SetFocus SetForegroundWindow SetKeyboardState SetMenu 
+    SetMenuItemInfoA SetParent SetProcessWindowStation SetPropA SetRect SetScrollInfo SetScrollPos 
+    SetScrollRange SetThreadDesktop SetTimer SetWindowLongA SetWindowPlacement SetWindowPos SetWindowRgn 
+    SetWindowsHookExA SetWindowTextA ShowCursor ShowOwnedPopups ShowScrollBar ShowWindow SubtractRect 
+    SystemParametersInfoA ToAscii TrackPopupMenu TranslateMDISysAccel TranslateMessage UnhookWindowsHookEx 
+    UnionRect UnregisterClassA UnregisterHotKey UpdateWindow ValidateRect WaitMessage WindowFromDC 
+    WindowFromPoint WinHelpA 
+
+  [version.dll]  (3 functions)
+    GetFileVersionInfoA GetFileVersionInfoSizeA VerQueryValueA 
+
+  [wininet.dll]  (13 functions)
+    HttpOpenRequestA HttpQueryInfoA HttpSendRequestA InternetAutodial InternetAutodialHangup 
+    InternetCloseHandle InternetConnectA InternetGetConnectedState InternetOpenA InternetOpenUrlA 
+    InternetQueryOptionA InternetReadFile InternetSetOptionA 
+
+  [winmm.dll]  (5 functions)
+    mciGetErrorStringA mciSendCommandA timeBeginPeriod timeEndPeriod timeGetTime 
+
+  [winspool.drv]  (4 functions)
+    ClosePrinter DocumentPropertiesA EnumPrintersA OpenPrinterA 
+
+  [wsock32.dll]  (5 functions)
+    gethostbyname gethostname inet_ntoa WSACleanup WSAStartup 
+
+==============================================================================
+DELAY IMPORTS
+==============================================================================
+  (none)
+
+==============================================================================
+EXPORTS
+==============================================================================
+  (no export directory)
+
+==============================================================================
+RESOURCES
+==============================================================================
+  resource types: {None: 3, 'CURSOR': 1, 'BITMAP': 1, 'ICON': 1, 'DIALOG': 1, 'STRING': 1, 'RCDATA': 1, 'GROUP_CURSOR': 1, 'GROUP_ICON': 1, 'VERSION': 1, 'MANIFEST': 1}
+
+  [JPG]
+    [HDDLIGHT]
+      type=1038 lang=0xe size=3571 RVA=0xfa6ca8
+  [LNG]
+    [EN]
+      type=1038 lang=0xe size=58428 RVA=0xfa7a9c
+  [PNG]
+    [GREEN]
+      type=1038 lang=0xe size=1300 RVA=0xfb5ed8
+    [HDSENTINEL]
+      type=1038 lang=0xe size=6957 RVA=0xfb63ec
+    [RED]
+      type=1038 lang=0xe size=1305 RVA=0xfb7f1c
+    [YELLOW]
+      type=1038 lang=0xe size=1321 RVA=0xfb8438
+  [1]
+    [1]
+      type=0 lang=0x0 size=308 RVA=0xfb8964
+    [2]
+      type=0 lang=0x0 size=308 RVA=0xfb8a98
+    [3]
+      type=0 lang=0x0 size=308 RVA=0xfb8bcc
+    [4]
+      type=0 lang=0x0 size=308 RVA=0xfb8d00
+    [5]
+      type=0 lang=0x0 size=308 RVA=0xfb8e34
+    [6]
+      type=0 lang=0x0 size=308 RVA=0xfb8f68
+    [7]
+      type=0 lang=0x0 size=308 RVA=0xfb909c
+    [8]
+      type=1031 lang=0x7 size=748 RVA=0xfb91d0
+    [9]
+      type=1031 lang=0x7 size=748 RVA=0xfb94bc
+    [10]
+      type=1031 lang=0x7 size=748 RVA=0xfb97a8
+    [11]
+      type=1031 lang=0x7 size=748 RVA=0xfb9a94
+    [12]
+      type=1031 lang=0x7 size=308 RVA=0xfb9d80
+    [13]
+      type=1031 lang=0x7 size=308 RVA=0xfb9eb4
+    [14]
+      type=1031 lang=0x7 size=748 RVA=0xfb9fe8
+    [15]
+      type=1031 lang=0x7 size=748 RVA=0xfba2d4
+    [16]
+      type=1031 lang=0x7 size=748 RVA=0xfba5c0
+    [17]
+      type=1031 lang=0x7 size=748 RVA=0xfba8ac
+    [18]
+      type=1031 lang=0x7 size=748 RVA=0xfbab98
+    [19]
+      type=1031 lang=0x7 size=748 RVA=0xfbae84
+    [20]
+      type=0 lang=0x0 size=308 RVA=0xfbb170
+  [2]
+    [BBABORT]
+      type=0 lang=0x0 size=464 RVA=0xfbb2a4
+    [BBALL]
+      type=0 lang=0x0 size=484 RVA=0xfbb474
+    [BBCANCEL]
+      type=0 lang=0x0 size=464 RVA=0xfbb658
+    [BBCLOSE]
+      type=0 lang=0x0 size=464 RVA=0xfbb828
+    [BBHELP]
+      type=0 lang=0x0 size=464 RVA=0xfbb9f8
+    [BBIGNORE]
+      type=0 lang=0x0 size=464 RVA=0xfbbbc8
+    [BBNO]
+      type=0 lang=0x0 size=464 RVA=0xfbbd98
+    [BBOK]
+      type=0 lang=0x0 size=464 RVA=0xfbbf68
+    [BBRETRY]
+      type=0 lang=0x0 size=464 RVA=0xfbc138
+    [BBYES]
+      type=0 lang=0x0 size=464 RVA=0xfbc308
+    [CDROM]
+      type=0 lang=0x0 size=192 RVA=0xfbc4d8
+    [CLOSEDFOLDER]
+      type=0 lang=0x0 size=224 RVA=0xfbc598
+    [CL_MPBACK]
+      type=0 lang=0x0 size=296 RVA=0xfbc678
+    [CL_MPEJECT]
+      type=0 lang=0x0 size=296 RVA=0xfbc7a0
+    [CL_MPNEXT]
+      type=0 lang=0x0 size=296 RVA=0xfbc8c8
+    [CL_MPPAUSE]
+      type=0 lang=0x0 size=232 RVA=0xfbc9f0
+    [CL_MPPLAY]
+      type=0 lang=0x0 size=296 RVA=0xfbcad8
+    [CL_MPPREV]
+      type=0 lang=0x0 size=296 RVA=0xfbcc00
+    [CL_MPRECORD]
+      type=0 lang=0x0 size=208 RVA=0xfbcd28
+    [CL_MPSTEP]
+      type=0 lang=0x0 size=296 RVA=0xfbcdf8
+    [CL_MPSTOP]
+      type=0 lang=0x0 size=296 RVA=0xfbcf20
+    [CURRENTFOLDER]
+      type=0 lang=0x0 size=224 RVA=0xfbd048
+    [DI_MPBACK]
+      type=0 lang=0x0 size=296 RVA=0xfbd128
+    [DI_MPEJECT]
+      type=0 lang=0x0 size=296 RVA=0xfbd250
+    [DI_MPNEXT]
+      type=0 lang=0x0 size=296 RVA=0xfbd378
+    [DI_MPPAUSE]
+      type=0 lang=0x0 size=232 RVA=0xfbd4a0
+    [DI_MPPLAY]
+      type=0 lang=0x0 size=296 RVA=0xfbd588
+    [DI_MPPREV]
+      type=0 lang=0x0 size=296 RVA=0xfbd6b0
+    [DI_MPRECORD]
+      type=0 lang=0x0 size=208 RVA=0xfbd7d8
+    [DI_MPSTEP]
+      type=0 lang=0x0 size=296 RVA=0xfbd8a8
+    [DI_MPSTOP]
+      type=0 lang=0x0 size=296 RVA=0xfbd9d0
+    [EN_MPBACK]
+      type=0 lang=0x0 size=296 RVA=0xfbdaf8
+    [EN_MPEJECT]
+      type=0 lang=0x0 size=296 RVA=0xfbdc20
+    [EN_MPNEXT]
+      type=0 lang=0x0 size=296 RVA=0xfbdd48
+    [EN_MPPAUSE]
+      type=0 lang=0x0 size=232 RVA=0xfbde70
+    [EN_MPPLAY]
+      type=0 lang=0x0 size=296 RVA=0xfbdf58
+    [EN_MPPREV]
+      type=0 lang=0x0 size=296 RVA=0xfbe080
+    [EN_MPRECORD]
+      type=0 lang=0x0 size=208 RVA=0xfbe1a8
+    [EN_MPSTEP]
+      type=0 lang=0x0 size=296 RVA=0xfbe278
+    [EN_MPSTOP]
+      type=0 lang=0x0 size=296 RVA=0xfbe3a0
+    [EXECUTABLE]
+      type=0 lang=0x0 size=224 RVA=0xfbe4c8
+    [FLOPPY]
+      type=0 lang=0x0 size=192 RVA=0xfbe5a8
+    [HARD]
+      type=0 lang=0x0 size=192 RVA=0xfbe668
+    [KNOWNFILE]
+      type=0 lang=0x0 size=224 RVA=0xfbe728
+    [NETWORK]
+      type=0 lang=0x0 size=192 RVA=0xfbe808
+    [OPENFOLDER]
+      type=0 lang=0x0 size=224 RVA=0xfbe8c8
+    [PREVIEWGLYPH]
+      type=0 lang=0x0 size=232 RVA=0xfbe9a8
+    [RAM]
+      type=0 lang=0x0 size=192 RVA=0xfbea90
+    [SPINDOWN]
+      type=0 lang=0x0 size=152 RVA=0xfbeb50
+    [SPINUP]
+      type=0 lang=0x0 size=152 RVA=0xfbebe8
+    [TXIBUTTON]
+      type=1033 lang=0x9 size=1768 RVA=0xfbec80
+    [UNKNOWNFILE]
+      type=0 lang=0x0 size=224 RVA=0xfbf368
+    [VT_CHECK_DARK]
+      type=0 lang=0x0 size=3304 RVA=0xfbf448
+    [VT_CHECK_LIGHT]
+      type=0 lang=0x0 size=3304 RVA=0xfc0130
+    [VT_FLAT]
+      type=0 lang=0x0 size=3304 RVA=0xfc0e18
+    [VT_MOVEALL]
+      type=0 lang=0x0 size=616 RVA=0xfc1b00
+    [VT_MOVEEW]
+      type=0 lang=0x0 size=616 RVA=0xfc1d68
+    [VT_MOVENS]
+      type=0 lang=0x0 size=616 RVA=0xfc1fd0
+    [VT_TICK_DARK]
+      type=0 lang=0x0 size=3304 RVA=0xfc2238
+    [VT_TICK_LIGHT]
+      type=0 lang=0x0 size=3304 RVA=0xfc2f20
+    [VT_UTILITIES]
+      type=0 lang=0x0 size=3368 RVA=0xfc3c08
+    [VT_XP]
+      type=0 lang=0x0 size=19242 RVA=0xfc4930
+    [VT_XPBUTTONMINUS]
+      type=0 lang=0x0 size=294 RVA=0xfc945c
+    [VT_XPBUTTONPLUS]
+      type=0 lang=0x0 size=294 RVA=0xfc9584
+  [3]
+    [1]
+      type=1038 lang=0xe size=7336 RVA=0xfc96ac
+    [2]
+      type=1038 lang=0xe size=4264 RVA=0xfcb354
+  [5]
+    [DLGTEMPLATE]
+      type=0 lang=0x0 size=82 RVA=0xfcc3fc
+  [6]
+    [4057]
+      type=0 lang=0x0 size=656 RVA=0xfcc450
+    [4058]
+      type=0 lang=0x0 size=472 RVA=0xfcc6e0
+    [4059]
+      type=0 lang=0x0 size=260 RVA=0xfcc8b8
+    [4060]
+      type=0 lang=0x0 size=696 RVA=0xfcc9bc
+    [4061]
+      type=0 lang=0x0 size=1436 RVA=0xfccc74
+    [4062]
+      type=0 lang=0x0 size=920 RVA=0xfcd210
+    [4063]
+      type=0 lang=0x0 size=560 RVA=0xfcd5a8
+    [4064]
+      type=0 lang=0x0 size=968 RVA=0xfcd7d8
+    [4065]
+      type=0 lang=0x0 size=1016 RVA=0xfcdba0
+    [4066]
+      type=0 lang=0x0 size=496 RVA=0xfcdf98
+    [4067]
+      type=0 lang=0x0 size=680 RVA=0xfce188
+    [4068]
+      type=0 lang=0x0 size=1208 RVA=0xfce430
+    [4069]
+      type=0 lang=0x0 size=960 RVA=0xfce8e8
+    [4070]
+      type=0 lang=0x0 size=1068 RVA=0xfceca8
+    [4071]
+      type=0 lang=0x0 size=1044 RVA=0xfcf0d4
+    [4072]
+      type=0 lang=0x0 size=888 RVA=0xfcf4e8
+    [4073]
+      type=0 lang=0x0 size=948 RVA=0xfcf860
+    [4074]
+      type=0 lang=0x0 size=744 RVA=0xfcfc14
+    [4075]
+      type=0 lang=0x0 size=660 RVA=0xfcfefc
+    [4076]
+      type=0 lang=0x0 size=1208 RVA=0xfd0190
+    [4077]
+      type=0 lang=0x0 size=536 RVA=0xfd0648
+    [4078]
+      type=0 lang=0x0 size=456 RVA=0xfd0860
+    [4079]
+      type=0 lang=0x0 size=232 RVA=0xfd0a28
+    [4080]
+      type=0 lang=0x0 size=1044 RVA=0xfd0b10
+    [4081]
+      type=0 lang=0x0 size=672 RVA=0xfd0f24
+    [4082]
+      type=0 lang=0x0 size=232 RVA=0xfd11c4
+    [4083]
+      type=0 lang=0x0 size=248 RVA=0xfd12ac
+    [4084]
+      type=0 lang=0x0 size=424 RVA=0xfd13a4
+    [4085]
+      type=0 lang=0x0 size=916 RVA=0xfd154c
+    [4086]
+      type=0 lang=0x0 size=1068 RVA=0xfd18e0
+    [4087]
+      type=0 lang=0x0 size=992 RVA=0xfd1d0c
+    [4088]
+      type=0 lang=0x0 size=920 RVA=0xfd20ec
+    [4089]
+      type=0 lang=0x0 size=976 RVA=0xfd2484
+    [4090]
+      type=0 lang=0x0 size=884 RVA=0xfd2854
+    [4091]
+      type=0 lang=0x0 size=224 RVA=0xfd2bc8
+    [4092]
+      type=0 lang=0x0 size=188 RVA=0xfd2ca8
+    [4093]
+      type=0 lang=0x0 size=872 RVA=0xfd2d64
+    [4094]
+      type=0 lang=0x0 size=1028 RVA=0xfd30cc
+    [4095]
+      type=0 lang=0x0 size=780 RVA=0xfd34d0
+    [4096]
+      type=0 lang=0x0 size=804 RVA=0xfd37dc
+  [10]
+    [DVCLAL]
+      type=0 lang=0x0 size=16 RVA=0xfd3b00
+    [PACKAGEINFO]
+      type=0 lang=0x0 size=4512 RVA=0xfd3b10
+    [TFORM1]
+      type=0 lang=0x0 size=131852 RVA=0xfd4cb0
+    [TFORM2]
+      type=0 lang=0x0 size=173241 RVA=0xff4fbc
+    [TFORM3]
+      type=0 lang=0x0 size=248107 RVA=0x101f478
+    [TFORM5]
+      type=0 lang=0x0 size=80691 RVA=0x105bda4
+    [TFORM6]
+      type=0 lang=0x0 size=31201 RVA=0x106f8d8
+    [TFORM7]
+      type=0 lang=0x0 size=9146 RVA=0x10772bc
+    [TFORMADDREG]
+      type=0 lang=0x0 size=8828 RVA=0x1079678
+    [TFORMALARMDISPLAY]
+      type=0 lang=0x0 size=4725 RVA=0x107b8f4
+    [TFORMCUSTOMTEMP]
+      type=0 lang=0x0 size=107945 RVA=0x107cb6c
+    [TFORMDATEDIALOG]
+      type=0 lang=0x0 size=8365 RVA=0x1097118
+    [TFORMDEVICETYPE]
+      type=0 lang=0x0 size=21279 RVA=0x10991c8
+    [TFORMDISKTEST]
+      type=0 lang=0x0 size=10608 RVA=0x109e4e8
+    [TFORMDRIVEEVENTS]
+      type=0 lang=0x0 size=11041 RVA=0x10a0e58
+    [TFORMDRIVESELECT]
+      type=0 lang=0x0 size=25887 RVA=0x10a397c
+    [TFORMEVALUATIONNOTICE]
+      type=0 lang=0x0 size=24202 RVA=0x10a9e9c
+    [TFORMHINTWINDOW]
+      type=0 lang=0x0 size=17520 RVA=0x10afd28
+    [TFORMNAS]
+      type=0 lang=0x0 size=42699 RVA=0x10b4198
+    [TFORMPROGRESS]
+      type=0 lang=0x0 size=803 RVA=0x10be864
+    [TFORMPROTECTCONFIG]
+      type=0 lang=0x0 size=9032 RVA=0x10beb88
+    [TFORMSEEKTEST]
+      type=0 lang=0x0 size=13135 RVA=0x10c0ed0
+    [TFORMSENDRAWREPORT]
+      type=0 lang=0x0 size=9211 RVA=0x10c4220
+    [TFORMSERVICESTART]
+      type=0 lang=0x0 size=393 RVA=0x10c661c
+    [TFORMTEXTINFO]
+      type=0 lang=0x0 size=8680 RVA=0x10c67a8
+  [12]
+    [TEE_CURSOR_HAND]
+      type=0 lang=0x0 size=20 RVA=0x10c8990
+    [VT_HEADERSPLIT]
+      type=0 lang=0x0 size=20 RVA=0x10c89a4
+    [VT_MOVEALL]
+      type=0 lang=0x0 size=20 RVA=0x10c89b8
+    [VT_MOVEE]
+      type=0 lang=0x0 size=20 RVA=0x10c89cc
+    [VT_MOVEEW]
+      type=0 lang=0x0 size=20 RVA=0x10c89e0
+    [VT_MOVEN]
+      type=0 lang=0x0 size=20 RVA=0x10c89f4
+    [VT_MOVENE]
+      type=0 lang=0x0 size=20 RVA=0x10c8a08
+    [VT_MOVENS]
+      type=0 lang=0x0 size=20 RVA=0x10c8a1c
+    [VT_MOVENW]
+      type=0 lang=0x0 size=20 RVA=0x10c8a30
+    [VT_MOVES]
+      type=0 lang=0x0 size=20 RVA=0x10c8a44
+    [VT_MOVESE]
+      type=0 lang=0x0 size=20 RVA=0x10c8a58
+    [VT_MOVESW]
+      type=0 lang=0x0 size=20 RVA=0x10c8a6c
+    [VT_MOVEW]
+      type=0 lang=0x0 size=20 RVA=0x10c8a80
+    [32761]
+      type=0 lang=0x0 size=20 RVA=0x10c8a94
+    [32762]
+      type=0 lang=0x0 size=20 RVA=0x10c8aa8
+    [32763]
+      type=0 lang=0x0 size=20 RVA=0x10c8abc
+    [32764]
+      type=0 lang=0x0 size=20 RVA=0x10c8ad0
+    [32765]
+      type=0 lang=0x0 size=20 RVA=0x10c8ae4
+    [32766]
+      type=0 lang=0x0 size=20 RVA=0x10c8af8
+    [32767]
+      type=0 lang=0x0 size=20 RVA=0x10c8b0c
+  [14]
+    [MAINICON]
+      type=1038 lang=0xe size=20 RVA=0x10c8b20
+    [2]
+      type=1038 lang=0xe size=20 RVA=0x10c8b34
+  [16]
+    [1]
+      type=1033 lang=0x9 size=844 RVA=0x10c8b48
+  [24]
+    [1]
+      type=1038 lang=0xe size=1124 RVA=0x10c8e94
+
+==============================================================================
+VERSION INFO
+==============================================================================
+  CompanyName             : H.D.S. Hungary
+  FileDescription         : Hard Disk Sentinel
+  FileVersion             : 5.30.0.0
+  InternalName            : HDSentinel
+  LegalCopyright          : Copyright © H.D.S. Hungary
+  LegalTrademarks         : Copyright © H.D.S. Hungary
+  OriginalFilename        : HDSentinel.exe
+  ProductName             : Hard Disk Sentinel
+  ProductVersion          : 5
+  (none / error 'Structure' object has no attribute 'Key')
+
+==============================================================================
+MANIFEST / HTML RESOURCES
+==============================================================================
+
+==============================================================================
+DEBUG DIRECTORY
+==============================================================================
+  (none)
+
+==============================================================================
+TLS / LOAD CONFIG / BOUND IMPORTS / SECURITY
+==============================================================================
+  TLS: StartAddressOfRawData=0x136c000 EndAddressOfRawData=0x136c010 AddressOfIndex=0x7da0f8 AddressOfCallBacks=0x136d010 SizeOfZeroFill=0
+  LOAD_CONFIG: (none)
+  BOUND_IMPORTS: (none)
+  Authenticode: present (size=12880, offset=0x544600)
+  IMAGE_DIRECTORY_ENTRY_COM_DESCRIPTOR: size=0
+
+==============================================================================
+RICH HEADER
+==============================================================================
+  (no rich header - non-MSVC toolchain or stripped)
+
+==============================================================================
+OBJECTS: entry point disassembly context (raw bytes)
+==============================================================================
+  file offset 0x3d7f04: 558becb93a0000006a006a004975f951535657b88c807d00e87feec2ff33c0556847977d0064ff30648920e858f3ffffe843f2ffffa11c5e7e00c60000a11c5e

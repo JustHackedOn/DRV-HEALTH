@@ -1,0 +1,17 @@
+[package]
+name = "hds-probe"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+description = "Probe trait, replay backend and snapshot assembly for hds-rs"
+
+[dependencies]
+hds-core = { path = "../hds-core" }
+hds-smart = { path = "../hds-smart" }
+hds-capture = { path = "../hds-capture" }
+serde.workspace = true
+thiserror.workspace = true
+
+[lints]
+workspace = true

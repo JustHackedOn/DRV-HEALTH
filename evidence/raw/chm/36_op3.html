@@ -1,0 +1,41 @@
+<html>
+<head>
+<link rel="stylesheet" href="default.css" type="text/css">
+<title>Configuration: Operations, Panic backup</title>
+</head>
+<body bgcolor=white link=black vlink=black alink=black text=black TOPMARGIN=0 MARGINWIDTH=0 MARGINHEIGHT=0 LEFTMARGIN=0 RIGHTMARGIN=0>
+<TABLE border=0 width=100% cellspacing=0 cellpadding=0><tr><td valign=top><table border=0 cellspacing=0 cellpadding=0><tr><td class=box>
+
+<font size=5><p align=left>Configuration: Operations, Panic backup</font></p>
+
+<p><b>These functions are available only in the PROFESSIONAL version.</b></p>
+
+<center><img src=img_29_op3.jpg ALT="Panic backup: start project on problem"></center><br>
+
+<p>It is possible to connect project execution to different events like on the <a href=35_op2.html>schedule page</a>. For example, if the health value of any hard disk is too low or the temperature is too high a project can be executed. The user needs to enable the different problem types when a project should be started on the <a href=25_c_alert.html>Alerts</a> page.</p>
+
+<p>It is possible to specify a general project list. All projects on this list will be executed if any hard disk have a problem (and "panic backup" is enabled for the corresponding problem on the <a href=25_c_alert.html>Alerts</a> page). Moreover, the user may create different project list for each hard disk installed. This way it is possible to specify that the data should be archived from the first hard disk to the second regularly and in case the first hard disk have a low health value; and if there is a problem with the second hard disk, the data should be copied to an external disk or to a remote server.</p>
+
+<p>From the box next to <b>Disk</b> it is possible to select the corresponding disk or to select the general project list (by selecting the "any hard disk" option).</p>
+
+<p>The red X under the <b>Delete</b> can be used to remove the corresponding project from the list. Of course, the project itself will not be deleted, it can be selected again any time later to add into a project list. Then (from left to right) the <b>project number</b> is displayed. This is important only if the user wants to create a project chain (execute projects sequentially, one after one).</p>
+
+<p>Under the <b>Project</b>, the name of the project is displayed. The user may select the project to be executed from the list of <a href=33_op1.html>previously created projects</a>.</p>
+
+<p>In the <b>Start</b> column it is possible to set when the project should be executed. The possible options are:</p>
+
+<ul>
+
+<li><p><b>Automatically</b>: start the project immediately when the problem is detected.</p>
+
+<li><p><b>After X</b>: start the project when an other project with number X is completed. Available only if the project list with project number X is saved. <b>Note</b>: if any project in the chain is cancelled by the user or the user refused to start a project when he needed to allow it, all further projects depend on the cancelled one will not be started. It is possible to connect one or more projects to a previously completed project (if the projects have the same "After X" option selected). This way these projects will run simultaneously, just after the other project (with number X) is completed. </p>
+
+</ul>
+
+<p>If the <b>Ask before run</b> option is selected, the project will not be executed automatically. Instead, a confirmation window is displayed with the name and comment of the project and the user must allow the project to start. This way the user may delay the execution of the project (and all projects depending to this one) by not pressing any buttons if the project should be started later. If he cancels the execution, the project and all depending projects will not be started. <b>Note</b>: this option can be disabled only in the registered version. The unregistered version always needs confirmation for the project execution.</p>
+
+<p>By unchecking the <b>Enabled</b> option, the project will be disabled and it will not be started. This way a project can be disabled for a longer time - without removing from the project list. <b>Note</b>: if one or more projects depend on the disabled project, such projects will not be executed also. Hard Disk Sentinel displays a warning about this situation and the user may review the configuration.</p>
+
+<p>Click on the <b>Add new project to the list</b> at the end of the list to add new project to the daily schedule.</p>
+
+<p></p></td></tr></table></html>

@@ -1,0 +1,1 @@
+{"default":{"identifier":"default","description":"Read-only dashboard: core window/event defaults for the main window. The app exposes only its own two commands, and no file-system, shell or dialog plugin permissions are granted.","local":true,"windows":["main"],"permissions":["core:default"]}}

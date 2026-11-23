@@ -1,0 +1,3 @@
+npm notice run npx
+npm notice run rea inspect G:/REA/Hard Disk Sentinel/HDSCtrl.exe --provider ghidra --format json
+exit=0

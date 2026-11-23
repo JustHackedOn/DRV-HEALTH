@@ -1,0 +1,54 @@
+=== environment === 
+desktop-c52j8u6\ransom
+ELEVATED=yes  
+Volume - C: is NOT Dirty
+=== probe === 
+capture written: fixtures\live\win.json
+SK hynix SC311 SATA 256GB  (sata)
+  id        : sk-hynix-sc311-sata-256gb:md8bn12821280bi0f
+  path      : \\.\PhysicalDrive0
+  serial    : MD8BN12821280BI0F
+  firmware  : 70000P10
+  capacity  : 238.5 GiB
+  media     : solid state
+  health    : not computed
+  perf      : 80%
+  temp      : unavailable
+  warning   : [warn] SMART READ DATA failed: legacy (The request could not be performed because of an I/O device error. (os error 1117)), pass-through (ATA status 0x51, error 0x04)
+  warning   : [warn] SMART READ THRESHOLDS failed: ATA status 0x51, error 0x04
+  warning   : [info] No temperature sensor produced a value inside the sanity window.
+  warning   : [info] no temperature source passed the sanity gate
+  warning   : [warn] no health score could be derived; transport class: bus is ATA/SATA, which uses the HDS attribute accumulator
+
+ST500LM021-1KJ152  (sata)
+  id        : st500lm021-1kj152:w62d6f0r
+  path      : \\.\PhysicalDrive1
+  serial    : W62D6F0R
+  firmware  : 0002YXM1
+  capacity  : 465.8 GiB
+  media     : 7200 RPM
+  health    : not computed
+  perf      : 91%
+  temp      : unavailable
+  warning   : [warn] SMART READ DATA failed: legacy (The request could not be performed because of an I/O device error. (os error 1117)), pass-through (ATA status 0x51, error 0x04)
+  warning   : [warn] SMART READ THRESHOLDS failed: ATA status 0x51, error 0x04
+  warning   : [info] No temperature sensor produced a value inside the sanity window.
+  warning   : [info] no temperature source passed the sanity gate
+  warning   : [warn] no health score could be derived; transport class: bus is ATA/SATA, which uses the HDS attribute accumulator
+
+ST4000VX000-2AG166  (sata)
+  id        : st4000vx000-2ag166:zgy8a4b5
+  path      : \\.\PhysicalDrive2
+  serial    : ZGY8A4B5
+  firmware  : CV11
+  capacity  : 3.6 TiB
+  media     : 5980 RPM
+  health    : not computed
+  perf      : 91%
+  temp      : unavailable
+  warning   : [warn] SMART READ DATA failed: legacy (The request could not be performed because of an I/O device error. (os error 1117)), pass-through (ATA status 0x51, error 0x04)
+  warning   : [warn] SMART READ THRESHOLDS failed: ATA status 0x51, error 0x04
+  warning   : [info] No temperature sensor produced a value inside the sanity window.
+  warning   : [info] no temperature source passed the sanity gate
+  warning   : [warn] no health score could be derived; transport class: bus is ATA/SATA, which uses the HDS attribute accumulator
+probe-exit=0 

@@ -1,0 +1,257 @@
+INFO  Using log config file: jar:file:/H:/tools/ghidra_12.1.4_PUBLIC/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml (LoggingInitialization)  
+INFO  Using log file: C:\Users\Ransom\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\application.log (LoggingInitialization)  
+INFO  Loading user preferences: C:\Users\Ransom\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\preferences (Preferences)  
+INFO  Searching for classes... (ClassSearcher)  
+INFO  Class search complete (1621 ms) (ClassSearcher)  
+INFO  Initializing SSL Context (DefaultSSLContextInitializer)  
+INFO  Initializing Random Number Generator... (SecureRandomFactory)  
+INFO  Random Number Generator initialization complete: SHA1PRNG (SecureRandomFactory)  
+INFO  Trust manager disabled, cacerts have not been set (DefaultTrustManagerFactory)  
+INFO  Headless startup complete (4452 ms) (AnalyzeHeadless)  
+INFO  Class searcher loaded 59 extension points (20 false positives) (ClassSearcher)  
+INFO  HEADLESS Script Paths:
+    H:\tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\SystemEmulation\ghidra_scripts
+    H:\tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\DecompilerDependent\ghidra_scripts
+    H:\tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\Decompiler\ghidra_scripts
+    H:\tools\ghidra_12.1.4_PUBLIC\Ghidra\Processors\PIC\ghidra_scripts
+    H:\tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\FileFormats\ghidra_scripts
+    H:\tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\GnuDemangler\ghidra_scripts
+    H:\tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\SwiftDemangler\ghidra_scripts
+    H:\tools\ghidra_12.1.4_PUBLIC\Ghidra\Processors\Atmel\ghidra_scripts
+    H:\tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\BSim\ghidra_scripts
+    H:\tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\FunctionID\ghidra_scripts
+    H:\tools\ghidra_12.1.4_PUBLIC\Ghidra\Processors\JVM\ghidra_scripts
+    H:\tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\Base\ghidra_scripts
+    H:\tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\MicrosoftCodeAnalyzer\ghidra_scripts
+    H:\tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\PDB\ghidra_scripts
+    H:\tools\ghidra_12.1.4_PUBLIC\Ghidra\Processors\DATA\ghidra_scripts
+    H:\tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\WildcardAssembler\ghidra_scripts
+    H:\tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\VersionTracking\ghidra_scripts
+    H:\tools\ghidra_12.1.4_PUBLIC\Ghidra\Processors\8051\ghidra_scripts
+    H:\tools\ghidra_12.1.4_PUBLIC\Ghidra\Debug\Debugger\ghidra_scripts
+    H:\tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\BytePatterns\ghidra_scripts
+    H:\tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\PyGhidra\ghidra_scripts
+    H:\tools\ghidra_12.1.4_PUBLIC\Ghidra\Debug\Debugger-rmi-trace\ghidra_scripts (HeadlessAnalyzer)  
+INFO  HEADLESS: execution starts (HeadlessAnalyzer)  
+INFO  Creating project: G:\REA\Hard Disk Sentinel\REA_HDSentinel_Report\evidence\ghidra\proj\HDS (HeadlessAnalyzer)  
+INFO  Creating project: G:\REA\Hard Disk Sentinel\REA_HDSentinel_Report\evidence\ghidra\proj\HDS (DefaultProject)  
+INFO  REPORT: Processing input files:  (HeadlessAnalyzer)  
+INFO       project: G:\REA\Hard Disk Sentinel\REA_HDSentinel_Report\evidence\ghidra\proj\HDS (HeadlessAnalyzer)  
+INFO  IMPORTING: file:///G:/REA/Hard Disk Sentinel/HDSentinel.exe (HeadlessAnalyzer)  
+INFO  Using Loader: Portable Executable (PE) (ProgramLoader)  
+INFO  Using Language/Compiler: x86:LE:32:default:borlanddelphi (ProgramLoader)  
+INFO  Using Library Search Path: [., C:\WINDOWS\SysWOW64, C:\Program Files\Java\jdk-21.0.12\bin, C:\WINDOWS\Sun\Java\bin, C:\WINDOWS\system32, C:\WINDOWS, C:\Users\Ransom\AppData\Local\Programs\@codebufffreebuff-desktop\resources\git\ucrt64\bin, C:\Users\Ransom\AppData\Local\Programs\@codebufffreebuff-desktop\resources\git\usr\bin, C:\Users\Ransom\bin, C:\Program Files\Common Files\Oracle\Java\javapath, C:\Program Files\coreutils\bin, C:\Program Files (x86)\VMware\VMware Workstation\bin, C:\WINDOWS\System32\Wbem, C:\WINDOWS\System32\WindowsPowerShell\v1.0, C:\WINDOWS\System32\OpenSSH, C:\WINDOWS\AtlasModules, C:\WINDOWS\AtlasModules\Tools, C:\WINDOWS\AtlasModules\Scripts, C:\Program Files\Go\bin, C:\Program Files\dotnet, C:\Program Files\WireGuard, C:\Program Files\CMake\bin, C:\Program Files\Cloudflare\Cloudflare WARP, C:\Program Files\Git\cmd, C:\Program Files\nodejs, C:\Program Files\GitHub CLI, C:\Program Files\Filee\cli, C:\Program Files\PowerShell\7, C:\Users\Ransom\AppData\Local\hermes\bin, C:\Users\Ransom\.cargo\bin, C:\laragon\bin\php\php-8.4.26-Win32-vs17-x64, C:\Users\Ransom\AppData\Local\Programs\Python\Python314\Scripts, C:\Users\Ransom\AppData\Local\Programs\Python\Python314, C:\Users\Ransom\AppData\Local\Microsoft\WindowsApps, C:\Users\Ransom\go\bin, C:\Users\Ransom\AppData\Local\Programs\Microsoft VS Code\bin, C:\Users\Ransom\AppData\Local\Microsoft\WinGet\Links, C:\Users\Ransom\AppData\Local\Programs\Antigravity IDE\bin, C:\Users\Ransom\AppData\Local\Microsoft\WinGet\Packages\PHP.PHP.8.3_Microsoft.Winget.Source_8wekyb3d8bbwe, C:\Users\Ransom\AppData\Local\Microsoft\WinGet\Packages\DenoLand.Deno_Microsoft.Winget.Source_8wekyb3d8bbwe, C:\Users\Ransom\AppData\Local\Microsoft\WinGet\Packages\yt-dlp.FFmpeg_Microsoft.Winget.Source_8wekyb3d8bbwe\ffmpeg-N-126374-g089a48eb36-win64-gpl\bin, C:\Users\Ransom\AppData\Local\Microsoft\WinGet\Packages\yt-dlp.yt-dlp_Microsoft.Winget.Source_8wekyb3d8bbwe, C:\Users\Ransom\AppData\Local\Microsoft\WinGet\Packages\BrechtSanders.WinLibs.POSIX.UCRT_Microsoft.Winget.Source_8wekyb3d8bbwe\mingw64\bin, C:\Users\Ransom\AppData\Roaming\npm, C:\Users\Ransom\AppData\Local\Microsoft\WinGet\Packages\Microsoft.Sysinternals.ProcessMonitor_Microsoft.Winget.Source_8wekyb3d8bbwe, C:\Users\Ransom\AppData\Local\Microsoft\WinGet\Packages\Microsoft.devtunnel_Microsoft.Winget.Source_8wekyb3d8bbwe, C:\Users\Ransom\.dotnet\tools, C:\Users\Ransom\AppData\Local\Android\Sdk\platform-tools, C:\Users\Ransom\.local\bin] (ProgramLoader)  
+INFO  TLS callbacks at 136d010 (TLSDirectory)  
+WARN  Invalid or missing function at 100754dc (ExportDataDirectory)  
+INFO  TLS callbacks at 10003764 (TLSDirectory)  
+INFO  TLS callbacks at 100057cc (TLSDirectory)  
+INFO  TLS callbacks at 10006fe4 (TLSDirectory)  
+WARN  Invalid or missing function at 1008f108 (ExportDataDirectory)  
+INFO  TLS callbacks at 100295f8 (TLSDirectory)  
+WARN  Invalid or missing function at 105f0c6c (ExportDataDirectory)  
+WARN  Invalid or missing function at 100dcd7c (ExportDataDirectory)  
+INFO  TLS callbacks at 100237d0 (TLSDirectory)  
+INFO  TLS callbacks at 10002504 (TLSDirectory)  
+WARN  Invalid or missing function at 10065f64 (ExportDataDirectory)  
+WARN  Invalid or missing function at 52e820e8 (ExportDataDirectory)  
+INFO  Additional info:
+Loading file:///G:/REA/Hard Disk Sentinel/HDSentinel.exe?MD5=ae34ee2e05f3451c723eef185797abb1...
+------------------------------------------------
+
+Searching 46 paths for library ADVAPI32.DLL...
+Loading file:///C:/Windows/SysWOW64/advapi32.dll?MD5=6f319acb447453b1365b3c508cf6b344...
+Using existing exports file: C:\Users\Ransom\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\symbols\win32\advapi32.exports
+Library not saved to project.
+------------------------------------------------
+
+Searching 46 paths for library COMCTL32.DLL...
+Loading file:///C:/Windows/SysWOW64/comctl32.dll?MD5=a19d57953ec5f48772f24bad3b51dcac...
+Using existing exports file: C:\Users\Ransom\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\symbols\win32\comctl32.exports
+Library not saved to project.
+------------------------------------------------
+
+Searching 46 paths for library COMDLG32.DLL...
+Loading file:///C:/Windows/SysWOW64/comdlg32.dll?MD5=f6156899a3e496c9cadc8f803c51776a...
+Using existing exports file: C:\Users\Ransom\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\symbols\win32\comdlg32.exports
+Library not saved to project.
+------------------------------------------------
+
+Searching 46 paths for library GDI32.DLL...
+Loading file:///C:/Windows/SysWOW64/gdi32.dll?MD5=37002dbb23f87dae9ebd7dd7b5051995...
+Using existing exports file: C:\Users\Ransom\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\symbols\win32\gdi32.exports
+Library not saved to project.
+------------------------------------------------
+
+Searching 46 paths for library ICMP.DLL...
+Loading file:///C:/Windows/SysWOW64/icmp.dll?MD5=7a98d2edb2e07bc99d96adc1b1bcbccd...
+Created exports file: C:\Users\Ransom\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\symbols\win32\icmp.exports
+Library not saved to project.
+------------------------------------------------
+
+Searching 46 paths for library KERNEL32.DLL...
+Loading file:///C:/Windows/SysWOW64/kernel32.dll?MD5=770414a520903821a02bbcad3ca69fcc...
+Using existing exports file: C:\Users\Ransom\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\symbols\win32\kernel32.exports
+Library not saved to project.
+------------------------------------------------
+
+Searching 46 paths for library MPR.DLL...
+Loading file:///C:/Windows/SysWOW64/mpr.dll?MD5=a5c1f43a18f6fe5458245c83e1cd2f0d...
+Created exports file: C:\Users\Ransom\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\symbols\win32\mpr.exports
+Library not saved to project.
+------------------------------------------------
+
+Searching 46 paths for library NETAPI32.DLL...
+Loading file:///C:/Windows/SysWOW64/netapi32.dll?MD5=2741997fabdb9f46d921600497a24a8a...
+Using existing exports file: C:\Users\Ransom\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\symbols\win32\netapi32.exports
+Library not saved to project.
+------------------------------------------------
+
+Searching 46 paths for library OLE32.DLL...
+Loading file:///C:/Windows/SysWOW64/ole32.dll?MD5=d1ff0e61ad5f77f5661664728a6b2eaf...
+[ole32.dll]: failed to create WEVTResource at 10139740: Failed to resolve data length for WEVTResource
+Using existing exports file: C:\Users\Ransom\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\symbols\win32\ole32.exports
+Library not saved to project.
+------------------------------------------------
+
+Searching 46 paths for library OLEAUT32.DLL...
+Loading file:///C:/Windows/SysWOW64/oleaut32.dll?MD5=5e87103ae474f375ce2f3dfbf5406104...
+Using existing exports file: C:\Users\Ransom\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\symbols\win32\oleaut32.exports
+Library not saved to project.
+------------------------------------------------
+
+Searching 46 paths for library SHELL32.DLL...
+Loading file:///C:/Windows/SysWOW64/shell32.dll?MD5=61ed45c783402049778830620b45a8ed...
+Using existing exports file: C:\Users\Ransom\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\symbols\win32\shell32.exports
+Library not saved to project.
+------------------------------------------------
+
+Searching 46 paths for library USER32.DLL...
+Loading file:///C:/Windows/SysWOW64/user32.dll?MD5=a87613d5a9420564cc848130252fed2b...
+[user32.dll]: failed to create WEVTResource at 100fba70: Failed to resolve data length for WEVTResource
+Using existing exports file: C:\Users\Ransom\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\symbols\win32\user32.exports
+Library not saved to project.
+------------------------------------------------
+
+Searching 46 paths for library VERSION.DLL...
+Loading file:///C:/Windows/SysWOW64/version.dll?MD5=e540ee5a5c515d5c3005f0cd6d133124...
+Using existing exports file: C:\Users\Ransom\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\symbols\win32\version.exports
+Library not saved to project.
+------------------------------------------------
+
+Searching 46 paths for library WININET.DLL...
+Loading file:///C:/Windows/SysWOW64/wininet.dll?MD5=67910f6a6fbd891adf847af3f3996120...
+Using existing exports file: C:\Users\Ransom\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\symbols\win32\wininet.exports
+Library not saved to project.
+------------------------------------------------
+
+Searching 46 paths for library WINMM.DLL...
+Loading file:///C:/Windows/SysWOW64/winmm.dll?MD5=75d3005314fd1d51e05457c52583792f...
+[winmm.dll]: failed to create WEVTResource at 1002c310: Failed to resolve data length for WEVTResource
+Using existing exports file: C:\Users\Ransom\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\symbols\win32\winmm.exports
+Library not saved to project.
+------------------------------------------------
+
+Searching 46 paths for library WINSPOOL.DRV...
+Loading file:///C:/Windows/SysWOW64/winspool.drv?MD5=0fc8e0f15450b42ae311f73ccdb6686c...
+[winspool.drv]: failed to create WEVTResource at 1006e4b8: Failed to resolve data length for WEVTResource
+Using existing exports file: C:\Users\Ransom\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\symbols\win32\winspool.exports
+Library not saved to project.
+------------------------------------------------
+
+Searching 46 paths for library WSOCK32.DLL...
+Loading file:///C:/Windows/SysWOW64/wsock32.dll?MD5=37f04524570f79e3a206d307af4a0e92...
+Using existing exports file: C:\Users\Ransom\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\symbols\win32\wsock32.exports
+Library not saved to project.
+------------------------------------------------
+
+Applying C:\Users\Ransom\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\symbols\win32\kernel32.exports
+Applying C:\Users\Ransom\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\symbols\win32\user32.exports
+Applying C:\Users\Ransom\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\symbols\win32\advapi32.exports
+Applying C:\Users\Ransom\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\symbols\win32\oleaut32.exports
+Applying cached symbols from MPR.DLL
+Applying C:\Users\Ransom\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\symbols\win32\version.exports
+Applying C:\Users\Ransom\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\symbols\win32\gdi32.exports
+Applying C:\Users\Ransom\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\symbols\win32\ole32.exports
+Applying C:\Users\Ransom\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\symbols\win32\comctl32.exports
+Applying C:\Users\Ransom\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\symbols\win32\winspool.exports
+Applying C:\Users\Ransom\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\symbols\win32\shell32.exports
+Applying C:\Users\Ransom\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\symbols\win32\wininet.exports
+Applying C:\Users\Ransom\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\symbols\win32\comdlg32.exports
+Applying C:\Users\Ransom\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\symbols\win32\netapi32.exports
+Applying C:\Users\Ransom\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\symbols\win32\wsock32.exports
+Applying C:\Users\Ransom\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\symbols\win32\icmp.exports
+Applying C:\Users\Ransom\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\symbols\win32\winmm.exports
+Linking the External Programs of 'HDSentinel.exe' to imported libraries...
+  [KERNEL32.DLL] -> not found in project
+  [USER32.DLL] -> not found in project
+  [ADVAPI32.DLL] -> not found in project
+  [OLEAUT32.DLL] -> not found in project
+  [MPR.DLL] -> not found in project
+  [VERSION.DLL] -> not found in project
+  [GDI32.DLL] -> not found in project
+  [OLE32.DLL] -> not found in project
+  [COMCTL32.DLL] -> not found in project
+  [WINSPOOL.DRV] -> not found in project
+  [SHELL32.DLL] -> not found in project
+  [WININET.DLL] -> not found in project
+  [COMDLG32.DLL] -> not found in project
+  [NETAPI32.DLL] -> not found in project
+  [WSOCK32.DLL] -> not found in project
+  [ICMP.DLL] -> not found in project
+  [WINMM.DLL] -> not found in project
+------------------------------------------------
+
+ (ProgramLoader)  
+INFO  IMPORTING: Loaded 0 additional files (HeadlessAnalyzer)  
+INFO  ANALYZING all memory and code: file:///G:/REA/Hard Disk Sentinel/HDSentinel.exe (HeadlessAnalyzer)  
+WARN  Ignoring leading '_' chars on no-return name '___raise_securityfailure' specified in file: H:\tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\Base\data\PEFunctionsThatDoNotReturn (NoReturnFunctionAnalyzer)  
+WARN  Ignoring leading '_' chars on no-return name '___report_rangecheckfailure' specified in file: H:\tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\Base\data\PEFunctionsThatDoNotReturn (NoReturnFunctionAnalyzer)  
+INFO  Skipping PDB processing: missing PDB information in program metadata (PdbUniversalAnalyzer)  
+INFO  hit non-returning function, restarting decompiler switch analyzer later (DecompilerSwitchAnalyzer)  
+WARN  Decompiling 0040b99e: Unable to read bytes at ram:bbe8c031 (DecompileCallback)  
+WARN  Decompiling 0057f410: Unable to read bytes at ram:baf0458d (DecompileCallback)  
+INFO  hit non-returning function, restarting decompiler switch analyzer later (DecompilerSwitchAnalyzer)  
+WARN  Decompiling 0040bd16: Unable to read bytes at ram:bfe8c031 (DecompileCallback)  
+INFO  Packed database cache: C:\Users\Ransom\AppData\Local\ghidra\packed-db-cache (PackedDatabaseCache)  
+INFO  Applied data type archive: windows_vs12_32 (ApplyDataArchiveAnalyzer)  
+WARN  Decompiling 004a5e08: Unable to read bytes at ram:082444d9 (DecompileCallback)  
+INFO  -----------------------------------------------------
+    ASCII Strings                              1.332 secs
+    Apply Data Archives                        1.937 secs
+    Call Convention ID                         0.006 secs
+    Call-Fixup Installer                       0.594 secs
+    Create Address Tables                      1.414 secs
+    Create Address Tables - One Time           8.217 secs
+    Create Function                            3.542 secs
+    Data Reference                             8.849 secs
+    Decompiler Switch Analysis                20.253 secs
+    Decompiler Switch Analysis - One Time    131.476 secs
+    Demangler GNU                              0.111 secs
+    Demangler Microsoft                        0.061 secs
+    Disassemble                                5.098 secs
+    Disassemble Entry Points                   8.105 secs
+    Embedded Media                             0.113 secs
+    External Entry References                  0.000 secs
+    Function ID                                6.087 secs
+    Function Start Search                      0.283 secs
+    Function Start Search After Code           0.302 secs
+    Non-Returning Functions - Discovered       3.822 secs
+    Non-Returning Functions - Known            0.094 secs
+    PDB Universal                              0.008 secs
+    Reference                                 11.898 secs
+    Scalar Operand References                  8.811 secs
+    Shared Return Calls                        2.183 secs
+    Stack                                     57.657 secs
+    Subroutine References                      6.551 secs
+    Subroutine References - One Time           0.000 secs
+    WindowsResourceReference                   2.398 secs
+    X86 Function Callee Purge                  5.021 secs
+    x86 Constant Reference Analyzer           44.015 secs
+-----------------------------------------------------
+     Total Time   340 secs
+-----------------------------------------------------
+ (AutoAnalysisManager)  
+INFO  REPORT: Analysis succeeded for file: file:///G:/REA/Hard Disk Sentinel/HDSentinel.exe (HeadlessAnalyzer)  
+INFO  /HDSentinel.exe: file created (Ransom) (LocalFileSystem)  
+INFO  REPORT: Save succeeded for: /HDSentinel.exe (HDS:/HDSentinel.exe) (HeadlessAnalyzer)  
+INFO  REPORT: Import succeeded (HeadlessAnalyzer)  

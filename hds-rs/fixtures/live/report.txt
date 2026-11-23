@@ -1,0 +1,4 @@
+DEVICE                     MODEL                      BUS     HEALTH  PERF   TEMP   POWER-ON  VERDICT
+\\.\PhysicalDrive0         SK hynix SC311 SATA 256GB  sata       n/a   80%      -          -  unknown
+\\.\PhysicalDrive1         ST500LM021-1KJ152          sata       n/a   91%      -          -  unknown
+\\.\PhysicalDrive2         ST4000VX000-2AG166         sata       n/a   91%      -          -  unknown

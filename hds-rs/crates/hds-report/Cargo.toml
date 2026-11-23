@@ -1,0 +1,19 @@
+[package]
+name = "hds-report"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+description = "Text and JSON rendering for hds-rs"
+
+[dependencies]
+hds-core = { path = "../hds-core" }
+serde_json.workspace = true
+thiserror.workspace = true
+
+[dev-dependencies]
+hds-capture = { path = "../hds-capture" }
+hds-smart = { path = "../hds-smart" }
+
+[lints]
+workspace = true

@@ -1,0 +1,27 @@
+function count: 9317
+needle 'Temperature' -> 131 occurrence(s)
+OK   000_Temperature_FUN_004f3bac.c
+OK   001_Temperature_FUN_0051c17c.c
+OK   002_Temperature_FUN_00525e1c.c
+OK   003_Temperature_FUN_00547494.c
+OK   004_Temperature_FUN_00548e4c.c
+OK   005_Temperature_FUN_0054bd68.c
+OK   006_Temperature_FUN_00579020.c
+OK   007_Temperature_FUN_0057f410.c
+OK   008_Temperature_FUN_0067e354.c
+OK   009_Temperature_FUN_006805d8.c
+OK   010_Temperature_FUN_00680b84.c
+OK   011_Temperature_FUN_006818c0.c
+OK   012_Temperature_FUN_006825c4.c
+OK   013_Temperature_FUN_00752418.c
+OK   014_Temperature_FUN_00783ef0.c
+OK   015_Temperature_FUN_007c8124.c
+OK   016_Temperature_FUN_0067e544.c
+OK   017_Temperature_FUN_0067e644.c
+needle 'temperature' -> 66 occurrence(s)
+OK   018_temperature_FUN_004ea9c4.c
+OK   019_temperature_FUN_0054bd68.c
+OK   020_temperature_FUN_00553e04.c
+OK   021_temperature_FUN_006805d8.c
+OK   022_temperature_FUN_00680b84.c
+needle 'MaxHealth:' -> 1 occurrence(s)

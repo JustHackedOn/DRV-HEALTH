@@ -1,0 +1,734 @@
+0x00100d7	jjjjj
+0x001020b	jjjjj
+0x00105ee	jjjj
+0x00271b5	jjjj
+0x00289f6	jjjjjj
+0x0032b50	jjjj
+0x00353e7	jjjj
+0x003581f	jjjj
+0x00460e4	jjjj
+0x0046286	jjjj
+0x004634e	jjjj
+0x006273b	Fjjh
+0x0065626	ebutton
+0x0065638	clock
+0x0065644	combobox
+0x0065658	edit
+0x0065664	explorerbar
+0x006567c	header
+0x006568c	listview
+0x00656a0	menu
+0x00656ac	page
+0x00656b8	progress
+0x00656cc	rebar
+0x00656d8	scrollbar
+0x00656ec	spin
+0x00656f8	startpanel
+0x0065710	status
+0x0065728	taskband
+0x006573c	taskbar
+0x006574c	toolbar
+0x006575c	tooltip
+0x006576c	trackbar
+0x0065780	traynotify
+0x0065798	treeview
+0x00657ac	window
+0x006ebc7	jjjjj
+0x0071753	jjjjj
+0x0073468	9-+,
+0x007b405	jjjj
+0x007d3e9	jjjjj
+0x007d503	jjjjj
+0x007dc79	jjjj
+0x007dcd6	jjjj
+0x00851c6	jjjj
+0x008b6bb	jjjj
+0x008e7bb	jjjjj
+0x008f35b	IHITI
+0x0090ccf	jjjj
+0x00926b6	jjjj
+0x00932f2	jjjjj
+0x009407c	jjjjj
+0x00940d5	jjjjj
+0x00950ad	jjjjj
+0x00963e3	jjjj
+0x0096910	jjjj
+0x0096b46	jjjj
+0x0096c1b	jjjj
+0x0098588	jjjjj
+0x00a3767	jjjjjjjj
+0x00a5037	jjjj
+0x00a70c6	jjjh
+0x00a78f7	jjjj
+0x00a799a	jjjj
+0x00a81d0	jjjh
+0x00aaa21	jjjjj
+0x00ab3c3	jjjj
+0x00ab449	jjjj
+0x00c8974	jjjjjj
+0x00c8ed8	  + 
+0x00f0980	jjjj
+0x00f0c30	jjjj
+0x00f0d1c	@jjj
+0x00f0d4c	jjjj
+0x00f1025	jjjj
+0x00f2ac7	jjjjjjj
+0x010cb29	jjjj
+0x011313f	jjjjjjjj
+0x01cc053	jjjj
+0x01e6a9d	jjjjj
+0x01e939b	jjjjjjj
+0x01eb987	jjjjjjj
+0x01f2d3f	jjjjjjjj
+0x0207577	jjjjjjjj
+0x0220270	__CLASS
+0x0220290	Type
+0x022029c	Label
+0x02202a8	Value
+0x022046a	~jjj
+0x02204b3	jjjjjj
+0x0220528	Root\WMI
+0x0220d08	__CLASS
+0x0220d28	ModelID
+0x0220d38	SerialNumber
+0x0220d54	FirmwareRevision
+0x0220d78	Interface
+0x0220d8c	PowerOnTime
+0x0220da4	PowerOnHours
+0x0220dc0	StartStopCount
+0x0220de0	BadSectorCount
+0x0220e00	WeakSectorCount
+0x0220e20	SpinRetryCount
+0x0220e40	CommunicationIssueCount
+0x0220e70	StatusCode
+0x0220e88	TRIMStatus
+0x0220ea0	Report
+0x0220eb0	TemperatureC
+0x0220ecc	Health
+0x0220edc	Performance
+0x0220ef4	LifetimeWriteMB
+0x0220f14	SMART
+0x02214fc	ModelID
+0x022150c	SerialNumber
+0x0221528	FirmwareRevision
+0x022154c	Interface
+0x0221560	PowerOnTime
+0x0221578	PowerOnHours
+0x0221594	StartStopCount
+0x02215b4	BadSectorCount
+0x02215d4	WeakSectorCount
+0x02215f4	SpinRetryCount
+0x0221614	CommunicationIssueCount
+0x0221644	StatusCode
+0x022165c	TRIMStatus
+0x0221674	Report
+0x0221684	TemperatureC
+0x02216a0	Health
+0x02216b0	Performance
+0x02216c8	LifetimeWriteMB
+0x02216e8	SMART
+0x0223f09	jjjj
+0x0224007	jjjj
+0x0224eaa	jjjj
+0x0226ced	jjjj
+0x0226d4d	jjjj
+0x02318d0	jjjj
+0x0261dfb	jjjjjjjj
+0x026f7f1	jjjj
+0x026f85e	jjjj
+0x027989f	jjjj
+0x027a2df	jjjj
+0x02b0ef1	jjjj
+0x02bb211	jjjjj
+0x02cfb2a	jjjj
+0x02d8ed0	Node
+0x02d9afc	Node
+0x02df44b	jjjj
+0x02dfd70	jjjjj
+0x030f3e3	pRqRq
+0x030f3f7	q4qCq
+0x0322adb	jjjjjjj
+0x032d987	jjjjjjj
+0x032daab	jjjjjjj
+0x032eb57	jjjj
+0x035e589	jjjjjj
+0x038fa2b	jjjjjjj
+0x03c485f	jjjjjjjj
+0x03df286	`,`@`P```x`
+0x03dfb4c	%%%%%%%
+0x03e0608	!"#$%&'()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\]^_
+0x03e0688	`abcdefghijklmnopqrstuvwxyz{|}~
+0x0421582	HDDLIGHT
+0x042159a	GREEN
+0x04215a6	HDSENTINEL
+0x04215c4	YELLOW
+0x04215d2	BBABORT
+0x04215e2	BBALL
+0x04215ee	BBCANCEL
+0x0421600	BBCLOSE
+0x0421610	BBHELP
+0x042161e	BBIGNORE
+0x0421630	BBNO
+0x042163a	BBOK
+0x0421644	BBRETRY
+0x0421654	BBYES
+0x0421660	CDROM
+0x042166c	CLOSEDFOLDER
+0x0421686	CL_MPBACK
+0x042169a	CL_MPEJECT
+0x04216b0	CL_MPNEXT
+0x04216c4	CL_MPPAUSE
+0x04216da	CL_MPPLAY
+0x04216ee	CL_MPPREV
+0x0421702	CL_MPRECORD
+0x042171a	CL_MPSTEP
+0x042172e	CL_MPSTOP
+0x0421742	CURRENTFOLDER
+0x042175e	DI_MPBACK
+0x0421772	DI_MPEJECT
+0x0421788	DI_MPNEXT
+0x042179c	DI_MPPAUSE
+0x04217b2	DI_MPPLAY
+0x04217c6	DI_MPPREV
+0x04217da	DI_MPRECORD
+0x04217f2	DI_MPSTEP
+0x0421806	DI_MPSTOP
+0x042181a	EN_MPBACK
+0x042182e	EN_MPEJECT
+0x0421844	EN_MPNEXT
+0x0421858	EN_MPPAUSE
+0x042186e	EN_MPPLAY
+0x0421882	EN_MPPREV
+0x0421896	EN_MPRECORD
+0x04218ae	EN_MPSTEP
+0x04218c2	EN_MPSTOP
+0x04218d6	EXECUTABLE
+0x04218ec	FLOPPY
+0x04218fa	HARD
+0x0421904	KNOWNFILE
+0x0421918	NETWORK
+0x0421928	OPENFOLDER
+0x042193e	PREVIEWGLYPH
+0x0421960	SPINDOWN
+0x0421972	SPINUP
+0x0421980	TXIBUTTON
+0x0421994	UNKNOWNFILE
+0x04219ac	VT_CHECK_DARK
+0x04219c8	VT_CHECK_LIGHT
+0x04219e6	VT_FLAT
+0x04219f6	VT_MOVEALL
+0x0421a0c	VT_MOVEEW
+0x0421a20	VT_MOVENS
+0x0421a34	VT_TICK_DARK
+0x0421a4e	VT_TICK_LIGHT
+0x0421a6a	VT_UTILITIES
+0x0421a84	VT_XP
+0x0421a90	VT_XPBUTTONMINUS
+0x0421ab2	VT_XPBUTTONPLUS
+0x0421ad2	DLGTEMPLATE
+0x0421aea	DVCLAL
+0x0421af8	PACKAGEINFO
+0x0421b10	TFORM1
+0x0421b1e	TFORM2
+0x0421b2c	TFORM3
+0x0421b3a	TFORM5
+0x0421b48	TFORM6
+0x0421b56	TFORM7
+0x0421b64	TFORMADDREG
+0x0421b7c	TFORMALARMDISPLAY
+0x0421ba0	TFORMCUSTOMTEMP
+0x0421bc0	TFORMDATEDIALOG
+0x0421be0	TFORMDEVICETYPE
+0x0421c00	TFORMDISKTEST
+0x0421c1c	TFORMDRIVEEVENTS
+0x0421c3e	TFORMDRIVESELECT
+0x0421c60	TFORMEVALUATIONNOTICE
+0x0421c8c	TFORMHINTWINDOW
+0x0421cac	TFORMNAS
+0x0421cbe	TFORMPROGRESS
+0x0421cda	TFORMPROTECTCONFIG
+0x0421d00	TFORMSEEKTEST
+0x0421d1c	TFORMSENDRAWREPORT
+0x0421d42	TFORMSERVICESTART
+0x0421d66	TFORMTEXTINFO
+0x0421d82	TEE_CURSOR_HAND
+0x0421da2	VT_HEADERSPLIT
+0x0421dc0	VT_MOVEALL
+0x0421dd6	VT_MOVEE
+0x0421de8	VT_MOVEEW
+0x0421dfc	VT_MOVEN
+0x0421e0e	VT_MOVENE
+0x0421e22	VT_MOVENS
+0x0421e36	VT_MOVENW
+0x0421e4a	VT_MOVES
+0x0421e5c	VT_MOVESE
+0x0421e70	VT_MOVESW
+0x0421e84	VT_MOVEW
+0x0421e96	MAINICON
+0x043ef24	333f3
+0x043efb0	f3fff
+0x0447616	MS Sans Serif
+0x0447650	3Unable to load tree structure, the format is wrong.6Unable to load tree structure, the version is unknown.9Unable to load tree structure, not enough data available.6Stream data corrupt. A node's anchor chunk is missing.?Stream data corrupt. Unexpected data after node's end position.
+0x044788a	Clipboard operation failed.
+0x04478e2	Multiply
+0x04478f4	Divide
+0x0447902	High
+0x0447914	Average
+0x0447924	Arial&Pointer size must be greater than zero
+0x044797e	Function Period should be >= 0
+0x04479bc	Other
+0x04479e0	Angle
+0x04479ec	Edit link must not be nil.;Target node cannot be a child node of the node to be moved.
+0x0447ac2	Fast Line
+0x0447ad6	Rotation
+0x0447ae8	Cars
+0x0447af2	Phones
+0x0447b00	Tables
+0x0447b0e	Monitors
+0x0447b20	Lamps
+0x0447b2c	Keyboards
+0x0447b40	Bikes
+0x0447b4c	Chairs
+0x0447b5a	Standard
+0x0447b6c	Functions
+0x0447b8c	Subtract
+0x0447bbc	$Axis Logarithmic Base should be >= 2
+0x0447c08	MaxPointsPerPage must be >= 0+3D effect percent must be between %d and %d+Circular Series dependences are not allowed+Bar Width Percent must be between 1 and 1001Bar Offset Percent must be between -100% and 100%
+0x0447db0	%s of %s
+0x0447dc2	##0.## %
+0x0447dd4	#,##0.###
+0x0447de8	Axis Title
+0x0447dfe	Axis Labels
+0x0447e16	Line
+0x0447e20	Point
+0x0447e2c	Area
+0x0447e3e	Horiz. Bar
+0x0447e74	%License information for %s is invalidPLicense information for %s not found. You cannot use this control in design modeNUnable to retrieve a pointer to a running object registered with OLE for %s/%s/Top Legend Position must be between 0 and 100 %
+0x0448062	First Legend Value must be > 0.Legend Color Width must be between 0 and 100 %%No ParentChart to validate DataSource
+0x044814a	No valid DataSource: %s&FillSampleValues NumValues must be > 0*%s Angle must be between 0 and 359 degrees#DateTime Axis cannot be Logarithmic2Logarithmic Axis Min and Max values should be >= 0*Labels Separation % must be greater than 0
+0x0448322	Axis increment must be >= 0%Axis Minimum Value must be <= Maximum%Axis Maximum Value must be >= Minimum
+0x0448410	*SSL IOHandler is required for this setting8This value can not be set while the client is connected.$SSL is not available on this server.%Start SSL negotiation command failed.
+0x0448570	Invalid Reply String.
+0x044859c	Invalid Reply Class./Could not encode header data using charset "%s"&Cannot change the size of a JPEG image
+0x0448674	JPEG error #%d
+0x0448692	JPEG Image File
+0x04486b2	Warning
+0x04486c2	Error
+0x04486ce	Information
+0x04486e6	Confirm
+0x04486f6	OLE control activation failed*Could not obtain OLE control window handle
+0x04487aa	%s Alert
+0x04487bc	%s Read Alert
+0x04487d8	%s Write Alert
+0x04487f6	Accept Loop
+0x044880e	Accept Error
+0x0448828	Accept Failed
+0x0448844	Accept Exit
+0x044885c	Connect Loop
+0x0448876	Connect Error
+0x0448892	Connect Failed
+0x04488b0	Connect Exit
+0x04488ca	Handshake Start
+0x04488ea	Handshake Done
+0x0448908	Message encoder not found!Unrecognized UUE encoding scheme.
+0x0448980	Unassigned UserPassProvider!
+0x04489da	Error saving attachment.
+0x0448a0c	Attachment %s is blocked.$Error accepting connection with SSL.
+0x0448a8a	Error connecting with SSL.
+0x0448ac0	SetCipher failed.
+0x0448ae4	Error creating SSL context. Could not load root certificate.
+0x0448b5e	Could not load certificate.#Could not load key, check password.
+0x0448bde	Error geting SSL method.%Error setting File Descriptor for SSL!Error binding data to SSL socket.+EOF was observed that violates the protocol
+0x0448cf8	Mode has not been set.
+0x0448d26	Could not load SSL library.
+0x0448d5e	SSL status: "%s"
+0x0448da0	#Request-URI Too Long. 256 Chars max
+0x0448dea	Unsupported Media Type
+0x0448e18	Expectation Failed
+0x0448e3e	Internal Server Error
+0x0448e6a	Not Implemented
+0x0448e8a	Bad Gateway
+0x0448ea2	Service Unavailable
+0x0448eca	Gateway timeout
+0x0448eea	HTTP version not supported
+0x0448f20	Unknown Response Code Header has already been written.
+0x0448f8e	Error in parsing command.!Unsupported authorization scheme.6Cannot change session state when the server is active.DThis authentication method is already registered with class name %s.<TIdMessagePart can not be created.  Use descendant classes. 
+0x044919a	See Other
+0x04491ae	Not Modified
+0x04491c8	Use Proxy
+0x04491dc	Bad Request
+0x04491f4	Unauthorized
+0x044920e	Forbidden
+0x0449222	Not Found
+0x0449236	Method not allowed
+0x044925c	Not Acceptable
+0x044927a	Proxy Authentication Required
+0x04492b6	Request Timeout
+0x04492d6	Conflict
+0x04492e8	Gone
+0x04492f2	Length Required
+0x0449312	Precondition Failed
+0x044933a	Request Entity Too Long
+0x044938a	Mimetype is empty
+0x04493ae	Extension already exits
+0x04493de	Encoding text
+0x04493fa	Encoding attachment
+0x0449422	Unknown Message Part Type.TMessage parts cannot be used in a message which has a ContentTransferEncoding value.
+0x0449502	Continue
+0x044951a	Created
+0x044952a	Accepted
+0x044953c	Non-authoritative Information
+0x0449578	No Content
+0x044958e	Reset Content
+0x04495aa	Partial Content
+0x04495ca	Moved Permanently
+0x04495ee	Moved Temporarily
+0x0449632	Already connected.'Maximum number of line allowed exceeded8The IOHandler already has a different Intercept assigned=The maximum number of threads for this scheduler is exceeded.
+0x0449796	Transparent proxy cannot bind. UDP Not supported by this proxy.$Buffer terminator must be specified.!Buffer start position is invalid.
+0x04498a4	Reply Code is not valid: %s
+0x04498dc	Reply Code already exists: %s+Thread must be specified for the scheduler.!You must have an OnExecute event.7Cannot change the scheduler while the server is Active.
+0x0449a24	You must use proxyOpen'Need SASL mechanisms to login with it!!
+0x0449aa2	Extension is empty
+0x0449aea	Command not supported.
+0x0449b18	Address type not supported."%d: Circular links are not allowed"Not enough data in buffer. (%d/%d)
+0x0449bdc	Too much data in buffer.
+0x0449c0e	File "%s" not found
+0x0449c36	Not Connected
+0x0449c52	Object type not supported.
+0x0449c88	No data to read.
+0x0449caa	Read timed out. Max line read attempts exceeded.
+0x0449d0c	Max line length exceeded.8Set LargeStream to True to send streams greater than 2GB
+0x0449db2	Data is too large for stream
+0x0449dec	Connect timed out.;Cannot call TerminateAndWaitFor on FreeAndTerminate threads
+0x0449eaa	Set Size Exceeded.
+0x0449ed0	End of stream: Class %s at %d)UDP is not support in this SOCKS version.
+0x0449f60	Request rejected or failed.5Request rejected because SOCKS server cannot connect.QRequest rejected because the client program and identd report different user-ids.
+0x044a0a8	Unknown socks error.
+0x044a0d2	Socks server did not respond.$Invalid socks authentication method.%Authentication error to socks server.
+0x044a1a4	General SOCKS server failure."Connection not allowed by ruleset.
+0x044a226	Network unreachable.
+0x044a250	Host unreachable.
+0x044a274	Connection refused.
+0x044a29c	TTL expired.
+0x044a2d6	Directory not empty
+0x044a2fe	Host not found.
+0x044a31e	Stack Class is undefined.
+0x044a352	Stack already created.1Only one TIdAntiFreeze can exist per application.&Cannot change IPVersion when connected$Can not bind in port range (%d - %d)
+0x044a47c	Connection Closed Gracefully.;Could not bind socket. Address and port are already in use.
+0x044a530	Invalid Port Range (%d - %d)
+0x044a56a	%s is not a valid service.
+0x044a5a0	IPv6 unavailable
+0x044a5c2	%s is not a valid IPv6 address:The requested IPVersion / Address family is not supported.
+0x044a676	Not all bytes sent.
+0x044a69e	Package Size Too Big.
+0x044a6ea	Network is down.
+0x044a70c	Network is unreachable. Net dropped connection or reset.!Software caused connection abort.
+0x044a7c2	Connection reset by peer.
+0x044a7f6	No buffer space available.
+0x044a82c	Socket is already connected.
+0x044a866	Socket is not connected..Cannot send or receive after socket is closed.#Too many references, cannot splice.
+0x044a93e	Connection timed out.
+0x044a96a	Connection refused."Too many levels of symbolic links.
+0x044a9d8	File name too long.
+0x044aa00	Host is down.
+0x044aa1c	No route to host.
+0x044aa62	Too many open files.
+0x044aa8c	Operation would block.
+0x044aaba	Operation now in progress.
+0x044aaf0	Operation already in progress.
+0x044ab2e	Socket operation on non-socket.
+0x044ab6e	Destination address required.
+0x044abaa	Message too long.
+0x044abce	Protocol wrong type for socket.
+0x044ac0e	Bad protocol option.
+0x044ac38	Protocol not supported.
+0x044ac68	Socket type not supported."Operation not supported on socket.
+0x044ace4	Protocol family not supported.0Address family not supported by protocol family.
+0x044ad84	Address already in use. Cannot assign requested address.
+0x044ae16	Invalid codepage (%d)4Failed attempting to retrieve time zone information.-Error on call to Winsock2 library function %s&Error on loading Winsock2 library (%s)
+0x044af56	Resolving hostname %s.
+0x044af84	Connecting to %s.
+0x044afa8	Connected.
+0x044afbe	Disconnecting.
+0x044afdc	Disconnected.
+0x044affe	Socket Error # %d
+0x044b02a	Interrupted system call.
+0x044b05c	Bad file number.
+0x044b07e	Access denied.
+0x044b09c	Buffer fault.
+0x044b0b8	Invalid argument.
+0x044b0fc	%Failed to set calendar selected range
+0x044b14a	No help keyword specified.
+0x044b180	OLE error %.8x.Method '%s' not supported by automation object/Variant does not reference an automation object7Dispatch methods do not support more than 64 parameters
+0x044b2cc	DCOM not installed
+0x044b2f2	Invalid stream operation
+0x044b324	Error
+0x044b330	Cannot read file %
+0x044b390	"Failed to retrieve tab at index %d Failed to get object at index %d"Failed to set tab "%s" at index %d Failed to set object at index %d<MultiLine must be True when TabPosition is tpLeft or tpRight
+0x044b51c	Invalid owner
+0x044b538	RichEdit line insertion error
+0x044b574	Failed to Load Stream
+0x044b5a0	Failed to Save StreamE%d is an invalid PageIndex value.  PageIndex must be between 0 and %d=This control requires version 4.70 or greater of COMCTL32.DLL
+0x044b6d4	Date exceeds maximum of %s
+0x044b70a	Date is less than minimum of %s#Failed to set calendar date or time%Failed to set maximum selection range$Failed to set calendar min/max range
+0x044b84a	Inactive Border
+0x044b86a	Inactive Caption
+0x044b88c	Inactive Caption Text
+0x044b8b8	Info Background
+0x044b8d8	Info Text
+0x044b8ec	Menu Background
+0x044b90c	Menu Text
+0x044b920	None
+0x044b92a	Scroll Bar
+0x044b940	3D Dark Shadow
+0x044b95e	3D Light
+0x044b970	Window Background
+0x044b994	Window Frame
+0x044b9ae	Window Text
+0x044b9c6	Failed to clear tab control Failed to delete tab at index %d
+0x044ba62	Sky Blue
+0x044ba74	Cream
+0x044ba80	Medium Gray
+0x044ba98	Active Border
+0x044bab4	Active Caption
+0x044bad2	Application Workspace
+0x044bafe	Background
+0x044bb14	Button Face
+0x044bb2c	Button Highlight
+0x044bb4e	Button Shadow
+0x044bb6a	Button Text
+0x044bb82	Caption Text
+0x044bb9c	Default
+0x044bbac	Gray Text
+0x044bbc0	Highlight Background
+0x044bbea	Highlight Text
+0x044bc2a	Maroon
+0x044bc38	Green
+0x044bc44	Olive
+0x044bc50	Navy
+0x044bc5a	Purple
+0x044bc68	Teal
+0x044bc72	Gray
+0x044bc7c	Silver
+0x044bc92	Lime
+0x044bc9c	Yellow
+0x044bcaa	Blue
+0x044bcb4	Fuchsia
+0x044bcc4	Aqua
+0x044bcce	White
+0x044bcda	Money Green
+0x044bd10	(Service failed in custom message(%d): %s
+0x044bd64	Service installed successfully/Service "%s" failed to install with error: "%s" Service uninstalled successfully1Service "%s" failed to uninstall with error: "%s"
+0x044bea8	Docked control must have a name%Error removing control from dock tree
+0x044bf34	 - Dock zone not found
+0x044bf62	 - Dock zone has no control
+0x044bf9a	Separator#No OnGetItem event handler assigned"Unable to find a Table of Contents
+0x044c03c	No help found for %s#No context-sensitive help installed$No topic-based help system installed
+0x044c0f8	Black
+0x044c126	Invalid clipboard format Clipboard does not support Icons
+0x044c19a	Cannot open clipboard
+0x044c1c6	Text exceeds memo capacity.There is no default printer currently selected/Menu '%s' is already being used by another form
+0x044c2ba	No MCI device open
+0x044c2e0	Unknown error code
+0x044c306	Service failed on %s: %s
+0x044c338	execute
+0x044c348	start
+0x044c354	stop
+0x044c35e	pause
+0x044c36a	continue
+0x044c37c	interrogate
+0x044c394	shutdown
+0x044c3c6	Enter
+0x044c3d2	Space
+0x044c3de	PgUp
+0x044c3e8	PgDn
+0x044c3fa	Home
+0x044c404	Left
+0x044c414	Right
+0x044c420	Down
+0x044c43a	Shift+
+0x044c448	Ctrl+
+0x044c454	Alt+
+0x044c45e	Unable to insert a line
+0x044c4ae	Information
+0x044c4c6	Confirm
+0x044c4d6	&Yes
+0x044c4ee	Cancel
+0x044c4fc	&Help
+0x044c508	&Abort
+0x044c516	&Retry
+0x044c524	&Ignore
+0x044c534	&All
+0x044c53e	N&o to All
+0x044c554	Yes to &All
+0x044c56c	BkSp
+0x044c5ae	&Help
+0x044c5ba	&Close
+0x044c5c8	&Ignore
+0x044c5d8	&Retry
+0x044c5e6	Abort
+0x044c5f2	&All
+0x044c5fc	Cannot drag a form
+0x044c622	Metafiles
+0x044c636	Enhanced Metafiles
+0x044c65c	Icons
+0x044c668	Bitmaps
+0x044c678	Invalid input value7Invalid input value.  Use escape key to abandon changes
+0x044c710	Warning
+0x044c720	Error
+0x044c74e	%s property out of range
+0x044c780	Menu index out of range
+0x044c7b0	Menu inserted twice
+0x044c7d8	Sub-menu is not in menu
+0x044c808	Not enough timers available!Printer is not currently printing
+0x044c884	Printing in progress
+0x044c8ae	Printer selected is not valid
+0x044c8ea	%s on %s@GroupIndex cannot be less than a previous menu item's GroupIndex5Cannot create form. No MDI forms are currently active0Can only modify an image if it contains a bitmap*A control cannot have itself as its parent
+0x044caa8	Cancel
+0x044cab6	&Yes
+0x044cae2	Canvas does not allow drawing
+0x044cb1e	Invalid image size
+0x044cb44	Invalid ImageList
+0x044cb68	Unable to Replace Image
+0x044cb98	Invalid ImageList Index)Failed to read ImageList data from stream(Failed to write ImageList data to stream$Error creating window device context
+0x044ccb8	Error creating window class+Cannot focus a disabled or invisible window!Control '%s' has no parent window$Parent given is not a parent of '%s'
+0x044cdd6	Cannot hide an MDI Child Form)Cannot change Visible in OnShow or OnHide"Cannot make a visible window modal
+0x044ceac	Scrollbar property out of range
+0x044cf0e	Thread Error: %s (%d)
+0x044cf3a	?#''%s'' is not a valid date and time*Can't write to a read-only resource stream0Tab position incompatible with current tab style0Tab style incompatible with current tab position
+0x044d0a0	Bitmap image is not valid
+0x044d0d4	Icon image is not valid
+0x044d104	Metafile is not valid
+0x044d130	Invalid pixel format
+0x044d15a	Scan line index out of range!Cannot change the size of an icon Invalid operation on TOleGraphic$Unknown picture file extension (.%s)
+0x044d264	Unsupported clipboard format
+0x044d29e	Out of system resources
+0x044d2ee	List index out of bounds (%d)+Out of memory while expanding memory stream
+0x044d382	Error reading %s%s%s: %s
+0x044d3b4	Stream read error
+0x044d3d8	Property is read-only
+0x044d404	Failed to create key %s
+0x044d434	Failed to get data for '%s'
+0x044d46c	Failed to set data for '%s'
+0x044d4a4	Resource %s not found
+0x044d4d0	%s.Seek not implemented$Operation not allowed on sorted list Too many rows or columns deleted$%s not in a class registration group
+0x044d5d6	Property %s does not exist
+0x044d60c	Stream write error
+0x044d632	Thread creation error: %s
+0x044d686	Cannot create file "%s". %s1Fixed column count must be less than column count+Fixed row count must be less than row count
+0x044d77a	Cannot open file "%s". %s
+0x044d7ae	Grid too large for operation
+0x044d7e8	Grid index out of range
+0x044d818	Unable to write to %s
+0x044d844	Invalid stream format
+0x044d870	'%s' is an invalid mask at (%d)$''%s'' is not a valid component name
+0x044d8fa	Invalid property value
+0x044d928	Invalid property path
+0x044d954	Invalid property value
+0x044d982	Invalid data type for '%s' List capacity out of bounds (%d)
+0x044d9fa	List count out of bounds (%d)
+0x044da56	Tuesday
+0x044da66	Wednesday
+0x044da7a	Thursday
+0x044da8c	Friday
+0x044da9a	Saturday
+0x044daac	Unable to create directory
+0x044dae2	Ancestor for '%s' not found
+0x044db1a	Cannot assign a %s to a %s
+0x044db50	Bits index out of range*Can't write to a read-only resource streamECheckSynchronize called from thread $%x, which is NOT the main thread
+0x044dc62	Class %s not found
+0x044dc88	A class named %s already exists%List does not allow duplicates ($0%x)#A component named %s already exists%String list does not allow duplicates
+0x044ddca	June
+0x044ddd4	July
+0x044ddde	August
+0x044ddec	September
+0x044de00	October
+0x044de10	November
+0x044de22	December
+0x044de6c	Sunday
+0x044de7a	Monday
+0x044df02	January
+0x044df12	February
+0x044df24	March
+0x044df30	April
+0x044df64	=Overflow while converting variant of type (%s) into type (%s)
+0x044dfe2	Variant overflow
+0x044e004	Invalid argument
+0x044e026	Invalid variant type
+0x044e050	Operation not supported
+0x044e080	Unexpected variant error
+0x044e0b2	External exception %x
+0x044e0de	Assertion failed
+0x044e100	Interface not supported
+0x044e130	Exception in safecall method
+0x044e16a	%s (%s, line %d)
+0x044e18c	Abstract Error?Access violation at address %p in module '%s'. %s of address %p
+0x044e22a	System Error.  Code: %d.
+0x044e264	A call to an OS function failed
+0x044e2cc	(Exception %s in module %s at %p.
+0x044e312	%s%s
+0x044e320	Application Error1Format '%s' invalid or incompatible with argument
+0x044e3a8	No argument for format '%s'"Variant method calls not supported
+0x044e426	Read
+0x044e430	Write
+0x044e43c	Format string too long$Error creating variant or safe array)Variant or safe array index out of bounds
+0x044e508	Variant or safe array is locked
+0x044e548	Invalid variant type conversion
+0x044e588	Invalid variant operation
+0x044e5bc	Invalid NULL variant operation%Invalid variant operation (%s%.8x)
+0x044e640	%s5Could not convert variant of type (%s) into type (%s)
+0x044e6d2	Invalid numeric input
+0x044e6fe	Division by zero
+0x044e720	Range check error
+0x044e744	Integer overflow Invalid floating point operation
+0x044e7a8	Floating point division by zero
+0x044e7e8	Floating point overflow
+0x044e818	Floating point underflow
+0x044e84a	Invalid pointer operation
+0x044e87e	Invalid class typecast0Access violation at address %p. %s of address %p
+0x044e90e	Access violation
+0x044e930	Stack overflow
+0x044e94e	Control-C hit
+0x044e96a	Privileged instruction
+0x044e998	Operation aborted
+0x044e9dc	!'%s' is not a valid integer value('%s' is not a valid floating point value
+0x044ea74	'%s' is not a valid date
+0x044eaa6	'%s' is not a valid time!'%s' is not a valid date and time
+0x044eb1c	'%s' is not a valid GUID value
+0x044eb5a	Invalid argument to time encode
+0x044eb9a	Invalid argument to date encode
+0x044ebda	Out of memory
+0x044ebf6	I/O error %d
+0x044ec10	File not found
+0x044ec2e	Invalid filename
+0x044ec50	Too many open files
+0x044ec78	File access denied
+0x044ec9e	Read beyond end of file
+0x044ecce	Disk full
+0x04d98fb	Adobe Photoshop
+0x04d991d	Adobe Photoshop 7.0 CE
+0x04db31e	#(-27;@EJOTY^chmrw|
+0x0543d4e	VS_VERSION_INFO
+0x0543daa	StringFileInfo
+0x0543dce	040904E4
+0x0543de6	CompanyName
+0x0543e00	H.D.S. Hungary
+0x0543e26	FileDescription
+0x0543e48	Hard Disk Sentinel
+0x0543e76	FileVersion
+0x0543e90	5.30.0.0
+0x0543eaa	InternalName
+0x0543ec4	HDSentinel
+0x0543ee2	LegalCopyright
+0x0543f00	Copyright 
+0x0543f16	 H.D.S. Hungary
+0x0543f3e	LegalTrademarks
+0x0543f60	Copyright 
+0x0543f76	 H.D.S. Hungary
+0x0543f9e	OriginalFilename
+0x0543fc0	HDSentinel.exe
+0x0543fe6	ProductName
+0x0544000	Hard Disk Sentinel
+0x054402e	ProductVersion
+0x0544056	VarFileInfo
+0x0544076	Translation

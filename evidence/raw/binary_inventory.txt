@@ -1,0 +1,205 @@
+109commandlib.dll  [DLL x86 GUI] 536416 bytes
+   timestamp 0x5a56db78  linker 9.0  sections 7  auth YES
+   version: ASM109CL | 1, 0, 0, 4 | Asmedia
+   imports: 105 functions from 2 dlls: advapi32.dll, kernel32.dll
+   exports (24): ?IFCmdBistStart@ASM2109CmdPacket@@QAE?AW4_INTERFACE_STATUS@@EEEEE@Z, ?IFCmdBistStop@ASM2109CmdPacket@@QAE?AW4_INTERFACE_STATUS@@EEPAU_BIST_RESULTS@@@Z, ?IFCmdEraseFlashRomSector@ASM2109CmdPacket@@QAE?AW4_INTERFACE_STATUS@@EEIH@Z, ?IFCmdGetCapabilities@ASM2109CmdPacket@@QAE?AW4_INTERFACE_STATUS@@EEPAU_CAPABILITIES_STRUCTURE@@@Z, ?IFCmdGetDiskStatus@ASM2109CmdPacket@@QAE?AW4_INTERFACE_STATUS@@EEPAU_DISK_STATUS@@@Z, ?IFCmdGetEnclosureStatus@ASM2109CmdPacket@@QAE?AW4_INTERFACE_STATUS@@EEPAU_ENCLOSURE_STATUS@@@Z, ?IFCmdGetRAIDStatus@ASM2109CmdPacket@@QAE?AW4_INTERFACE_STATUS@@EEPAU_RAID_STATUS@@@Z, ?IFCmdGetRegister@ASM2109CmdPacket@@QAE?AW4_INTERFACE_STATUS@@EEGPAE@Z, ?IFCmdGetTopology@ASM2109CmdPacket@@QAE?AW4_INTERFACE_STATUS@@PAU_TOPOLOGY_@@@Z, ?IFCmdIdentify@ASM2109CmdPacket@@QAE?AW4_INTERFACE_STATUS@@XZ, ?IFCmdModeChange@ASM2109CmdPacket@@QAE?AW4_INTERFACE_STATUS@@EEPAU_RAID_PARAMETER_109@@G@Z, ?IFCmdReadFlashRom@ASM2109CmdPacket@@QAE?AW4_INTERFACE_STATUS@@EEIPAEH@Z, ?IFCmdRebuild@ASM2109CmdPacket@@QAE?AW4_INTERFACE_STATUS@@EEEE@Z, ?IFCmdReset@ASM2109CmdPacket@@QAE?AW4_INTERFACE_STATUS@@EEG@Z, ?IFCmdSetRegister@ASM2109CmdPacket@@QAE?AW4_INTERFACE_STATUS@@EEGE@Z, ?IFCmdSmartIdentifyDevice@ASM2109CmdPacket@@QAE?AW4_INTERFACE_STATUS@@EQAE@Z, ?IFCmdSmartReadAttributeThreshold@ASM2109CmdPacket@@QAE?AW4_INTERFACE_STATUS@@EQAE@Z, ?IFCmdSmartReadData@ASM2109CmdPacket@@QAE?AW4_INTERFACE_STATUS@@EQAE@Z, ?IFCmdVerify@ASM2109CmdPacket@@QAE?AW4_INTERFACE_STATUS@@EEEE@Z, ?IFCmdWriteFlashRom@ASM2109CmdPacket@@QAE?AW4_INTERFACE_STATUS@@EEIPAEH@Z, ?closeHDevice@ASM2109CmdPacket@@QAEHXZ, ?initialPacket@ASM2109CmdPacket@@QAEXXZ, ?setHDevice@ASM2109CmdPacket@@QAEHPAD@Z, ?setSectorSize@ASM2109CmdPacket@@QAEXH@Z
+
+HDSAction.exe  [EXE x86 GUI] 873048 bytes
+   timestamp 0x2a425e19  linker 2.25  sections 3  auth YES
+   version: Hard Disk Sentinel Project Engine | 5.30.0.0 | H.D.S. Hungary
+   imports: 16 functions from 13 dlls: advapi32.dll, comctl32.dll, gdi32.dll, icmp.dll, kernel32.dll, ole32.dll, oleaut32.dll, shell32.dll, user32.dll, version.dll, wininet.dll, winmm.dll, wsock32.dll
+
+HDSCtrl.exe  [EXE x86 GUI] 261208 bytes
+   timestamp 0x2a425e19  linker 2.25  sections 3  auth YES
+   version: Hard Disk Sentinel Control | 5.30.0.0 | H.D.S. Hungary
+   imports: 12 functions from 9 dlls: advapi32.dll, comctl32.dll, gdi32.dll, kernel32.dll, ole32.dll, oleaut32.dll, shell32.dll, user32.dll, version.dll
+
+HDSentinel.exe  [EXE x86 GUI] 5535824 bytes
+   timestamp 0x2a425e19  linker 2.25  sections 8  auth YES
+   version: Hard Disk Sentinel | 5.30.0.0 | H.D.S. Hungary
+   imports: 702 functions from 30 dlls: advapi32.dll, comctl32.dll, comdlg32.dll, gdi32.dll, icmp.dll, kernel32.dll, mpr.dll, netapi32.dll, ole32.dll, oleaut32.dll, shell32.dll, user32.dll, version.dll, wininet.dll, winmm.dll, winspool.drv, wsock32.dll
+
+HDSentinelTray.exe  [EXE x86 GUI] 285776 bytes
+   timestamp 0x2a425e19  linker 2.25  sections 3  auth YES
+   version: Hard Disk Sentinel Tray Application | 1.9.0.0 | H.D.S. Hungary
+   imports: 13 functions from 10 dlls: advapi32.dll, comctl32.dll, comdlg32.dll, gdi32.dll, kernel32.dll, ole32.dll, oleaut32.dll, shell32.dll, user32.dll, version.dll
+
+Storagetest.dll  [EXE x86 GUI] 1056856 bytes
+   timestamp 0x2a425e19  linker 2.25  sections 3  auth YES
+   version: Storage Test | 5.30.0.0 | H.D.S. Hungary
+   imports: 17 functions from 14 dlls: advapi32.dll, comctl32.dll, comdlg32.dll, gdi32.dll, kernel32.dll, ntdll.dll, ole32.dll, oleaut32.dll, setupapi.dll, shell32.dll, user32.dll, version.dll, wininet.dll, winspool.drv
+
+afaapi.dll  [DLL x86 GUI] 914008 bytes
+   timestamp 0x5aea14ac  linker 8.0  sections 5  auth YES
+   version: Adaptec RAID Code API Library | 2.06.00 | Adaptec Incorporated
+   imports: 147 functions from 5 dlls: advapi32.dll, kernel32.dll, setupapi.dll, shell32.dll, user32.dll
+   exports (227): FSASetWearOutParams, FsaAlarm, FsaApiInternalGetRaid6Options, FsaApplyCustomDefaults, FsaBattery, FsaClearAdapterSasPhyInfo, FsaClearControllerNvsRam, FsaClearDeadDriveLog, FsaClearDriveErrorTable, FsaClearMaxCachePool, FsaClearPreservedLogicalDriveCache, FsaCloseAdapter, FsaCommitDriveConfiguration, FsaContainer, FsaContainerForceOnline, FsaContainerGetCacheMode, FsaContainerGetCacheParams, FsaContainerSetCacheParams, FsaContainerSetITPCacheSettings, FsaContainerSetMaxCacheWriteCacheSettings, FsaContainerSetPowerManagement, FsaContainerSwapDrives, FsaCreateJBOD, FsaCreateLogicalDrive, FsaCreateMirrorFromVolume, FsaCreatePrimaryContainer, FsaCreateRAID50, FsaCreateRAID60, FsaCreateSecondaryContainer, FsaCreateUFIfromFile, FsaCtrChangeComplete, FsaCtrRemovalComplete, FsaDeleteJBOD, FsaDeleteMultipleContainer, FsaDiagnostic, FsaDiagnosticEx, FsaDisableDebugLogs, FsaEnclosureMgt, FsaEnumAdaptersA, FsaEnumAdaptersW, FsaEnumChannels, FsaEnumScsiChannels, FsaExecuteArcUartCommand, FsaExecuteBackupUnitOperation, FsaExposeCtrToOs, FsaExposeNewPhysicalSpace, FsaFailPartition, FsaFailoverSpace, FsaFailoverSpaceByUniqueCtrID, FsaForcePartitionCacheUpdate, FsaGetAdapterOemId, FsaGetAdapterSasPhyInfo, FsaGetAutomaticFailover, FsaGetBusTargetLunFromDevHandle, FsaGetConnectorMap, FsaGetConnectorMapSize, FsaGetContainerInfo, FsaGetContainerInfo2, FsaGetContainerOptions, FsaGetContainerUsage ...
+
+bc_vbdll.dll  [DLL x86 GUI] 611472 bytes
+   timestamp 0x48614a4a  linker 8.0  sections 3  auth YES
+   version: RAIDCore Interface DLL | RC-411-2008175.1 | Ciprico Inc.
+   imports: 11 functions from 9 dlls: advapi32.dll, comctl32.dll, comdlg32.dll, fnp_act_installer.dll, kernel32.dll, netapi32.dll, user32.dll, version.dll, wsock32.dll
+   exports (183): RCTL_Alloc, RCTL_Free, RC_APIGetCoreInstances, RC_APIGetSWLStatus, RC_ApiAddFileDevice, RC_ApiArrayToOsDevice, RC_ApiCheckLogicalDevice, RC_ApiCheckLogicalDeviceById, RC_ApiCommitPreviousConfig, RC_ApiCopyLogicalDevice, RC_ApiCreateFileDevice, RC_ApiCreateLogicalDevice, RC_ApiDeleteLogicalDevice, RC_ApiDirectCheckControllerPCIID, RC_ApiDirectManagePhysicalDevice, RC_ApiDriveLetter, RC_ApiDriveLetterById, RC_ApiGenCRC32, RC_ApiGetCoreConfigString, RC_ApiGetCoreConfigStringFromConfigPacket, RC_ApiGetCorePreviousConfigString, RC_ApiGetCreateInfo, RC_ApiGetError, RC_ApiGetTransformInfo, RC_ApiGetUserMessage, RC_ApiInitializePhysicalDevice, RC_ApiInjectError, RC_ApiInjectErrorDisk, RC_ApiManageAttributeLogicalDevice, RC_ApiManageCacheLogicalDevice, RC_ApiManageDevicePrivateLogicalDevice, RC_ApiManagePhysicalDevice, RC_ApiManagePhysicalDeviceBuf, RC_ApiManagePreferElementLogicalDevice, RC_ApiManagePriorityLogicalDevice, RC_ApiManageRecoverLogicalDevice, RC_ApiManageSpare, RC_ApiOfflineLogicalDevice, RC_ApiRCTLStatusToString, RC_ApiReadDiskMetaData, RC_ApiReadFirmware, RC_ApiReadFirmwareFileVersion, RC_ApiRemoveAllSpareLogicalDevice, RC_ApiRescan, RC_ApiSendMessage, RC_ApiServiceControl, RC_ApiSetControllerInfo, RC_ApiSetError, RC_ApiShutdown, RC_ApiSplitLogicalDevice, RC_ApiTaskControlLogicalDevice, RC_ApiTossUnflushLogs, RC_ApiTransformLogicalDevice, RC_ApiUpdateFirmware, RC_ApiUpdateFirmwareFinish, RC_ApiUpdateFirmwareFrame, RC_ApiUpdateFirmwareInit, RC_ApiUpdateFirmwareRegion, RC_ApiWaitLogicalDevice, RC_ApiWaitLogicalDevices ...
+
+deta.dll  [EXE x86 CUI] 56920 bytes
+   timestamp 0x5c35dedf  linker 8.0  sections 3  auth YES
+   imports: 7 functions from 4 dlls: kernel32.dll, msvcp80.dll, msvcr80.dll, storarc.dll
+
+deta1.dll  [EXE x86 CUI] 19616 bytes
+   timestamp 0x5a536b66  linker 8.0  sections 3  auth YES
+   imports: 6 functions from 3 dlls: 109commandlib.dll, kernel32.dll, msvcr80.dll
+
+detat.dll  [EXE x86 CUI] 87608 bytes
+   timestamp 0x58839949  linker 9.0  sections 4  auth YES
+   imports: 73 functions from 1 dlls: kernel32.dll
+
+detect.dll  [EXE x86 GUI] 184976 bytes
+   timestamp 0x2a425e19  linker 2.25  sections 3  auth YES
+   imports: 12 functions from 9 dlls: activeds.dll, advapi32.dll, comctl32.dll, gdi32.dll, kernel32.dll, ole32.dll, oleaut32.dll, user32.dll, version.dll
+
+dethp.dll  [EXE x86 CUI] 1910424 bytes
+   timestamp 0x50ca4452  linker 9.0  sections 3  auth YES
+   version: HP Array Configuration Utility CLI | 9.40.12.0 | Hewlett-Packard Development Company, L.P.
+   imports: 7 functions from 4 dlls: advapi32.dll, infomgr.dll, kernel32.dll, user32.dll
+
+dethp2.dll  [EXE x64 CUI] 11948112 bytes
+   timestamp 0x5adf3c9c  linker 14.0  sections 8  auth YES
+   version: Smart Storage Administrator Command Line Interface | 3.30.14.0 | Microsemi Corporation
+   imports: 160 functions from 6 dlls: advapi32.dll, cfgmgr32.dll, kernel32.dll, user32.dll, version.dll, wsock32.dll
+
+detjm.dll  [EXE x86 CUI] 110024 bytes
+   timestamp 0x5124fdb9  linker 2.21  sections 8  auth YES
+   imports: 62 functions from 4 dlls: advapi32.dll, kernel32.dll, msvcrt.dll, user32.dll
+
+detjm2.dll  [EXE x86 CUI] 83608 bytes
+   timestamp 0x550282a2  linker 2.21  sections 8  auth YES
+   imports: 62 functions from 4 dlls: advapi32.dll, kernel32.dll, msvcrt.dll, user32.dll
+
+detjmx.dll  [EXE x86 CUI] 71248 bytes
+   timestamp 0x5ba8cc19  linker 14.15  sections 3  auth YES
+   imports: 6 functions from 1 dlls: kernel32.dll
+
+detmv.dll  [EXE x86 CUI] 427336 bytes
+   timestamp 0x5260e0c7  linker 9.0  sections 4  auth YES
+   version: Command line utility for RAID product | 4, 1, 0, 11 | 
+   imports: 201 functions from 3 dlls: kernel32.dll, mv_api.dll, setupapi.dll
+
+detp.dll  [EXE x86 CUI] 125072 bytes
+   timestamp 0x51644338  linker 8.0  sections 3  auth YES
+   imports: 6 functions from 3 dlls: kernel32.dll, prerrlog.dll, pri2plgnnapa.dll
+
+detpex.dlz: NOT A PE ('DOS Header magic not found.')
+
+detrc.dll  [EXE x86 CUI] 148624 bytes
+   timestamp 0x48614a4c  linker 8.0  sections 3  auth YES
+   version: RAIDCore bcadm | RC-411-2008175.1 | Ciprico Inc.
+   imports: 8 functions from 5 dlls: bc_vbdll.dll, kernel32.dll, user32.dll, version.dll, wsock32.dll
+
+detrd64.dll  [EXE x64 native] 39728 bytes
+   timestamp 0x56ec1466  linker 9.0  sections 8  auth YES
+   version: RawDisk Driver. Allows write access to files and raw disk sectors for user mode applications in Windows 2000 and later. | 3, 2, 37, 145 | EldoS Corporation
+   imports: 92 functions from 1 dlls: ntoskrnl.exe
+
+detw.dll  [EXE x86 CUI] 187544 bytes
+   timestamp 0x4d789adf  linker 9.0  sections 3  auth YES
+   imports: 90 functions from 3 dlls: advapi32.dll, kernel32.dll, setupapi.dll
+
+detw64.dll  [EXE x64 CUI] 227992 bytes
+   timestamp 0x4d791c3b  linker 9.0  sections 4  auth YES
+   imports: 92 functions from 3 dlls: advapi32.dll, kernel32.dll, setupapi.dll
+
+fnp_act_installer.dll  [DLL x86 GUI] 401040 bytes
+   timestamp 0x4642d0ed  linker 7.10  sections 3  auth YES
+   version: Activation Licensing Service Installer | 11.4.100.0 build 50818 | Macrovision Europe Ltd.
+   imports: 7 functions from 5 dlls: advapi32.dll, kernel32.dll, msi.dll, user32.dll, version.dll
+   exports (7): CdaSysGetTrackedErrors, fnpActSvcFullUninstallWin, fnpActSvcGetLastErrorWin, fnpActSvcInstallForMSI, fnpActSvcInstallWin, fnpActSvcUninstallForMSI, fnpActSvcUninstallWin
+
+harddisksentinelupdate.exe  [EXE x86 GUI] 297552 bytes
+   timestamp 0x2a425e19  linker 2.25  sections 3  auth YES
+   version: Hard Disk Sentinel | 5.30.0.0 | H.D.S. Hungary
+   imports: 12 functions from 9 dlls: advapi32.dll, comctl32.dll, gdi32.dll, kernel32.dll, ole32.dll, oleaut32.dll, user32.dll, version.dll, wininet.dll
+
+hdsevtmsg.dll  [DLL x86 GUI] 27296 bytes
+   timestamp 0x2a425e19  linker 2.25  sections 6  auth YES
+   imports: 32 functions from 4 dlls: advapi32.dll, kernel32.dll, user32.dll
+
+infomgr.dll  [DLL x86 GUI] 229528 bytes
+   timestamp 0x505c840e  linker 9.0  sections 3  auth YES
+   version: INFOMGR Dynamic Link Library | 6.1.29.0 | 
+   imports: 5 functions from 3 dlls: advapi32.dll, kernel32.dll, setupapi.dll
+   exports (14): InfoMgrCloseObject, InfoMgrControlObject, InfoMgrEnumObject, InfoMgrGetObjectInfo, InfoMgrGetVersion, InfoMgrInitStatus, InfoMgrLockObject, InfoMgrOpenObject, InfoMgrOption, InfoMgrRegisterObject, InfoMgrSetObjectInfo, InfoMgrSupportsEVs, InfoMgrUnlockObject, InfoMgrUnregisterObject
+
+libeay32.dll  [DLL x86 CUI] 1560240 bytes
+   timestamp 0x4af57470  linker 2.56  sections 7  auth YES
+   imports: 130 functions from 7 dlls: advapi32.dll, gdi32.dll, kernel32.dll, msvcrt.dll, user32.dll, wsock32.dll
+   exports (3037): ACCESS_DESCRIPTION_free, ACCESS_DESCRIPTION_it, ACCESS_DESCRIPTION_new, AES_bi_ige_encrypt, AES_cbc_encrypt, AES_cfb128_encrypt, AES_cfb1_encrypt, AES_cfb8_encrypt, AES_cfbr_encrypt_block, AES_ctr128_encrypt, AES_decrypt, AES_ecb_encrypt, AES_encrypt, AES_ige_encrypt, AES_ofb128_encrypt, AES_options, AES_set_decrypt_key, AES_set_encrypt_key, AES_unwrap_key, AES_wrap_key, ASN1_ANY_it, ASN1_BIT_STRING_asn1_meth, ASN1_BIT_STRING_free, ASN1_BIT_STRING_get_bit, ASN1_BIT_STRING_it, ASN1_BIT_STRING_name_print, ASN1_BIT_STRING_new, ASN1_BIT_STRING_num_asc, ASN1_BIT_STRING_set, ASN1_BIT_STRING_set_asc, ASN1_BIT_STRING_set_bit, ASN1_BMPSTRING_free, ASN1_BMPSTRING_it, ASN1_BMPSTRING_new, ASN1_BOOLEAN_it, ASN1_ENUMERATED_free, ASN1_ENUMERATED_get, ASN1_ENUMERATED_it, ASN1_ENUMERATED_new, ASN1_ENUMERATED_set, ASN1_ENUMERATED_to_BN, ASN1_FBOOLEAN_it, ASN1_GENERALIZEDTIME_check, ASN1_GENERALIZEDTIME_free, ASN1_GENERALIZEDTIME_it, ASN1_GENERALIZEDTIME_new, ASN1_GENERALIZEDTIME_print, ASN1_GENERALIZEDTIME_set, ASN1_GENERALIZEDTIME_set_string, ASN1_GENERALSTRING_free, ASN1_GENERALSTRING_it, ASN1_GENERALSTRING_new, ASN1_HEADER_free, ASN1_HEADER_new, ASN1_IA5STRING_asn1_meth, ASN1_IA5STRING_free, ASN1_IA5STRING_it, ASN1_IA5STRING_new, ASN1_INTEGER_cmp, ASN1_INTEGER_dup ...
+
+libxml2.dll  [DLL x86 GUI] 240272 bytes
+   timestamp 0x478ef80b  linker 7.10  sections 3  auth YES
+   imports: 3 functions from 1 dlls: kernel32.dll
+   exports (909): UTF8Toisolat1, __oldXMLWDcompatibility, __xmlBufferAllocScheme, __xmlDefaultBufferSize, __xmlDefaultSAXHandler, __xmlDefaultSAXLocator, __xmlDeregisterNodeDefaultValue, __xmlDoValidityCheckingDefaultValue, __xmlErrEncoding, __xmlGenericError, __xmlGenericErrorContext, __xmlGetWarningsDefaultValue, __xmlIndentTreeOutput, __xmlKeepBlanksDefaultValue, __xmlLastError, __xmlLineNumbersDefaultValue, __xmlLoadExtDtdDefaultValue, __xmlParserDebugEntities, __xmlParserVersion, __xmlPedanticParserDefaultValue, __xmlRaiseError, __xmlRegisterNodeDefaultValue, __xmlSaveNoEmptyTags, __xmlSimpleError, __xmlStructuredError, __xmlSubstituteEntitiesDefaultValue, __xmlTreeIndentString, initGenericErrorDefaultFunc, initxmlDefaultSAXHandler, inputPop, inputPush, isolat1ToUTF8, namePop, namePush, nodePop, nodePush, xmlAddAttributeDecl, xmlAddChild, xmlAddChildList, xmlAddDocEntity, xmlAddDtdEntity, xmlAddElementDecl, xmlAddEncodingAlias, xmlAddID, xmlAddNextSibling, xmlAddNotationDecl, xmlAddPrevSibling, xmlAddRef, xmlAddSibling, xmlAllocOutputBuffer, xmlAllocParserInputBuffer, xmlAutomataCompile, xmlAutomataGetInitState, xmlAutomataIsDeterminist, xmlAutomataNewAllTrans, xmlAutomataNewCountTrans, xmlAutomataNewCountedTrans, xmlAutomataNewCounter, xmlAutomataNewCounterTrans, xmlAutomataNewEpsilon ...
+
+mv_api.dll  [DLL x86 GUI] 113816 bytes
+   timestamp 0x5260e018  linker 9.0  sections 3  auth YES
+   version: Marvell RAID Dynamic Link Library | 5, 0, 0, 1026 | Marvell
+   imports: 5 functions from 3 dlls: advapi32.dll, kernel32.dll, setupapi.dll
+   exports (125): MV_AES_ChangePwd, MV_AES_ClearLink, MV_AES_ForcePDOnline, MV_AES_GetEntryConfig, MV_AES_GetEntryInfo, MV_AES_GetPortConfig, MV_AES_OnlyGetEntryInfo, MV_AES_OnlyGetPortInfo, MV_AES_SetEntryConfig, MV_AES_SetLink, MV_AES_SetPortConfig, MV_AES_VerifyKey, MV_API_Finalize, MV_API_GetRescanCount, MV_API_Initialize, MV_API_RescanAdapter, MV_API_Version, MV_AdapterMute, MV_Adapter_GetConfig, MV_Adapter_GetCount, MV_Adapter_GetInfo, MV_Adapter_Read_Register, MV_Adapter_SetConfig, MV_Adapter_Write_Register, MV_BBU_ChangePower, MV_BBU_GetInfo, MV_BBU_SetStatus, MV_BBU_SetThreshold, MV_BLK_GetHDBlock, MV_BLK_GetInfo, MV_CreateOrModify_DG, MV_CreateOrModify_VD, MV_DBG_ErrorInjection, MV_DBG_LDWR, MV_DBG_Map, MV_DBG_PDWR, MV_DBG_RCT, MV_DG_BGAControl, MV_DG_Delete, MV_DG_GetConfig, MV_DG_GetInfo, MV_DG_SetConfig, MV_DG_StartMigration, MV_DiskHasOS, MV_Download_SSD_Microcode, MV_ENC_GetElementConfig, MV_ENC_GetElementInfo, MV_ENC_GetEnclosureInfo, MV_EVT_FlushEvent, MV_EVT_GetEvent, MV_Extern_GetInfo, MV_Flash_Bin, MV_Flash_Byte, MV_Flash_Erase, MV_Flash_GetVersion, MV_Flash_NVSRAM, MV_GetDriverMode, MV_HyperDuo_AddFSEntries, MV_HyperDuo_AddSegment, MV_HyperDuo_GetEntriesTableInfo ...
+
+prdecode.dll  [DLL x86 GUI] 62096 bytes
+   timestamp 0x478ef817  linker 7.10  sections 3  auth YES
+   version: Promise I2 API Decode DLL | 1.00-00 | Promise Technology INC
+   imports: 3 functions from 1 dlls: kernel32.dll
+   exports (220): decod_convertLogSizeToPartitionSize, decod_convertLogSizeToPhySize, decod_convertPartitionSizeToLogSize, decod_convertPhySizeToLogSize, decod_getAutoAxle, decod_getAutoRaidLevelAndAxle, decod_getBgaRate, decod_getBinaryFromString, decod_getBufferCountArrayIDs, decod_getBufferCountCtrlInfo, decod_getBufferCountDiskArrayCfg, decod_getBufferCountEventInfo, decod_getBufferCountLdiProgress, decod_getBufferCountLogDrvInfo, decod_getBufferCountMigrationProg, decod_getBufferCountPhyDrvInfo, decod_getBufferCountRCProgress, decod_getBufferCountRebuildProgress, decod_getBufferCountSpareInfo, decod_getBufferCountStats, decod_getBufferCountSynchProgress, decod_getChapFlagType, decod_getChapNumOfRecords, decod_getControllerDebugLevel, decod_getCtrlCoercionMethod, decod_getDANumOfTransitionPD, decod_getDiskArrayAvailableSize, decod_getDiskArrayConfigurableSize, decod_getDiskArrayFreeFragments, decod_getDiskArrayMaxSupportedSize, decod_getDiskArrayOpStatus, decod_getDiskArrayPhyDrvFreeSize, decod_getDiskArrayPhysicalSize, decod_getEnclCtrlTemp, decod_getEnclCtrlTempThCritical, decod_getEnclCtrlTempThWarning, decod_getEnclFanSpeed, decod_getEnclFanStatus, decod_getEnclPollInterval, decod_getEnclPsuStatus, decod_getEnclSlotLocation, decod_getEnclTempThCritical, decod_getEnclTempThWarning, decod_getEnclTemperature, decod_getEnclVoltage, decod_getISCSINumOfISNSPort, decod_getISCSINumOfPortSettings, decod_getISCSINumOfPorts, decod_getISCSINumOfSLPPort, decod_getISCSINumOfSessions, decod_getISCSINumOfTcpIpPorts, decod_getISCSINumOfTcpIpSettings, decod_getLogDrvOpStatus, decod_getLogDrvReadPolicy, decod_getLogDrvWritePolicy, decod_getNodeInfoNumOfNode, decod_getNumOfInitiator, decod_getNumOfLMMEntry, decod_getNumOfMissingPD, decod_getPDTransferMode ...
+
+prerrlog.dll  [DLL x86 GUI] 47248 bytes
+   timestamp 0x478ef837  linker 7.10  sections 3  auth YES
+   version: Promise Error Handler DLL | 1.00-00 | Promise Technology INC
+   imports: 3 functions from 1 dlls: kernel32.dll
+   exports (15): createErrorHandler, destroyErrorHandler, formPMICErrorCode, getErrorDescription, getPMICErrorAsc, getPMICErrorAscq, getPMICErrorDescription, getPMICErrorSenseKey, getPMICErrorStatus, isPMICErrorCode, logDataMsg, logErrMsg, logInfoMsg, logSysErrMsg, modifyErrorHandler
+
+pri2plgnnapa.dll  [DLL x86 GUI] 101008 bytes
+   timestamp 0x478ef9a0  linker 7.10  sections 3  auth YES
+   version: Promise I2 API Plug-In for HBA DLL | 1, 0, 0, 153 | Promise Technology INC
+   imports: 9 functions from 7 dlls: advapi32.dll, kernel32.dll, libxml2.dll, prdecode.dll, prerrlog.dll, user32.dll, userenv.dll
+   exports (115): i2_ATAPassThru, i2_ATAPassThruGetResult, i2_FlashUpload, i2_GetCAMSetting, i2_PauseMigration, i2_ResumeMigration, i2_SetCAMSetting, i2_activateLogDrv, i2_addBGASchedule, i2_addDiskArray, i2_addHBAArray, i2_addHBAExtentToArray, i2_addIgnoreEvent, i2_addLogDrv, i2_addSpare, i2_delAllDiskArray, i2_delDiskArray, i2_delLogDrv, i2_delSpare, i2_deleteBGASchedule, i2_deleteHBAExtent, i2_discover, i2_discoverByProductAndCommPath, i2_finalize, i2_freeHBAExtent, i2_getAllSpareInfo, i2_getAryLostDisk, i2_getBGASchedule, i2_getBatteryInfo, i2_getBuzzerStatus, i2_getControllerInfo, i2_getControllerSettings, i2_getDataTransferSpeed, i2_getDataTransferSpeedTX, i2_getDiscoverPath, i2_getDiskArrayConfig, i2_getDiskArrayInfo, i2_getDiskArraySettings, i2_getDriverInfo, i2_getEnclosureInfo, i2_getEnclosureStatus, i2_getErrorTable, i2_getEvents, i2_getHBABSL, i2_getHBAEvents, i2_getHBAMediaPatrolProgress, i2_getHostInfo, i2_getIgnoreEventList, i2_getLogDrvInfo, i2_getLogDrvInitProgress, i2_getLogDrvSettings, i2_getLogDrvSynchProgress, i2_getMigrationProgress, i2_getMissingPhyDrvInfo, i2_getNumberOfHBA, i2_getNumberOfSubsystem, i2_getPhyDrvInfo, i2_getPhyDrvLocateStatus, i2_getPhyDrvSettings, i2_getPlugInAPITable ...
+
+ssleay32.dll  [DLL x86 CUI] 345712 bytes
+   timestamp 0x4af57475  linker 2.56  sections 7  auth YES
+   imports: 295 functions from 3 dlls: kernel32.dll, libeay32.dll, msvcrt.dll
+   exports (220): BIO_f_ssl, BIO_new_buffer_ssl_connect, BIO_new_ssl, BIO_new_ssl_connect, BIO_ssl_copy_session_id, BIO_ssl_shutdown, DTLSv1_client_method, DTLSv1_method, DTLSv1_server_method, ERR_load_SSL_strings, SSL_CIPHER_description, SSL_CIPHER_get_bits, SSL_CIPHER_get_name, SSL_CIPHER_get_version, SSL_COMP_add_compression_method, SSL_COMP_get_compression_methods, SSL_COMP_get_name, SSL_CTX_add_client_CA, SSL_CTX_add_session, SSL_CTX_callback_ctrl, SSL_CTX_check_private_key, SSL_CTX_ctrl, SSL_CTX_flush_sessions, SSL_CTX_free, SSL_CTX_get_cert_store, SSL_CTX_get_client_CA_list, SSL_CTX_get_client_cert_cb, SSL_CTX_get_ex_data, SSL_CTX_get_ex_new_index, SSL_CTX_get_info_callback, SSL_CTX_get_quiet_shutdown, SSL_CTX_get_timeout, SSL_CTX_get_verify_callback, SSL_CTX_get_verify_depth, SSL_CTX_get_verify_mode, SSL_CTX_load_verify_locations, SSL_CTX_new, SSL_CTX_remove_session, SSL_CTX_sess_get_get_cb, SSL_CTX_sess_get_new_cb, SSL_CTX_sess_get_remove_cb, SSL_CTX_sess_set_get_cb, SSL_CTX_sess_set_new_cb, SSL_CTX_sess_set_remove_cb, SSL_CTX_sessions, SSL_CTX_set_cert_store, SSL_CTX_set_cert_verify_callback, SSL_CTX_set_cipher_list, SSL_CTX_set_client_CA_list, SSL_CTX_set_client_cert_cb, SSL_CTX_set_client_cert_engine, SSL_CTX_set_cookie_generate_cb, SSL_CTX_set_cookie_verify_cb, SSL_CTX_set_default_passwd_cb, SSL_CTX_set_default_passwd_cb_userdata, SSL_CTX_set_default_verify_paths, SSL_CTX_set_ex_data, SSL_CTX_set_generate_session_id, SSL_CTX_set_info_callback, SSL_CTX_set_msg_callback ...
+
+storarc.dll  [DLL x86 GUI] 1602128 bytes
+   timestamp 0x5aea1588  linker 8.0  sections 5  auth YES
+   version: Adaptec RAID Code (ARC) Library | 2.06.00 | Adaptec Incorporated
+   imports: 263 functions from 3 dlls: advapi32.dll, afaapi.dll, kernel32.dll
+   exports (2684): ??0?$ByRefArray_TC@VStorEvent@@@@QAE@KK@Z, ??0?$_Vector_val@VFreeSpace@@V?$allocator@VFreeSpace@@@std@@@std@@IAE@V?$allocator@VFreeSpace@@@1@@Z, ??0?$_Vector_val@VFreeSpace@@V?$allocator@VFreeSpace@@@std@@@std@@QAE@ABV01@@Z, ??0?$vector@VFreeSpace@@V?$allocator@VFreeSpace@@@std@@@std@@QAE@ABV01@@Z, ??0?$vector@VFreeSpace@@V?$allocator@VFreeSpace@@@std@@@std@@QAE@ABV?$allocator@VFreeSpace@@@1@@Z, ??0?$vector@VFreeSpace@@V?$allocator@VFreeSpace@@@std@@@std@@QAE@I@Z, ??0?$vector@VFreeSpace@@V?$allocator@VFreeSpace@@@std@@@std@@QAE@IABVFreeSpace@@@Z, ??0?$vector@VFreeSpace@@V?$allocator@VFreeSpace@@@std@@@std@@QAE@IABVFreeSpace@@ABV?$allocator@VFreeSpace@@@1@@Z, ??0?$vector@VFreeSpace@@V?$allocator@VFreeSpace@@@std@@@std@@QAE@XZ, ??0Adapter@@QAE@AAVSimpleXmlParser@@@Z, ??0Adapter@@QAE@ABV0@@Z, ??0Adapter@@QAE@HKW4EnumControllerStatus@@PAD111H_NHHHHHHH@Z, ??0Adapter@@QAE@XZ, ??0AdapterFeatures@@QAE@ABV0@@Z, ??0AdapterFeatures@@QAE@XZ, ??0Addr2@@QAE@ABV0@@Z, ??0Addr2@@QAE@W4EnumStorLibType@@ABUaddress@@@Z, ??0Addr2@@QAE@W4EnumStorLibType@@KKKKK_KKK@Z, ??0Addr2@@QAE@XZ, ??0Addr2Collection@@QAE@ABV0@@Z, ??0Addr2Collection@@QAE@XZ, ??0Addr@@QAE@ABUaddress@@@Z, ??0Addr@@QAE@ABV0@@Z, ??0Addr@@QAE@K@Z, ??0Addr@@QAE@KKKKK_KKK@Z, ??0Addr@@QAE@XZ, ??0AddrCollection@@QAE@ABV0@@Z, ??0AddrCollection@@QAE@XZ, ??0ArcChunk@@QAE@ABV0@@Z, ??0ArcChunk@@QAE@PAUFSA_PARTITION_INFO@@PAVRaidObject@@PAVArray@@PAVLogicalDrive@@_K4W4EnumChunkType@@KW4EnumChunkState@@KKK@Z, ??0ArcChunk@@QAE@PAUFSA_PARTITION_INFO@@PAVRaidObject@@PAVLogicalDrive@@_K3W4EnumChunkType@@KW4EnumChunkState@@KK@Z, ??0ArcChunk@@QAE@PAVArcAdapter@@PAV0@PAVArcBasicLogicalDrive@@PAVArcHardDrive@@@Z, ??0ArcLib@@QAE@ABV0@@Z, ??0ArcLib@@QAE@XZ, ??0Array@@QAE@ABV0@@Z, ??0Array@@QAE@PAVAdapter@@K_K1H@Z, ??0Array@@QAE@XZ, ??0BasicLogicalDrive@@QAE@ABV0@@Z, ??0BasicLogicalDrive@@QAE@PAVAdapter@@AAVSimpleXmlParser@@@Z, ??0BasicLogicalDrive@@QAE@PAVAdapter@@PAVArray@@KW4EnumLogicalDeviceState@@W4EnumRaidLevel@@_K4_NW4EnumLogicalDriveCacheMode@@55@Z, ??0BasicLogicalDrive@@QAE@XZ, ??0Buffer@@QAE@ABV0@@Z, ??0Buffer@@QAE@K@Z, ??0Buffer@@QAE@KPAE@Z, ??0Buffer@@QAE@XZ, ??0Channel@@QAE@ABV0@@Z, ??0Channel@@QAE@PAVAdapter@@ABV0@@Z, ??0Channel@@QAE@PAVAdapter@@KW4EnumChannelType@@W4EnumSpeed@@@Z, ??0Channel@@QAE@XZ, ??0Chunk@@QAE@ABV0@@Z, ??0Chunk@@QAE@KK_K0KKW4EnumChunkType@@W4EnumChunkState@@KK@Z, ??0Chunk@@QAE@PAVRaidObject@@PAVArray@@PAVLogicalDrive@@_K3W4EnumChunkType@@KW4EnumChunkState@@KK@Z, ??0Chunk@@QAE@PAVRaidObject@@PAVLogicalDrive@@AAVSimpleXmlParser@@@Z, ??0Chunk@@QAE@PAVRaidObject@@PAVLogicalDrive@@_K2W4EnumChunkType@@KW4EnumChunkState@@KK@Z, ??0Chunk@@QAE@XZ, ??0ChunkSpec@@QAE@KK_K0KW4EnumChunkType@@K@Z, ??0ChunkSpec@@QAE@Uchunkspec@@@Z, ??0ChunkSpec@@QAE@XZ, ??0DynamicBuffer@@QAE@K@Z, ??0DynamicBuffer@@QAE@PAXK@Z ...
+
+storectrl.dll  [EXE x86 CUI] 295720 bytes
+   timestamp 0x5c0f824e  linker 8.0  sections 3  auth YES
+   version: StoreLibTest | 4, 15, 0, 0 | LSI Corporation
+   imports: 4 functions from 1 dlls: kernel32.dll
+
+storelib.dll  [DLL x86 GUI] 288920 bytes
+   timestamp 0x4c3c6e02  linker 8.0  sections 5  auth YES
+   version: StoreLib | 3, 62, 0, 0 | LSI Corporation
+   imports: 113 functions from 3 dlls: kernel32.dll, ole32.dll, oleaut32.dll
+   exports (1): ProcessLibCommand
+
+storelib2.dlz: NOT A PE ('DOS Header magic not found.')
+
+storelibir-2.dll  [DLL x86 GUI] 173104 bytes
+   timestamp 0x4abb0af4  linker 8.0  sections 3  auth YES
+   version: StoreLibIR-2 | 1, 14, 0, 0 | LSI Corporation
+   imports: 7 functions from 3 dlls: kernel32.dll, ole32.dll, oleaut32.dll
+   exports (1): ProcessLibCommandIR2
+
+storelibir.dll  [DLL x86 GUI] 166960 bytes
+   timestamp 0x4a7aa2d1  linker 8.0  sections 3  auth YES
+   version: StoreLibIR | 4, 30, 0, 0 | LSI Corporation
+   imports: 7 functions from 3 dlls: kernel32.dll, ole32.dll, oleaut32.dll
+   exports (1): ProcessLibCommandIR
+
+unins000.exe  [EXE x86 GUI] 719952 bytes
+   timestamp 0x2a425e19  linker 2.25  sections 8  auth YES
+   version: Setup/Uninstall | 51.52.0.0 | 
+   imports: 425 functions from 17 dlls: advapi32.dll, comctl32.dll, comdlg32.dll, gdi32.dll, kernel32.dll, mpr.dll, ole32.dll, oleaut32.dll, shell32.dll, user32.dll, version.dll

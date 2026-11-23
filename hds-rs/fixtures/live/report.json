@@ -1,0 +1,42 @@
+{
+  "drives": [
+    {
+      "bus": "sata",
+      "health": null,
+      "id": "sk-hynix-sc311-sata-256gb:md8bn12821280bi0f",
+      "model": "SK hynix SC311 SATA 256GB",
+      "performance": 80,
+      "power_on_hours": null,
+      "remaining_days": null,
+      "temperature_c": null,
+      "verdict": "unknown",
+      "warnings": 5
+    },
+    {
+      "bus": "sata",
+      "health": null,
+      "id": "st500lm021-1kj152:w62d6f0r",
+      "model": "ST500LM021-1KJ152",
+      "performance": 91,
+      "power_on_hours": null,
+      "remaining_days": null,
+      "temperature_c": null,
+      "verdict": "unknown",
+      "warnings": 5
+    },
+    {
+      "bus": "sata",
+      "health": null,
+      "id": "st4000vx000-2ag166:zgy8a4b5",
+      "model": "ST4000VX000-2AG166",
+      "performance": 91,
+      "power_on_hours": null,
+      "remaining_days": null,
+      "temperature_c": null,
+      "verdict": "unknown",
+      "warnings": 5
+    }
+  ],
+  "engine": "0.6.0+hds-5.30.8",
+  "schema_version": 1
+}

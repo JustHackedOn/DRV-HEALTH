@@ -1,0 +1,15 @@
+# build output
+hds-rs/target/
+target/
+
+# local snapshot/artefact trees
+home/
+.freebuff/
+
+# local db/env
+*.db
+*.db-shm
+*.db-wal
+hds-rs/fixtures/local/
+.env
+.DS_Store

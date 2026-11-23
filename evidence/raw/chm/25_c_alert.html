@@ -1,0 +1,50 @@
+<html>
+<head>
+<link rel="stylesheet" href="default.css" type="text/css">
+<title>Configuration: Alerts</title>
+</head>
+<body bgcolor=white link=black vlink=black alink=black text=black TOPMARGIN=0 MARGINWIDTH=0 MARGINHEIGHT=0 LEFTMARGIN=0 RIGHTMARGIN=0>
+<TABLE border=0 width=100% cellspacing=0 cellpadding=0><tr><td valign=top><table border=0 cellspacing=0 cellpadding=0><tr><td class=box>
+
+<font size=5><p align=left>Configuration: Alerts</font></p>
+
+<center><img src=img_17_c_alert.gif ALT="Alerts"></center><br>
+
+<p>One of the most important features of Hard Disk Sentinel is to make alerts or execute tasks when a problem is found. This way the problems can be recognized and avoided and by using automatic tasks, the files can be archived to prevent data loss. Many different tasks can be connected to any problem.</p>
+
+<p><b>When failure expected</b>: this event occurs on a hard disk if any critical S.M.A.R.T. parameter exceeded the <a href=51_vendorraw.html>threshold defined by the manufacturer</a>. At this moment, the hard disk should be immediately replaced. <b>Note:</b> at this time, the hard disk health is already decreased to 0%. <b>Note:</b> this function is available only in the registered version.</p>
+
+<p><b>When disk condition is low</b>: this event occurs on a hard disk if the <a href=52_cond.html>health value</a> is lower than the configured <a href=24_c_tti.html>yellow or red level</a>. <b>Note:</b> this function is fully available only in the registered version. In the unregistered version, only the yellow level can be selected to initiate an alert.</p>
+
+<p><b>When temperature is high</b>: this event occurs on a hard disk if the temperature is increased above the configured <a href=24_c_tti.html>yellow or red level</a>. <b>Note:</b> this function is fully available only in the registered version. In the unregistered version, only the yellow level can be selected to initiate an alert.</p>
+
+<p><b>When a new log entry is added</b>: this event occurs on a hard disk when a critical S.M.A.R.T. attribute degrades and this problem is logged into the <a href=14_log.html>log of the hard disk</a>. <b>Note:</b> this function is available only in the registered version.</p>
+
+
+<p><b>When free disk space is low</b>: this event occurs on a logical drive if the amount of free space is under the configured threshold. <b>Note:</b> this function is available only in the registered version. It is possible to configure the free disk space threshold globally (one setting for all logical drives) or it is possible to set different free disk space thresholds for each logical drives <!-- 070906 -->(by using % or megabytes (1024 x 1024 bytes) as unit):</p>
+
+<center><img src=img_18_c_fst.gif ALT="Free space thresholds"></center><br>
+
+<p>It is possible to select the sound alert to use. This can be any sound file supported by the system (eg. wav, mid, mp3, wma) and Hard Disk Sentinel will use it as an alert.</p>
+
+<p>If the <b>Repeat sound alert</b> option is enabled, the application will repeat the sound alert continuously until the user confirms the sound alert by disabling the sound alerts (from the <a href=07_quickmenu.html>quick menu</a> or from the <a href=08_mainwindow.html>main window</a>). This way the reason(s) of the sound alerts are displayed and the user can examine them before he can disable further sound alerts. The use of this function is recommended on servers where there is no local user - but people may notice the sound alert and the remote alert is not possible.</p>
+
+<p>The <b>Use PC speaker</b> option enables the use of the internal PC speaker ("buzzer") instead of the sound card. This way there is no need to attach external speakers to the computer. The use of this function is recommended on servers (combined with the previous option). <b>Note</b>: if this function is enabled, the sound alert will be a double 1000 Hz "beep-beep" instead of playing sound file on the PC speaker. <b>Note</b>: some computers (especially notebooks) may not have PC speaker. Please always ensure that the sound alert is audible on your system.</p>
+
+<p>By using the <b>Test Sound Alert</b> button, it is possible to test the configured sound alert (play sound file or use the PC speaker). If the alert is not audible, it may be needed to verify cables and speakers or change configuration.</p>
+
+<p>It is possible to send scheduled <a href=26_c_msg.html>status e-mail</a> which contains the current configuration and status of all hard disks. Hard Disk Sentinel automatically send the e-mail later if the e-mail cannot be sent at the configured time because of the computer was not working or in case of a network problem. <b>Note:</b> this function is available only in the registered version.</p>
+
+<p>If the <b>Send/display message</b> option is used for any problem, the message will be displayed and/or delivered according the <a href=26_c_msg.html>configured message settings</a>.</p>
+
+<p>If the <b>Panic backup</b> option is enabled, the <a href=33_op1.html>configured tasks</a> will be executed automatically when a problem is found. It is possible to define different tasks based on the problematic hard disk. <b>Note:</b> This function is available only in the PROFESSIONAL version.</p>
+
+<p>If the <b>Shut down</b> option is enabled, the computer will be automatically turned off (shut down) to prevent further problems. Of course the appication waits all other tasks to complete before shutting down the computer. There is a one minute countdown before shut down and it is possible to cancel the shut down during this time.</p>
+
+<p><b>Important</b>: in each sessions, each problem on each hard disk can initiate alert only once. With other words, if a hard disk temperature reaches yellow level and an alert is enabled for the yellow level, the alerts are executed (eg. sound alert is played or mail is sent etc). If the hard disk cools down below the <a href=24_c_tti.html>threshold</a> and then warms up to yellow level again, that hard disk does not generate alert again. This way it is possible to avoid too much alerts (for example sending too much e-mails) if the hard disk is near the threshold levels. Of course if an other hard disk will warm up to yellow level - a new alert will be generated.</p>
+
+<p>The list of previously handled alerts is cleared every day, at midnight. It means a computer (server) running for a long time (weeks or so) may make one alert per hard disk for each problem every day.</p>
+
+<p>The list of previously handled alerts can be cleared any time from the <a href=08_mainwindow.html>main window</a> and if the software is accessed by using its shortcut on the Desktop or Quick launch. Those actions force Hard Disk Sentinel to re-initialise its internal data and issue the alerts again.</p>
+
+<p></p></td></tr></table></html>

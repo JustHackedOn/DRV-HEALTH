@@ -1,0 +1,33 @@
+[package]
+name = "hds-gui"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+description = "Desktop UI for hds-rs: read-only drive health dashboard"
+
+[dependencies]
+hds-capture = { path = "../hds-capture" }
+hds-core = { path = "../hds-core" }
+hds-probe = { path = "../hds-probe" }
+hds-score = { path = "../hds-score" }
+hds-smart = { path = "../hds-smart" }
+serde = { workspace = true }
+serde_json = { workspace = true }
+tauri = { version = "2", features = [] }
+time = { workspace = true }
+
+[target.'cfg(windows)'.dependencies]
+hds-probe-windows = { path = "../hds-probe-windows" }
+
+[target.'cfg(target_os = "linux")'.dependencies]
+hds-probe-linux = { path = "../hds-probe-linux" }
+
+[target.'cfg(target_os = "macos")'.dependencies]
+hds-probe-macos = { path = "../hds-probe-macos" }
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[lints]
+workspace = true

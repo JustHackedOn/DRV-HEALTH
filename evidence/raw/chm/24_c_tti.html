@@ -1,0 +1,27 @@
+<html>
+<head>
+<link rel="stylesheet" href="default.css" type="text/css">
+<title>Configuration: Thresholds / tray icon</title>
+</head>
+<body bgcolor=white link=black vlink=black alink=black text=black TOPMARGIN=0 MARGINWIDTH=0 MARGINHEIGHT=0 LEFTMARGIN=0 RIGHTMARGIN=0>
+<TABLE border=0 width=100% cellspacing=0 cellpadding=0><tr><td valign=top><table border=0 cellspacing=0 cellpadding=0><tr><td class=box>
+
+<font size=5><p align=left>Configuration: Thresholds / tray icon</font></p>
+
+<center><img src=img_16_c_tti.jpg ALT="Thresholds and tray icon settings"></center><br>
+
+<p>On this page it is possible to set the visual appearance of the <a href=05_trayicon.html>tray icons</a> depending on the temperature of the device. Each levels have corresponding colors: green, yellow, red - to indicate the relation of the temperature compared the threshold levels.</p>
+
+<p>These global thresholds applied to all devices, unless one (or more) may have defined custom temperature threshold at the <a href=11_temperature.html>Temperature</a> page. Then the custom thresholds used for the particular devices to display the icon and trigger alert (when the threshold reached).</p>
+
+<p>By default, the icon displays the current temperature value of the hard disk (with alternating "flashing" the health symbol: <img src=img_37_red.gif ALT="Alerts"> if the health value is under the configured threshold).</p>
+
+<p>The colors can be configured in three different steps: it is possible to configure the foreground and background color for low temperature (green level), high temperature (red level) and temperature between the low and high settings (yellow level). The threshold values for low and high temperatures can be configured on this page. <!-- 070906 -->Any background or foreground color can be transparent. For this, please specify RED=254, GREEN=254, BLUE=255 in the "Define Custom Colors" dialog. This color will be transparent on both the status window and the tray icon.</p>
+
+<p>It is possible to display a symbol regarding the disk health on the tray icon also. It can be <img src=img_38_green.gif ALT="Green"> (perfect, in case of high health value), <img src=img_37_red.gif ALT="Red"> (poor, in case of low condition) or <img src=img_39_yellow.gif ALT="Yellow"> (acceptable, between the two thresholds). It is possible to select when the health symbol should be displayed - for example to display only if the health is too low (default setting).</p>
+
+<p>If both the temperature and health symbol display is enabled, these two images displayed by turns (for one second, the temperature value is displayed and for one second the symbol of the current health value is displayed). This "flashing" may attract the attention of the user - but it can be disturbing. It is recommended to keep the default setting: to flash the tray icon only in case of a problem.</p>
+
+<p><b>Note:</b>different devices may have <b>custom health thresholds</b> configured too on the <a href=10_overview.html>Overview</a> page. These work like the custom temperature thresholds, overriding the default health level thresholds when the status and alert conditions need to be determined.</p>
+
+<p></p></td></tr></table></html>

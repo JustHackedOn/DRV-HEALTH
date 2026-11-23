@@ -1,0 +1,113 @@
+<html>
+<head>
+<link rel="stylesheet" href="default.css" type="text/css">
+<title>S.M.A.R.T.</title>
+</head>
+<body bgcolor=white link=black vlink=black alink=black text=black TOPMARGIN=0 MARGINWIDTH=0 MARGINHEIGHT=0 LEFTMARGIN=0 RIGHTMARGIN=0>
+<TABLE border=0 width=100% cellspacing=0 cellpadding=0><tr><td valign=top><table border=0 cellspacing=0 cellpadding=0><tr><td class=box>
+
+<font size=5><p align=left>S.M.A.R.T.</font></p>
+
+<p>On the S.M.A.R.T. (Self-Monitoring Analysis and Reporting Technology) page the list of S.M.A.R.T. attributes are displayed for the selected disk drive. Depending on the drive type, connection, different kind of attributes and different sections/values displayed. These provided by the hard disk (or SSD) to reflect the actual status. The list of the attributes defined by the manufacturer - so not all hard disks contain all attributes. The list is fixed, it is not possible to add or remove attributes after the hard disk left the factory. The set of attributes may vary on different hard disks of the same manufacturer but same type hard disks usually have same attribute lists (there may be exceptions, as firmware updates may add/change attributes).</p>
+
+<center><img src=img_07_smart.jpg ALT="S.M.A.R.T. attribute details, flags and trends for selected attribute"></center><br>
+
+<p>From left to right, the list begins with the <b>identifier</b> (number), it can be between 0 and 255. If the attribute directly affects hard disk health status and it can reach a critical level, Hard Disk Sentinel displays a green tick mark (attribute OK) or red X (attribute is not correct) before the number.</p>
+
+<p>Then the <b>name</b> of the attribute is displayed - if it is not unknown. Most attributes are widely used by all (or almost all) manufacturers but the value and meaning of some attributes are unknown because the manufacturer does not release such information.</p>
+
+<p>The <b>Threshold</b> column contains the threshold value for the attribute. If the <b>Value</b> column contains a number which is smaller than the threshold, the attribute is not correct. If the attribute is a critical one, the red X is displayed in this case at the start of this line. In the <b>Worst</b> column, the worst value ever measured is displayed.</p>
+
+<p>In the <b>Status</b> column the current status of the attribute is displayed. It can be:</p>
+
+<ul>
+<li><p>OK: the value is same or greater than the threshold. There is no problem.</p>
+<li><p>OK (Always passing): the threshold is zero so it is not possible to have smaller value. Usually displayed for the attributes indicating only statistical information.</p>
+<li><p>Fail: for a critical attribute the value exceeded the threshold (value is smaller than threshold).</p>
+<li><p>Usage limit exceeded: for a non-critical attribute the value exceeded the threshold (value is smaller than threshold).</p>
+</ul>
+
+<p>In the <b>Data</b> column the raw measured values are displayed. These values are not evaluated by the hard disk. In contrast, the Value column contains an evaluated number which depends on the manufacturer and the hard disk. <!-- 070906 -->These values are displayed in <i>hexadecimal</i> format. It is possible to select <i>decimal</i> values from the menu displayed after a right click on the S.M.A.R.T. table.</p>
+
+<p>When examining the disk condition and <a href=52_cond.html>calculating health value</a>, it is recommended to check the raw values because this way it is possible to have an objective, manufacturer-independent status of the hard disks.</p>
+
+<p>In the <b>Offset</b> column, it is possible to specify an offset value (positive or negative). Hard Disk Sentinel will add (subtract) this number for the attribute when evaluate it. This can be used for example during the <a href=55_calibration.html>temperature calibration</a> procedure. There are many options to set the offset value:</p>
+
+<ul>
+<li><p>By using - and + icons: the number decreases or increases by one.</p>
+<li><p>By clicking on the number between the icons: the number can be specified directly in a small window.</p>
+<li><p>If the correct attribute is selected, the + and - buttons and the ENTER can be used to specify the offset value.</p>
+</ul>
+
+<p><b>Note</b>: it is recommended to specify the offset directly by clicking on the number or by pressing ENTER.</p>
+
+<p>The checkbox in the <b>Enable</b> column can be used to enable/disable the attribute. If an attribute is disabled, it does not count into the <a href=52_cond.html>health</a> and <a href=53_perf.html>performance</a> values. Changes (degradations) of disabled attributes will not be saved into the <a href=14_log.html>hard disk log</a>. Because of these, disabling any attribute is NOT recommended.</p>
+
+<p><b>Attention:</b> by using the offsets and the Enable options, the hard disk status may be incorrectly or imprecisely displayed. Only advanced users should modify any of these options.</p>
+
+<p><b>Note:</b> changes of the offsets and Enable options will be saved only in the registered version. If the unregistered version is used, the changes in such options are automatically discarded when the application is re-started.</p>
+
+<p><!-- 070906 -->A text description (with the meaning and importance of the attribute) is displayed in as hint when the mouse is moved over an attribute. After a right click on the table, a pop up menu is displayed with option to keep this description visible for each attributes. The complete list of known S.M.A.R.T. attributes is described <a href=56_attrib.html>in the appendix</a>.<p>
+
+<p>By using the right mouse button, it is possible to copy the information displayed in the table to the clipboard. Later it is possible to paste this information into a text file, e-mail or document. </p>
+
+<font size=5><p align=left>Attribute graph</font></p>
+
+<p>Under the table, the graphical history of the currently selected S.M.A.R.T. attribute is displayed. On this graph it is possible to examine how the attribute changed. The two endpoints of the graph reflect the first measured value (installation day) and the most recent (current) value of the attribute. All other days between these two dates are selected automatically.</p>
+
+<p>Next to the graph, the status flags of the attribute are displayed. All attributes may have one or more status flags. They indicate the main purpose of the attribute. These can be:</p>
+
+<ul>
+<li><p>Critical: the value may decisively affect the health status of the hard disk (eg. number of sectors moved to spare area).</p>
+<li><p>Statistical: the value does not affect directly or indirectly the status (eg. number of power cycles).</p>
+<li><p>Performance: the value may affect performance or speed (eg. power on time, seek time).</p>
+<li><p>Error-rate: usually correctable attributes where the value does not affect directly the health of the hard disk (eg. seek error rate).</p>
+<li><p>Event count: counter value, increases when some events or problems occur (eg. new bad sector is found).</p>
+<li><p>Self Preserving: the value of the attribute is under continuous monitoring.</p>
+</ul>
+
+
+<font size=5><p align=left>Attribute graph views</font></p>
+
+<p>It is possible to display two different kind of numbers. By default, the <b>Display data field</b> is selected, so the raw, manufacturer-independent numbers are displayed. The default mode can be selected on the <a href=30_c_adv.html>advanced options</a> configuration page. The differences between the methods are <a href=51_vendorraw.html>described here</a>.</p>
+
+<font size=4><p align=left>Display data field</font></p>
+
+<p>These values <b>increase</b> in case of a problem because they actually contain the number of problems (for example, number of bad sectors) or events. The graph is ideal if the trend is stagnating.</p>
+
+<p>Many attributes (for example, power on time, drive power cycle count, etc.) are always increasing. This will make the trend of the graph for these attributes to increase also, but it is completely normal. For some (especially statistical) attributes, the number can be very high and then it can fall, it is normal also. The graph is important for the critical attributes (for example reallocated, bad sector count) where the analysis of the previous values can reveal problematic days or period in the lifetime of the disk.</p>
+
+<font size=4><p align=left>Display vendor specific values</font></p>
+
+<p>By examining the number of the numbers in the "Value" column, it is possible to check the trend of the manufacturer-dependent values. These values <b>decrease</b> in case of a problem until they reach the threshold value for the attribute. If the attribute is critical and the threshold is reached, the disk has S.M.A.R.T. problem, at this point the hard disk should be immediately replaced. At this point, the manufacturers should replace the disk under the terms of warranty.</p>
+
+<center><img src=img_08_smart_graph.jpg ALT="Attribute trend: estimated reach of threshold"></center><br>
+
+<p>A dark blue line connects the real measured values. At the bottom of the graph, the threshold is displayed with a yellow line.</p>
+
+<p>If the trend is decreasing, a purple line connects the last measured value with the threshold. This line is drawn based on the previous values (blue line). It indicates an estimated degradation of the hard disk in the future: if the attribute value will be decreased as before, the threshold exceed date (when the value will reach the threshold level) can be easily read.</p>
+
+<p>For example (please see image above), it is possible to read that the hard disk is first examined on 28 Oct 2006. At that time, the value of the Reallocated sectors was 100. On 9 Nov 2006, this value is only 95 (because of many Reallocated sectors, the value changed from 100 to 95). If this trend will continue, this attribute will reach its threshold (36) on 31 Mar 2007 (it is displayed on the right side also so it is easier to read). It means on this date (or sooner) the hard disk must be replaced because of the increasing number of hard disk errors.</p>
+
+<p>The differences between the two methods are <a href=51_vendorraw.html>described here</a>.</p>
+
+<p><b>Note</b> for SCSI hard disks, the S.M.A.R.T. panel contains the statistical information provided by the SCSI hard disk (for example: total bytes read/written, number of read/write errors etc). The graph under the list can be used to examine the trend of any such attribute.</p>
+
+<!-- 130628 --><p>By default, the graph shows values measured at different dates when Hard Disk
+Sentinel was active and could record actual status. The dates are automatically selected and
+the graph is adjusted to show the attribute changes, trends. <br><b>Double click</b> on the graph to display all possible 
+dates. To export all displayed values (in CSV format) with the appropriate dates when they 
+measured, <b>right click</b> on the graph and select the Save option.</p>
+
+
+
+<!-- 070906 --><p>Click between the S.M.A.R.T. table and the graph and drag the mouse to resize the panels.</p>
+
+
+<font size=4><p align=left>Attributes on different devices</font></p>
+
+<p>SCSI, SAS hard disks and SSDs, NVMe SSDs and other special devices (like industrial memory cards, tape drives) usually provide completely different set of attributes and in different format. There is no Value/Threshold/Worst fields (which present on IDE and Serial ATA devices), just attributes and their values. Hard Disk Sentinel identifies the status, the error counters and statistical information for these devices too.</p>
+
+
+
+<p></p></td></tr></table></html>

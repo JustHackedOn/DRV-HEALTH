@@ -1,0 +1,45 @@
+<html>
+<head>
+<link rel="stylesheet" href="default.css" type="text/css">
+<title>Real time performance</title>
+</head>
+<body bgcolor=white link=black vlink=black alink=black text=black TOPMARGIN=0 MARGINWIDTH=0 MARGINHEIGHT=0 LEFTMARGIN=0 RIGHTMARGIN=0>
+<TABLE border=0 width=100% cellspacing=0 cellpadding=0><tr><td valign=top><table border=0 cellspacing=0 cellpadding=0><tr><td class=box>
+
+<font size=5><p align=left>Real time performance</font></p>
+
+<p>On this page, the amount of transferred (read and written) data are displayed both in the current session and since installation. By using this, the daily average write and read amount values are displayed also.</p>
+
+<p>Double click on the displayed installation date to configure installation date for the current hard disk device, allowing the daily read / write statistics to be calculated from the specific installation date.</p>
+
+<p>Hard Disk Sentinel continuously monitors the current write and read speeds and it checks how the current usage is stressing for the hard disk. This is displayed in a percentage (%) value, just like the user can examine the CPU usage in the task manager.</p>
+
+<p>When Hard Disk Sentinel detects a write operation, an <b>orange</b> "led" and the current write speed are displayed. In case of a read operation the read speed and a <b>light blue</b> "led" are displayed. Of course these colors are independent from the hard disk health status.</p>
+
+<p>Based on the current transfer rate and the current disk usage the application estimates a possible (theoretical) maximum transfer rate, which may be reached as a peak transfer rate for a short time. This value is calculated by this formula: (estimated max. transfer rate) = (current transfer rate) / (current disk usage %). For example, if the disk is transferring data with 20 MB/sec and the current disk usage is 50%, then the estimated maximum transfer rate is 40 MB/sec. To increase precision, the values calculated by low disk usage are automatically ignored. This is a theoretical maximum value, some devices, caches or other applications may affect this value.</p>
+
+<p>The graphs on the bottom show the actual value of disk activity / transfer rate with <b>light blue</b> line and an average value with <b>red</b> line (average of the last measured actual values).</p>
+
+<p>For example, if you start a copy operation, you may see that the cyan line jumps immediately (reflecting that the operation is active) and the red line follows it slower. This average is useful in case of high number of disk operations at the same time (for example if different software constantly access the hard disk) as then this average may reflect the disk activity / transfer rate better - instead of the constantly changing actual values.</p>
+
+<p>The current disk transfer rate and the disk usage graphs can be useful in many cases. For example:</p>
+
+
+<ul>
+<li><p>When using two or more hard disks, it can be examined which disks are active and which speed they are operating. Eg. if the system is installed on the first hard disk and the other hard disk(s) have an application which generates huge traffic, the disk usage for the application can be checked easily. During a constant load, the current usage of the system hard disk can be also examined, revealing too much virtual memory usage.</p>
+
+<li><p>During a copy between two different hard disks. The transfer rate and speed of the two disks can be compared and this may reveal which drive is slower than the other.</p>
+
+<li><p>During burning data to optical storage: to verify the real data transfer rate (burn speed) and to check how big the disk usage is. Lower disk usage means that a higher burning speed can be selected.</p>
+
+<li><p>On a server (file or database server with huge load) it is possible to examine the usage and the transfer rate of the disk(s). This will help the administrator to decide if a new (faster) hard disk is required in case of adding new clients.</p>
+
+<li><p>If during a constant speed operation (for example burning to DVD) the disk usage is constantly rising and falling (there are many spikes in the graph), the data on the hard disk may be very fragmented and defragmentation is recommended. (also too high virtual memory usage may cause this problem).</p>
+
+</ul>
+
+<p><b>Note:</b> the real time performance monitoring depends on the current operating system. It is not available under Windows 95/98/ME. On some external disks (for example, pendrive or memory card) this function is not supported.</p>
+
+<p><b>Note:</b> Real-time performance monitoring depends on Windows performance counter objects function, it is independent from the actual health status of the hard disk. If this function is disabled in Windows or the performance counters are corrupted or missing, the Real-time performance monitoring is unavailable. For more information, please check <a href="http://www.hdsentinel.com/faq.php#perf" target=_blank>No Performance information displayed. What is wrong?</a> section in the Frequently Asked Questions page.</p>
+
+<p></p></td></tr></table></html>

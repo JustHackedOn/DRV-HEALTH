@@ -1,0 +1,115 @@
+<html>
+<head>
+<link rel="stylesheet" href="default.css" type="text/css">
+<title>Tests - General information</title>
+</head>
+<body bgcolor=white link=black vlink=black alink=black text=black TOPMARGIN=0 MARGINWIDTH=0 MARGINHEIGHT=0 LEFTMARGIN=0 RIGHTMARGIN=0>
+<TABLE border=0 width=100% cellspacing=0 cellpadding=0><tr><td valign=top><table border=0 cellspacing=0 cellpadding=0><tr><td class=box>
+
+<font size=5><p align=left>Tests - General information</font></p>
+
+<p><b>How it is possible that the health of the hard disk is low, the <a href=57_desc.html>text description</a> 
+shows the bad sectors but the tests do not show any problems?</b></p>
+
+<p>When the hard disk finds a bad sector, it tries to save (reallocate) the contents from the sector to the spare
+area. When this completes, the original sector location is marked and disk does not use it any longer: all
+further read and write operations are redirected to the spare sector. This way the tests (which does not
+only mean tests of this software) can only access this modified surface. In an optimal situation the surface
+is really perfect - the problems are fixed, bad areas are no longer used. Problem can be caused only if
+the bad area is relatively large (thus the health is low) and more and more problems (for example
+weak and bad sectors) born. To fix these issues, it is receommended to use the tests built into Hard Disk Sentinel
+because they can verify and fix the problems under a controlled environment. For more information about
+problems, please check the <a href=57_desc.html>text description</a> section.</p>
+
+<p>All tests are designed to reveal disk problems. The health is calculated based on the problems found with
+the hard disk, the test may cause <b>decrease</b> of health. The health could increase only if the problems
+would become "hidden" (but not fixed!). This is not possible - except if the drive had weak sectors before the test
+and their count can decrease (even back to zero). The count of other problems detected (and fixed) by the hard disk cannot
+be decreased and would not be good, but by using the "offset" column on the S.M.A.R.T. page these 
+problems can be ignored if the drive status is stable. For more information, please check the <a href=57_desc.html>
+text description</a> and the <a href=55_calibration.html>temperature calibration</a> sections.</p>
+
+<p><b>Why does the test find more or less bad sectors than displayed in the text description?</b></p>
+
+<p>The bad sectors appear in the text description are already reallocated by the hard disk, which are no longer used.
+The bad sectors revealed by the test are still on active surface so these can potentially cause data loss.
+Our goal is to force the hard disk to reallocate these sectors also to prevent their future use.
+Usually the disk works better (even its health value may <i>decrease</i> because of the reallocation).</p>
+
+<p><b>Can the health be improved? Can it be restored to 100 % ?</b></p>
+
+<p>If the hard disk had weak sectors, their status can be improved during the tests. This may result in increased
+health value - even to 100 % if there were no other problems found with the drive. In all other cases, the
+health may decrease if the status of the drive is not stable and newer problems are revealed.</p>
+
+<p>If the drive is stable: the health does not change even after many passes of the write tests, the previous
+problems may be cleared on the S.M.A.R.T. page by using the Offset column. This way the health can restored to 100 %.</p>
+
+<p>Warranty replacement is possible only at 0 % health. If the health is higher (but still low) it
+is recommended to start the tests (even many times) to reveal further, currently not detected problems.</p>
+
+<p><b>Why it is good to use the disk tests of Hard Disk Sentinel? Why it is not enough to simply copy files (to force reallocation)?</b><p>
+
+<p>During the tests in the software, the hard disks are under better control and monitoring compared to plain file operations.
+The file system is unmounted to prevent the operating system and other software from accessing the disk and the status
+of the file system (for example fragmentation) does not affect the test. The performance of the blocks, retry count
+and disk health and tempearature are all factors which are continuously monitored during the tests. It is even possible
+to inspect the sector contents any time. Like surgery is only possible in hospital - hard disk testing and repair has
+its own controlled environment.
+</p>
+
+
+<font size=4><p align=left>Types Of Tests</font></p>
+
+<p>Generally, two different tests are available: <a href=58_test.html><b>hardware self test</b></a>, and 
+<a href=61_surfacetest.html><b>software testing</b></a> (both are available in Hard Disk Sentinel). 
+The later category contains the <a href=60_seektest.html><b>random seek time</a></b> test also, which
+is a special test as it does not verifies the surface, just the seek capabilities of the drive.</p>
+
+<p>The <b>hardware</b> tests can be better than software methods because they can examine the disk 
+system and components (for example head, servo, electric components and so) by a special way
+which is not possible by software methods. It does not affect the stored information so they
+can be used any time (on IDE and S-ATA hard disks which support them), without any special preparation or backup.
+The use of hardware tests are recommended periodically, especially on perfect (or near perfect) disks
+to reveal any hidden problems.</p>
+
+<p>In some cases, these hardware tests (Disk -> Short self test, Disk -> Extended self test) are not 
+available, not supported or they result in an error quickly 
+even in relatively low number of problems. No further information is returned about the result,
+for example it is not possible to list the sector(s) which are damaged.
+In such case, an appropriate software testing method is required.</p>
+
+<p>When we speak about <b>software</b> testing, it is important to know that the WRITE operation affecting
+the disk surface is the most important: this forces the hard disk to verify the integrity of the data sector,
+reallocate it if required and repair weak sector. Because of this, all READ type tests (for example,
+scandisk but the format also) cannot be used to repair disk problems (and in many cases they even 
+can't detect such problems). Scandisk verifies and fixes <i>logical</i> errors only (file system related errors)
+which are not really connected to physical disk status, errors (this is why they usually vanish after
+complete re-partition and re-format of the disk).</p>
+
+<p>The WRITE tests are usually destructive as they need to overWRITE the stored data. In all cases
+be very careful before starting any of such disk tests, it is important to backup all data!</p>
+
+<p>The software tests are recommended to use less frequently compared to hardware tests. Software tests are useful when
+<ul>
+<li>new empty hard disk is installed in the system 
+<li>hardware self tests complete with error
+<li>the hard disk is suspicious (for example, making weird noises) and/or its health changes
+<li>it is required to refresh the stored data on hard disk or SSD/flash device (without erasing data) 
+which is recommended to use periodically to prevent the cells to "forget" the stored information.
+Its frequency is based on the actual usage of the device.
+</ul>
+
+<p>In such cases, it is recommended to use the read test first which does not affect stored information.
+The read test cannot fix any errors but can show which areas of the drive are not perfect, damaged
+and/or slowly accessible and shows the temperature and performance characteristics of the drive.
+The real verify and fix of errors is possible later by a suitable write test. In case of more problems,
+it is recommended to backup the data and use the reinitialise disk surface test (even with a level 3 or
+higher). Other software may (incorrectly) call a simpler version of this test as <i>low level format</i>.
+</p>
+
+<p><b>IMPORTANT: The developer offers no warranty on the stored data on any disks!</b> 
+Under all circumstances it is recommended to backup ALL DATA and read the description for the tests carefully
+before starting any of the tests.</p>
+
+<p></p></td></tr></table></html>

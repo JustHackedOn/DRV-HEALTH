@@ -1,0 +1,134 @@
+<html>
+<head>
+<link rel="stylesheet" href="default.css" type="text/css">
+<title>S.M.A.R.T. attributes</title>
+
+<style>
+TR.rh { background-color: #ffffff; height=18 }
+TR.rw { background-color: #f0f0f0; height=18 }
+TD.fe { font: 80% arial; text-align: left;  }
+</style>
+
+</head>
+<body bgcolor=white link=black vlink=black alink=black text=black TOPMARGIN=0 MARGINWIDTH=0 MARGINHEIGHT=0 LEFTMARGIN=0 RIGHTMARGIN=0>
+<TABLE border=0 width=100% cellspacing=0 cellpadding=0><tr><td valign=top><table border=0 cellspacing=0 cellpadding=0 width=99%><tr><td class=box>
+
+<font size=5><p align=left>S.M.A.R.T. attribute list (ATA)</font></p>
+
+<p>This is the list of all known  attributes supported by IDE and Serial ATA hard disks. <b>Note</b>: some manufacturers may use the attributes for different purposes also. Attributes not listed here are "vendor specific" attributes (their purpose is not known).</p>
+
+<p><table border=0 width=100% cellspacing=0 cellpadding=4>
+
+<tr class=rh><td class=fe width=50>1</td><td class=fe><b>Raw Read Error Rate</b></td><td class=fe>Errors occured while reading raw data from a disk<br>Indicate problem with the disk surface or the read/write heads.<br><i>Critical attribute</i>
+</td></tr><tr class=rw><td class=fe>2</td><td class=fe><b>Throughput Performance</b></td><td class=fe>General throughput performance of the hard disk<br>Indicate problem with motor, servo or bearings.
+</td></tr><tr class=rh><td class=fe>3</td><td class=fe><b>Spin Up Time</b></td><td class=fe>Time needed by spindle to spin-up to full RPM<br>Indicate problem with motor or bearings.<br><i>Critical attribute</i>
+</td></tr><tr class=rw><td class=fe>4</td><td class=fe><b>Start/Stop Count</b></td><td class=fe>Count of start/stop cycles of spindle<br>This value does not directly affect the condition of the drive.
+</td></tr><tr class=rh><td class=fe>5</td><td class=fe><b>Reallocated Sector Count<br>(Reallocated Sectors Count)</b></td><td class=fe>Count of sectors moved to the spare area<br>Indicate problem with the disk surface or the read/write heads.<br><i>Critical attribute</i>
+</td></tr><tr class=rw><td class=fe>6</td><td class=fe><b>Read Channel Margin</b></td><td class=fe>Margin of a channel while reading data<br>The exact function of this attribute is not specified.
+</td></tr><tr class=rh><td class=fe>7</td><td class=fe><b>Seek Error Rate</b></td><td class=fe>Rate of positioning errors of the read/write heads<br>Indicate problem with servo, head. High temperature can also cause this problem.<br><i>Critical attribute</i>
+</td></tr><tr class=rw><td class=fe>8</td><td class=fe><b>Seek Time Performance</b></td><td class=fe>Average time of seek operations of the heads<br>Indicate problem with servo.<br><i>Critical attribute</i>
+</td></tr><tr class=rh><td class=fe>9</td><td class=fe><b>Power-On Time Count</b></td><td class=fe>Total time the drive is powered on<br>The unit of the measure depends on the manufacturer.
+</td></tr><tr class=rw><td class=fe>10</td><td class=fe><b>Spin Retry Count</b></td><td class=fe>Retry count of spin start attempts<br>Indicate problem with motor, bearings or power supply.<br><i>Critical attribute</i>
+</td></tr><tr class=rh><td class=fe>11</td><td class=fe><b>Drive Calibration Retry Count</b></td><td class=fe>Number of attempts to calibrate a drive<br>Indicate problem with motor, bearings or power supply.
+</td></tr><tr class=rw><td class=fe>12</td><td class=fe><b>Drive Power Cycle Count</b></td><td class=fe>Number of complete power on/off cycles<br>This value does not directly affect the condition of the drive.
+</td></tr><tr class=rh><td class=fe>13</td><td class=fe><b>Soft Read Error Rate</b></td><td class=fe>Number of software read errors<br>The number of uncorreactable read errors.
+ </td></tr><tr class=rw><td class=fe>184</td><td class=fe><b>End-to-End error</b></td><td class=fe>Number of parity errors during transfer between the cache RAM and the host.
+ </td></tr><tr class=rh><td class=fe>187</td><td class=fe><b>Reported Uncorrectable Errors</b></td><td class=fe>Errors that could not be recovered using hardware error correction methods.
+ </td></tr><tr class=rw><td class=fe>188</td><td class=fe><b>Command Timeout</b></td><td class=fe>Number of aborted operations due to HDD timeout. Value larger than zero may indicate power supply or data cable connection problems.
+ </td></tr><tr class=rh><td class=fe>189</td><td class=fe><b>High Fly Writes</b></td><td class=fe>Number of unsafe write operations outside the normal head flying range.
+</td></tr><tr class=rw><td class=fe>190</td><td class=fe><b>Airflow Temperature</b></td><td class=fe>Airflow temperature<br>The temperature of the air inside the hard disk housing.
+</td></tr><tr class=rh><td class=fe>191</td><td class=fe><b>Mechanical Shock</b></td><td class=fe>Count of problems caused by mechanical shock<br>Acceleration (for example falling) can cause mechanical shock.
+</td></tr><tr class=rw><td class=fe>192</td><td class=fe><b>Power off Retract Cycle</b></td><td class=fe>Count of power off cycles<br>This value does not directly affect the condition of the drive.
+</td></tr><tr class=rh><td class=fe>193</td><td class=fe><b>Load/Unload Cycle Count</b></td><td class=fe>Count of load/unload cycles<br>Number of cycles the head moved into landing zone position.
+</td></tr><tr class=rw><td class=fe>194</td><td class=fe><b>HDD Temperature</b></td><td class=fe>Disk temperature<br>The temperature inside the hard disk housing.
+</td></tr><tr class=rh><td class=fe>195</td><td class=fe><b>Hardware ECC Recovered</b></td><td class=fe>Count of correctable errors<br>Number of errors corrected by the internal error correcting mechanism.
+</td></tr><tr class=rw><td class=fe>196</td><td class=fe><b>Reallocation Event Count</b></td><td class=fe>Count of sector remap operations<br>Number of all (successful and failed) remap operations.<br><i>Critical attribute</i>
+</td></tr><tr class=rh><td class=fe>197</td><td class=fe><b>Current Pending Sector Count</b></td><td class=fe>Count of unstable sectors<br>These pending sectors may be remapped to the spare area.<br><i>Critical attribute</i>
+</td></tr><tr class=rw><td class=fe>198</td><td class=fe><b>Off-Line Uncorrectable Sector Count</b></td><td class=fe>Count of uncorrectable errors when reading/writing<br>Indicate problem with the disk surface or the read/write heads.<br><i>Critical attribute</i>
+</td></tr><tr class=rh><td class=fe>199</td><td class=fe><b>Ultra ATA CRC Error Count</b></td><td class=fe>Count of errors during data transfer between disk and host<br>Indicate problem with the power supply or data cable.
+</td></tr><tr class=rw><td class=fe>200</td><td class=fe><b>Write Error Rate</b></td><td class=fe>Errors occured while writing raw data from a disk<br>Indicate problem with the disk surface or the read/write heads.
+</td></tr><tr class=rh><td class=fe>201</td><td class=fe><b>Soft Read Error Rate</b></td><td class=fe>Number of software read errors<br>The number of uncorreactable read errors.
+</td></tr><tr class=rw><td class=fe>202</td><td class=fe><b>Data Address Mark Errors</b></td><td class=fe>Number of data address mark errors<br>Number of incorrect or invalid address marks.
+</td></tr><tr class=rh><td class=fe>203</td><td class=fe><b>Run Out Cancel</b></td><td class=fe>Number of data correction errors<br>Invalid error correction checksum found during error correction.
+</td></tr><tr class=rw><td class=fe>204</td><td class=fe><b>Soft ECC Correction</b></td><td class=fe>Number of corrected data errors<br>Errors corrected by the internal error correction mechanism.
+</td></tr><tr class=rh><td class=fe>205</td><td class=fe><b>Thermal Asperity Rate</b></td><td class=fe>Number of thermal problems<br>Total number of problems caused by high temperature.
+</td></tr><tr class=rw><td class=fe>206</td><td class=fe><b>Flying Height</b></td><td class=fe>Head flying height<br>The height of the disk heads above the disk surface.
+</td></tr><tr class=rh><td class=fe>207</td><td class=fe><b>Spin High Current</b></td><td class=fe>Current value during spin up<br>The current needed to spin up the drive.
+</td></tr><tr class=rw><td class=fe>208</td><td class=fe><b>Spin Buzz</b></td><td class=fe>Number of cycles needed to spin up<br>The number of retries during spin up because of low current available.
+</td></tr><tr class=rh><td class=fe>209</td><td class=fe><b>Offline Seek Performance</b></td><td class=fe>Drive performance during offline operations<br>The seek performance of the drive during internal self tests.
+ </td></tr><tr class=rw><td class=fe>211</td><td class=fe><b>Vibration During Write</b></td><td class=fe>Vibration encountered during write operations.
+ </td></tr><tr class=rh><td class=fe>212</td><td class=fe><b>Shock During Write</b></td><td class=fe>Shock encountered during write operations.
+</td></tr><tr class=rw><td class=fe>220</td><td class=fe><b>Disk Shift</b></td><td class=fe>Distance of the disk has shifted relative to the spindle<br>Incorrect disk spin can be cause by mechanical shock or high temperature.
+</td></tr><tr class=rh><td class=fe>221</td><td class=fe><b>G-Sense Error Rate</b></td><td class=fe>Number of mechanical errors<br>Number of errors resulting from shock or vibration.
+</td></tr><tr class=rw><td class=fe>222</td><td class=fe><b>Loaded Hours</b></td><td class=fe>Number of powered on hours<br>This value is constantly increasing (once per every hour).
+</td></tr><tr class=rh><td class=fe>223</td><td class=fe><b>Load/Unload Retry Count</b></td><td class=fe>Number of load/unload operations<br>The number of drive head enters/leaves the data zone.
+</td></tr><tr class=rw><td class=fe>224</td><td class=fe><b>Load Friction</b></td><td class=fe>Mechanical friction rate<br>The rate of friction between mechanical parts. Indicate problem with the mechanical subsystem of the drive.
+</td></tr><tr class=rh><td class=fe>226</td><td class=fe><b>Load-in Time</b></td><td class=fe>Total time the heads are loaded<br>The time while the read/write heads are in the data zone.
+</td></tr><tr class=rw><td class=fe>227</td><td class=fe><b>Torque Amplification Count</b></td><td class=fe>Rate of torque increase<br>Torque increase during the spin up operation of the hard disk.
+</td></tr><tr class=rh><td class=fe>228</td><td class=fe><b>Power-off Retract Count</b></td><td class=fe>Number of power off cycles<br>The number of times the head was retracted as a result of power loss.
+</td></tr><tr class=rw><td class=fe>230</td><td class=fe><b>GMR Head Amplitude</b></td><td class=fe>Head positioning amplitude<br>Head moving distances between operations.
+</td></tr><tr class=rh><td class=fe>231</td><td class=fe><b>Hard Disk Temperature</b></td><td class=fe>Disk temperature<br>The temperature inside the hard disk housing.
+</td></tr><tr class=rw><td class=fe>240</td><td class=fe><b>Head Flying Hours</b></td><td class=fe>Number of head positioning hours<br>Time spent during the positioning of the drive heads.
+</td></tr><tr class=rh><td class=fe>250</td><td class=fe><b>Read Error Retry Rate</b></td><td class=fe>Number of retries during read operations<br>Number of errors found during reading a sector from disk surface.
+ </td></tr><tr class=rw><td class=fe>254</td><td class=fe><b>Free Fall Event Count</b></td><td class=fe>Number of free fall events detected by the accelerometer sensor.
+
+</td></tr></table></p>
+
+<font size=5><p align=left>S.M.A.R.T. attribute list (SCSI)</font></p>
+
+<p>This is the list of all known  attributes supported by SCSI hard disks. <b>Note</b>: some manufacturers may use the attributes for different purposes also. Attributes not listed here are "vendor specific" attributes (their purpose is not known).</p>
+
+<p><table border=0 width=100% cellspacing=0 cellpadding=4>
+
+<tr class=rh><td class=fe>01</td><td class=fe>Buffer over/under run counters
+</td></tr><tr class=rw><td class=fe>02_0000</td><td class=fe>Write errors corrected without substantial delay
+</td></tr><tr class=rh><td class=fe>02_0001</td><td class=fe>Write errors corrected with possible delays
+</td></tr><tr class=rw><td class=fe>02_0002</td><td class=fe>Total write errors
+</td></tr><tr class=rh><td class=fe>02_0003</td><td class=fe>Total write errors corrected
+</td></tr><tr class=rw><td class=fe>02_0004</td><td class=fe>Total write errors corrected by algorythm
+</td></tr><tr class=rh><td class=fe>02_0005</td><td class=fe>Total bytes written
+</td></tr><tr class=rw><td class=fe>02_0006</td><td class=fe>Total uncorrected write errors
+</td></tr><tr class=rh><td class=fe>03_0000</td><td class=fe>Read errors corrected by ECC hardware method
+</td></tr><tr class=rw><td class=fe>03_0001</td><td class=fe>Read errors corrected with possible delays
+</td></tr><tr class=rh><td class=fe>03_0002</td><td class=fe>Total read errors
+</td></tr><tr class=rw><td class=fe>03_0003</td><td class=fe>Total read errors corrected
+</td></tr><tr class=rh><td class=fe>03_0004</td><td class=fe>Total read errors corrected by algorythm
+</td></tr><tr class=rw><td class=fe>03_0005</td><td class=fe>Total bytes read
+</td></tr><tr class=rh><td class=fe>03_0006</td><td class=fe>Total uncorrected read errors
+</td></tr><tr class=rw><td class=fe>04_0000</td><td class=fe>Read reverse errors corrected by ECC hardware method
+</td></tr><tr class=rh><td class=fe>04_0001</td><td class=fe>Read reverse errors corrected with possible delays
+</td></tr><tr class=rw><td class=fe>04_0002</td><td class=fe>Total read reverse errors
+</td></tr><tr class=rh><td class=fe>04_0003</td><td class=fe>Total read reverse errors corrected
+</td></tr><tr class=rw><td class=fe>04_0004</td><td class=fe>Total read reverse errors corrected by algorythm
+</td></tr><tr class=rh><td class=fe>04_0005</td><td class=fe>Total bytes read reverse 
+</td></tr><tr class=rw><td class=fe>04_0006</td><td class=fe>Total uncorrected read reverse errors
+</td></tr><tr class=rh><td class=fe>05_0000</td><td class=fe>Verify errors corrected without substantial delay
+</td></tr><tr class=rw><td class=fe>05_0001</td><td class=fe>Verify errors corrected with possible delays
+</td></tr><tr class=rh><td class=fe>05_0002</td><td class=fe>Total verify errors
+</td></tr><tr class=rw><td class=fe>05_0003</td><td class=fe>Total verify errors corrected
+</td></tr><tr class=rh><td class=fe>05_0004</td><td class=fe>Total verify errors corrected by algorythm
+</td></tr><tr class=rw><td class=fe>05_0005</td><td class=fe>Total bytes verified
+</td></tr><tr class=rh><td class=fe>05_0006</td><td class=fe>Total uncorrected verify errors
+</td></tr><tr class=rw><td class=fe>06_0000</td><td class=fe>Non medium errors
+</td></tr><tr class=rh><td class=fe>07</td><td class=fe>Last error event
+</td></tr><tr class=rw><td class=fe>0B</td><td class=fe>Last deferred error or asynchronous event
+</td></tr><tr class=rh><td class=fe>0D_0000</td><td class=fe>Temperature
+</td></tr><tr class=rw><td class=fe>0D_0001</td><td class=fe>Reference temperature
+</td></tr><tr class=rh><td class=fe>0E_0001</td><td class=fe>Manufacture date (year/week)
+</td></tr><tr class=rw><td class=fe>0E_0002</td><td class=fe>Accounting date
+</td></tr><tr class=rh><td class=fe>0E_0003</td><td class=fe>Specified cycle count over device lifetime
+</td></tr><tr class=rw><td class=fe>0E_0004</td><td class=fe>Accumulated start-stop cycles
+</td></tr><tr class=rh><td class=fe>0F</td><td class=fe>Application client parameter data
+</td></tr><tr class=rw><td class=fe>10</td><td class=fe>Self test results log
+</td></tr><tr class=rh><td class=fe>18</td><td class=fe>Protocol specific port log
+</td></tr><tr class=rw><td class=fe>37_0000</td><td class=fe>Blocks sent to initiator
+</td></tr><tr class=rh><td class=fe>37_0001</td><td class=fe>Blocks received from initiator
+</td></tr><tr class=rw><td class=fe>37_0002</td><td class=fe>Blocks read from cache and sent to initiator
+</td></tr><tr class=rh><td class=fe>37_0003</td><td class=fe>I/O commands with size smaller than segment size
+</td></tr><tr class=rw><td class=fe>37_0004</td><td class=fe>I/O commands with size larger than segment size
+</td></tr><tr class=rh><td class=fe>3E_0000</td><td class=fe>Power on time
+</td></tr><tr class=rw><td class=fe>3E_0008</td><td class=fe>Remaining minutes until next internal test
+</td></tr></table>
+
+
+<p></p></html>

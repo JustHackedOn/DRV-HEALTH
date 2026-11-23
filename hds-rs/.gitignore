@@ -1,0 +1,8 @@
+/target
+**/*.rs.bk
+*.db
+*.db-shm
+*.db-wal
+/fixtures/local
+.env
+.DS_Store

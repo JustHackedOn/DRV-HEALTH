@@ -1,0 +1,50 @@
+<html>
+<head>
+<link rel="stylesheet" href="default.css" type="text/css">
+<title>Configuration: Message settings</title>
+</head>
+<body bgcolor=white link=black vlink=black alink=black text=black TOPMARGIN=0 MARGINWIDTH=0 MARGINHEIGHT=0 LEFTMARGIN=0 RIGHTMARGIN=0>
+<TABLE border=0 width=100% cellspacing=0 cellpadding=0><tr><td valign=top><table border=0 cellspacing=0 cellpadding=0><tr><td class=box>
+
+<font size=5><p align=left>Configuration: Message settings</font></p>
+
+<center><img src=img_19_c_msg.jpg ALT="Message settings"></center><br>
+
+<p>When a problem is found, Hard Disk Sentinel can <a href=25_c_alert.html>send or display alert</a>. On this page, it is possible to configure the types of such alerts. Any combination of the options are possible. <b>Note</b>: at least one alert type should be selected.</p>
+
+<p><b>Send e-mail</b>: in case of a problem, Hard Disk Sentinel will send an e-mail with the problem description. The e-mail will be delivered as configured on the <a href=27_c_email.html>e-mail configuration</a> page. It is possible to dial the default internet connection before sending (it may be neccessary if using dial-up or DSL modem) and it is possible to close (hang) the connection after sending the message. <b>Note</b>: if close connection option is enabled but the connection was already estabilished before sending a mail (the computer was already connected), the connection will NOT be closed.</p>
+
+<p>The user may choose the e-mail type. This can be full HTML report (including images but still less than 50 kbytes for one hard disk), full text report (plain text only) or brief text report. The latter is very small and quick - useful if the message should be delivered via an e-mail -> SMS gateway. <b>Note</b>: the selected report type will be sent as a <a href=25_c_alert.html>daily status e-mail</a>. Also the selected report type (HTML or text) will be saved or sent when the user clicks the corresponding quick button in the <a href=08_mainwindow.html>main window</a>.</p>
+
+<!-- 070906 --><p>It is possible to configure the elements to include in the <i>detailed</i> text or HTML report (if using the registered version). <b>Note</b>: regardless of the configured elements, the <a href=30_c_adv.html>XML report</a> contains all sections.</p>
+
+<p><b>Send message to remote computer</b>: The alert can be sent to any computer in the network (just like when using the NET SEND command). To send and receive such messages, the messenger service needs to run on both the sender and the recipient computers. 
+By using the <b>Select</b> button, it is possible to choose the recipient computer from the local network. This can be slow on larger networks and may be faster to specify the computer name directly (<b>without</b> \\ prefix). It is possible to send a test message to the remote computer to verify the connection. </p>
+
+<p><b>Important</b>: if the remote computer is not accessible (it does not respond because of a network error or a power failure), Hard Disk Sentinel automatically re-sends the message(s) in every 5 minutes until the successful delivery (in the current session). If the user re-start the application, this re-send procedure will be cancelled.</p>
+
+<p><b>Note</b>: the messenger service supports only small messages (up to 254 characters). Usually from this info, the recipient (in most cases, the administrator) can read only the problem description and the sender computer. In such cases, the admininstrator should examine the sender computer for problems. It is recommended to check <i>HDS_problem_log.txt</i> file first in the folder of Hard Disk Sentinel because it has information about previous alerts. It is possible that some (non standard ASCII) characters are displayed incorrectly in the delivered message.</p>
+
+<p><b>Display message on screen</b>: by using this option, the message will be displayed on the screen. Optionally, a custom message can be displayed before the problem description. Hard Disk Sentinel reads this custom message from a text file before displaying the alert. It is recommended on computers which are not connected to the network and the remote send methods are not possible. For example, a custom message can be "Please call administrator on phone XX-XXXXX-XXX and tell him the following information:".</p>
+
+<p><b>Add to Windows event log</b>: the alert added to Windows (application) Event Log. This may help administrators/tools  fetching the Windows event log to get notification about the alerts and issues (registered version only).</p>
+
+<p><b>Run external application or batch file</b>: upon alert, an external configured application (or BAT file) started. It is possible to select (or manually specify the command line) and select if the external application should run "invisible", without displaying its window (registered version only).</p>
+
+<p>In the external application (or BAT file) the following environment variables available, pre-set by Hard Disk Sentinel:<br>
+&nbsp; &nbsp;  HDS_TimeStamp       : date and time of the actual alert in fixed format yyyymmdd hhmmss<br>
+&nbsp; &nbsp;  HDS_TimeStampClean  : date and time of the alert in user-friendly format (current Windows regional setting)<br>
+&nbsp; &nbsp;  HDS_Host            : current host (computer) name<br>
+&nbsp; &nbsp;  HDS_Alert           : the alert (eg. Overheat)<br>
+&nbsp; &nbsp;  HDS_Disk            : affected disk(s)<br>
+&nbsp; &nbsp;  HDS_Threshold       : threshold configured (contain Celsius/Fahrenheit or % symbols)<br>
+&nbsp; &nbsp;  HDS_ThresholdValue  : threshold configured (only the number)<br>
+&nbsp; &nbsp;  HDS_Health          : generic health information of all drives<br>
+&nbsp; &nbsp;  HDS_Partition       : generic partition information of all drives<br>
+&nbsp; &nbsp;  HDS_LowestDiskHealth: the lowest health % value of all drives  
+</p>
+
+
+<p><b>Note</b>: the <a href=25_c_alert.html>daily status e-mail</a> can be e-mail only, regardless of the selected message type(s) on this page.</p>
+
+<p></p></td></tr></table></html>

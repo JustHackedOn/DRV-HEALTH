@@ -1,0 +1,17 @@
+function count: 9317
+func 0x00505070 -> 00505070
+OK   000_func_0x00505070_FUN_00505070.c
+func 0x004fb578 -> 004fb578
+OK   001_func_0x004fb578_FUN_004fb578.c
+func 0x0054bd68 -> 0054bd68
+OK   002_func_0x0054bd68_FUN_0054bd68.c
+func 0x00548e4c -> 00548e4c
+OK   003_func_0x00548e4c_FUN_00548e4c.c
+func 0x00547494 -> 00547494
+OK   004_func_0x00547494_FUN_00547494.c
+OK   005_api_CreateProcessA_CreateProcessA.c
+OK   006_api_ShellExecuteA_ShellExecuteA.c
+OK   007_api_DeviceIoControl_DeviceIoControl.c
+OK   008_api_GetProcAddress_GetProcAddress.c
+OK   009_api_GetProcAddress_GetProcAddress.c
+done. decompiled=10

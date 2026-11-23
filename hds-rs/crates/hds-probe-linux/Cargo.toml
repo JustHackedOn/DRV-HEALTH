@@ -1,0 +1,18 @@
+[package]
+name = "hds-probe-linux"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+description = "Linux raw device backend for hds-rs"
+
+[dependencies]
+hds-core = { path = "../hds-core" }
+hds-smart = { path = "../hds-smart" }
+hds-probe = { path = "../hds-probe" }
+
+[target.'cfg(target_os = "linux")'.dependencies]
+libc.workspace = true
+
+[lints]
+workspace = true

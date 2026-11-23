@@ -1,0 +1,19 @@
+[package]
+name = "hds-score"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+description = "Health, performance, temperature and lifetime scoring for hds-rs"
+
+[dependencies]
+hds-core = { path = "../hds-core" }
+serde.workspace = true
+thiserror.workspace = true
+
+[dev-dependencies]
+hds-capture = { path = "../hds-capture" }
+hds-smart = { path = "../hds-smart" }
+
+[lints]
+workspace = true

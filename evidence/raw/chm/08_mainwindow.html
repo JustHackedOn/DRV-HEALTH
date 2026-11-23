@@ -1,0 +1,79 @@
+<html>
+<head>
+<link rel="stylesheet" href="default.css" type="text/css">
+<title>Main window</title>
+</head>
+<body bgcolor=white link=black vlink=black alink=black text=black TOPMARGIN=0 MARGINWIDTH=0 MARGINHEIGHT=0 LEFTMARGIN=0 RIGHTMARGIN=0>
+<TABLE border=0 width=100% cellspacing=0 cellpadding=0><tr><td valign=top><table border=0 cellspacing=0 cellpadding=0><tr><td class=box>
+
+<font size=5><p align=left>Main window</font></p>
+
+<p>From the main window of Hard Disk Sentinel it is possible to access all features and functions by using the main menu or the quick buttons.</p>
+
+<center><img src=img_01_mainwindow.jpg ALT="Main window with hard disk information"></center><br>
+
+<p>The upper left area contains the list of detected physical disk drives with a quick info about the status (health and temperature). The list contains hard disks, SSDs, hybrid drives and so, including pendrives and memory card readers. Generally the order of the drives follow the list of disk drives as appear in Windows Disk Management to help identification  (except when RAID configuration found by Hard Disk Sentinel and the RAID members displayed - while Windows Disk Management shows only the RAID volume), so devices (even empty card readers) are displayed here by default. After right click, it is possible to customize the list: specify if smaller/larger buttons should be displayed (with different amount of information on them) and also it is possible to uncheck devices to hide them from this list.</p>
+
+<p>The lower left area shows the list of logical drives and their total/free capacity. In addition to physical disk drives, this may contain other drives (for example remote/network drives). By right click (as for the physical disks) it is possible to customize the list.</p>
+
+<p>The horizontal splitter between the top and bottom lists can be used to modify the size of the different panels. If any physical or logical disk is selected by the left mouse button, the details of the disk or drive are displayed on the right, larger information panel.</p>
+
+<p>In the selector panels, the list of drives are updated periodically. This way the quick information of the disks (temperature, condition or free space) reflect the actual, most recent status.</p>
+
+<p>The splitter between the selector and the information panels can be used to change the sizes of these two areas. <b>Note</b>: the application automatically saves the position and size of this window and the position of the splitters. This way next time the window will be displayed as it was previously used.</p>
+
+<p>On the information panel, the details of the currently selected  <a href=09_physdrive.html>physical disk</a> or <a href=16_logdrive.html>logical drive</a> are displayed.</p>
+
+
+
+<p>The main menu has the following options:</p>
+
+<ul>
+<li><p><b>File</b>: from this menu, there is an option to perform <b>automatic update to the latest version</b> (if available), <a href=63_offline.html><b>Open status of offline disks</b></a>, examine the <b>Windows volume/RAID status</b> (for example to verify the status of a logical drive or software RAID), inspect the list of <b>drive connection/removal event log</b> to check when drives connected/removed, both during the active periods of Hard Disk Sentinel and also which happened in inactive state (since the software last started), <a href=64_nas.html><b>Configure NAS Disk Monitoring</b></a> or completely close (stop) Hard Disk Sentinel. </p>
+
+<li><p><b>Disk</b>: it is possible to <b>adjust disk features</b>: adjust the level of <a href=17_acoustic.html>Acoustic Management Configuration</a>, Advanced Power Management or Free-Fall Control sensitivity. The features (if not supported by the drive) are greyed (not selectable). From the Disk menu, it is also possible to start <a href=59_tests.html><b>disk tests</b></a>, including the <b>hardware "built-in" self tests, random seek test and surface tests</b> too. Hard Disk Sentinel Professional has wide range of tests, including simple read scan, overwrite (zero fill, fill with random data or any specific pattern), disk surface reinitialization, disk refresh and disk repair tests, with highly customizable options. It is possible to start disk tests on multiple drives too with some single clicks. By the <b>Online warranty check</b>, it is possible to verify the current warranty status on the webpage of the manufacturer, based on the current disk model and serial number, which displayed on the Information page in Hard Disk Sentinel.</p>
+
+<li><p><b>View</b>: it is possible to select which information panel should be displayed for the selected hard disk.</p>
+
+<li><p><b>Report</b>: a complete text or HTML report can be created by using these options. It is possible to just save (and open immediately) the report or to send it immediatelly in e-mail to any address. By default, the <a href=27_c_email.html>configured recipient address</a> is displayed and the <a href=27_c_email.html>configured mail options</a> are used to transfer the report e-mail. It is possible to save an <b>Authentic disk report</b> which is a certified (HTML format) report to confirm the status one or more disk drives. Designed to sell and buy used disk drives, as it is possible to save (and then verify) the authenticity of the report, to confirm the complete status (including possible errors and lifetime statistics: power on time, start/stop count, amount of written data of the drive when sold.</p>
+
+<li><p><b><a href=43_conf.html>Configuration</a></b>: the features and functions of the application can be configured in this window. The options are arranged into different categories.</p>
+
+<li><p><b>Help</b>: the current, <b>complete help</b> or the <b>About</b> window can be displayed. Also it is possible to contact and initiate secure ordering of a registration key (a 15 digit number, the license code) - and also option to enter this received registration key.</p>
+</ul>
+
+<p>When the mouse pointer is moved over the quick buttons under the main menu, the function of the buttons are displayed in a hint window. By using the buttons, it is possible to do the following tasks:</p>
+
+<ul>
+<li><p><img src=img_41_1.gif ALT="Refresh"> re-detect the complete status of all hard disk drives, regardless of the configured detection frequency, just like if the software would be restarted.</p>
+
+<li><p><img src=img_42_2.gif ALT="Re-enable alerts"> clear the list of <a href=25_c_alert.html>handled alerts</a>, so the alerts will be sent again, the sound alerts will be played again, etc.</p>
+
+<li><p><img src=img_43_3.gif ALT="Show / hide status window"> hide or show the <a href=04_status_window.html>status window</a>.</p>
+
+<li><p><img src=img_49_a.gif ALT="Modify acoustic level"> configure acoustic level of the hard disk (if supported). Higher acoustic level means more noise and faster seek performance, lower acoustic level means less noise but slower seek performance.</p>
+
+<li><p><img src=img_49_b.gif ALT="Seek test"> test drive seek performance, noise and temperature level. The test can be effectively used to "stress" the hard disk by increasing its temperature.</p>
+
+<li><p><img src=img_49_e.gif ALT="Surfece tests"> start different type of hard disk tests to confirm the status or detect and repair problems.</p>
+
+<li><p><img src=img_49_c.gif ALT="Drive tests"> execute hard disk internal self tests to verify critical components and reveal any hidden problems.</p>
+
+<li><p><img src=img_49_f.gif ALT="Warranty check"> verify warranty of the current selected hard disk on the website of the manufacturer.</p>
+
+<li><p><img src=img_44_4.gif ALT="Create and save report"> save full report. The type of report (text or HTML) can be seletected.</p>
+
+<li><p><img src=img_45_5.gif ALT="Send report in e-mail"> send full report in e-mail. The type of report (text or HTML) can be selected.</p>
+
+<li><p><img src=img_49_d.gif ALT="Send test report to developer"> send test report to developer to help further development. Useful to verify problems or detection issues, report possible compatibility issues (if any) and ask help abuot how to improve the current situation.</p>
+
+<li><p><img src=img_46_6.gif ALT="Configuration"> open <a href=43_conf.html>Configuration</a> window.</p>
+
+<li><p><img src=img_47_7.gif ALT="Enable / disable sound alerts"> disable or enable sound alerts for the current session. If "Repeat sound alert" option is enabled, this button can be used to confirm the sound alerts and disable further sound alerts.</p>
+
+<li><p><img src=img_48_8.gif ALT="Help"> open the current help.</p>
+
+<li><p><img src=img_49_9.gif ALT="About"> display the About window.</p>
+</ul>
+
+<p></p></td></tr></table></html>

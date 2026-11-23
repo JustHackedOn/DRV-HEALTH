@@ -1,0 +1,89 @@
+0x01116e8	http://www.seagate.com/www/en-us/products
+0x0111814	http://www.hgst.com
+0x011186c	http://www.iomega-europe.com/eu/default.asp
+0x01118d4	http://www.excelstor.com/product.htm
+0x0111940	http://www.seagate.com/maxtor/
+0x011198c	http://www.nikimi.com/Hard-Disks
+0x01119f8	https://toshiba.semicon-storage.com/eu/product/storage-products.html
+0x0111a8c	http://www.fcpa.fujitsu.com/products/hard-drives
+0x0111ae8	http://www.samsung.com/Products/HardDiskDrive/index.htm
+0x0111b6c	http://www.westerndigital.com/en/products
+0x0122a3c	http://www.samsung.com/semiconductor/minisite/ssd/support/warranty/
+0x0122a98	http://www.hgst.com/portal/site/en/support/warranty
+0x0122ae4	http://support.seagate.com/customer/en-US/warranty_validation.jsp?form=0&serialdata=
+0x0122b68	http://support.wdc.com/warranty/warrantystatus.aspx?lang=en
+0x025d7d0	http://www.indyproject.org/
+0x02ef4a4	https://www.hdsentinel.com/how_to_monitor_network_attached_storage_nas_status.php
+0x02f0320	https://ging.co.jp/
+0x02f033c	http://www.hdsentinel.com
+0x02f0b80	https://ging.co.jp/
+0x02f181c	https://ging.co.jp/product/utility/hdds.html
+0x02f185c	http://www.hdsentinel.com/redir.php?url=
+0x02f18b0	http://www.hdsentinel.hu/register_hard_disk_sentinel
+0x02f1940	https://secure.shareit.com/shareit/cart.html?PRODUCT[300330156]=1
+0x02f9d04	http://www.hdsentinel.
+0x031f1c0	https://ging.co.jp/download/hdsp-manual.pdf
+0x03203e8	http://www.hdsentinel
+0x0323114	https://ging.co.jp/product/utility/hdds.html
+0x032314c	https://www.nigeriadatarecovery.com/drsl-disk-monitor%e2%80%8e/
+0x03231bc	http://www.hdsentinel
+0x03232d8	https://ging.co.jp/inquiry.html
+0x0323354	http://www.hdsentinel.hu/contact.php
+0x032337c	http://www.hdsentinel.com/contact.php
+0x03233f8	https://ging.co.jp/product/utility/hdds.html
+0x0326758	http://www.hdsentinel
+0x032def4	 : http://www.hdsentinel.com/hard_disk_sentinel_dos.php
+0x0332a20	http://www.hdsentinel
+0x038c8e8	 - http://www.hdsentinel.com
+0x03a3bb8	http://www.hdsentinel.com
+0x03bb6f8	<td width=40% align=right><font size=3><a href="https://secure.shareit.com/shareit/cart.html?PRODUCT[300330156]=1&cartcoupon=1&COUPON1=ITCTools&affiliateid=200217794"
+0x03bb828	<br><font size=2><a href="http://www.hdsentinel.com" target=_blank>www.hdsentinel.com</font>
+0x03cafac	It is recommended to install the NVMe SSD driver of the manufacturer from the Driver Zone page: https://www.hdsentinel.com/driverzone.php
+0x03cb3e4	 https://www.hdsentinel.com/driverzone.php
+0x03cb47c	 https://www.hdsentinel.com/hard_disk_case_weak_sectors.php
+0x03cb5e0	 https://www.hdsentinel.com/hard_disk_case_communication_error.php
+0x03cb62c	 https://www.hdsentinel.com/faq.php#trim
+0x03cffdc	http://www.harddisksentinel.com/ip.php
+0x03d000c	http://www.hdsentinel.com/ip.php
+0x03d1990	https://www.hdsentinel.com/redir.php?url=
+0x03d1a08	http://www.hdsentinel
+0x04d9964	Rhttp://ns.adobe.com/xap/1.0/
+0x04d9a2a	<rdf:RDF xmlns:rdf='http://www.w3.org/1999/02/22-rdf-syntax-ns#' xmlns:iX='http://ns.adobe.com/iX/1.0/'>
+0x04d9ad8	  xmlns:pdf='http://ns.adobe.com/pdf/1.3/'>
+0x04d9b7f	  xmlns:photoshop='http://ns.adobe.com/photoshop/1.0/'>
+0x04d9c38	  xmlns:xap='http://ns.adobe.com/xap/1.0/'>
+0x04d9ce3	  xmlns:xapMM='http://ns.adobe.com/xap/1.0/mm/'>
+0x04d9dcf	  xmlns:dc='http://purl.org/dc/elements/1.1/'>
+0x04db127	IEC http://www.iec.ch
+0x04db148	IEC http://www.iec.ch
+0x054415e	    <asmv3:windowsSettings xmlns="http://schemas.microsoft.com/SMI/2005/WindowsSettings">
+0x05447a1	http://www.usertrust.com1
+0x054498a	3http://crl.usertrust.com/AddTrustExternalCARoot.crl05
+0x05449dc	http://ocsp.usertrust.com0
+0x0544b97	http://www.usertrust.com1
+0x0544e29	1http://crl.usertrust.com/UTN-USERFirst-Object.crl05
+0x0544e79	http://ocsp.usertrust.com0
+0x0545035	http://www.usertrust.com1
+0x05452d5	1http://crl.usertrust.com/UTN-USERFirst-Object.crl0t
+0x0545324	1http://crt.usertrust.com/UTNAddTrustObject_CA.crt0%
+0x0545364	http://ocsp.usertrust.com0
+0x05457c4	https://secure.comodo.net/CPS0A
+0x05457f3	0http://crl.comodoca.com/COMODOCodeSigningCA2.crl0r
+0x0545841	0http://crt.comodoca.com/COMODOCodeSigningCA2.crt0$
+0x0545880	http://ocsp.comodoca.com0
+0x0545c7c	http://www.usertrust.com1
+0x0546002	http://www.usertrust.com1
+0x05461eb	3http://crl.usertrust.com/AddTrustExternalCARoot.crl05
+0x054623d	http://ocsp.usertrust.com0
+0x05463f9	http://www.usertrust.com1
+0x0546699	1http://crl.usertrust.com/UTN-USERFirst-Object.crl0t
+0x05466e8	1http://crt.usertrust.com/UTNAddTrustObject_CA.crt0%
+0x0546728	http://ocsp.usertrust.com0
+0x0546b88	https://secure.comodo.net/CPS0A
+0x0546bb7	0http://crl.comodoca.com/COMODOCodeSigningCA2.crl0r
+0x0546c05	0http://crt.comodoca.com/COMODOCodeSigningCA2.crt0$
+0x0546c44	http://ocsp.comodoca.com0
+0x05471ca	http://www.usertrust.com1
+0x054745e	1http://crl.usertrust.com/UTN-USERFirst-Object.crl05
+0x05474ae	http://ocsp.usertrust.com0
+0x054764a	http://www.usertrust.com1

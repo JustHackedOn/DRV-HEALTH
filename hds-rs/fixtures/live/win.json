@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "created_at": "2026-11-23T09:08:26.8768979Z",
+  "host": {
+    "os": "windows",
+    "arch": "x86_64",
+    "elevated": false,
+    "hostname": "DESKTOP-C52J8U6"
+  },
+  "tool": "hds-rs 0.1.0",
+  "drives": [
+    {
+      "identity": {
+        "stable_id": "sk-hynix-sc311-sata-256gb:md8bn12821280bi0f",
+        "os_path": "\\\\.\\PhysicalDrive0",
+        "index": 0,
+        "bus": "sata",
+        "model": "SK hynix SC311 SATA 256GB",
+        "serial": "MD8BN12821280BI0F",
+        "firmware": "70000P10",
+        "capacity_bytes": 0,
+        "smart_capable": false,
+        "smart_enabled": false,
+        "is_removable": false
+      },
+      "ata": {
+        "identify": "QAD/PzfIEAAAAAAAPwAAAAAAAABETUI4MU44MjEyODJCMDBJIEYgIAAAAAAAADA3MDBQMDAxS1NoIG55eGlTIDNDMTFTIFRBIEE1Mkc2IEIgICAgICAgICAgICAgIBCAAEAALwBAAAAAAAYA/z8QAD8AEPz7ABC5////DwAABwADAHgAeAB4AHgAME0AAAAAAAAAAAAAHwAOh4YAXgFAAPwHAABrdAl9Y2BpdAG8Y2B/IAEAAQD+AP7/AAAAAAAAAAAAAAAAAACwMs8dAAAAAAAACAADYAAAzlrgQhR1DfkAAAAAAAAAAAAAAAAAABxAHEAAAAAAAAAAAAAAAAAAACkA8yAJAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABwABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD0AAAAAAABAAAAAAAAAAAAAAAAAAAABAAAAAAAAAAAA/xAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQCgAgAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAApVQ=",
+        "warnings": [
+          {
+            "code": "windows_ata_smart",
+            "message": "SMART READ DATA failed: legacy (The request could not be performed because of an I/O device error. (os error 1117)), pass-through (ATA status 0x51, error 0x04)",
+            "severity": "warning"
+          },
+          {
+            "code": "windows_ata_thresholds",
+            "message": "SMART READ THRESHOLDS failed: ATA status 0x51, error 0x04",
+            "severity": "warning"
+          }
+        ]
+      }
+    },
+    {
+      "identity": {
+        "stable_id": "st500lm021-1kj152:w62d6f0r",
+        "os_path": "\\\\.\\PhysicalDrive1",
+        "index": 1,
+        "bus": "sata",
+        "model": "ST500LM021-1KJ152",
+        "serial": "W62D6F0R",
+        "firmware": "0002YXM1",
+        "capacity_bytes": 0,
+        "smart_capable": false,
+        "smart_enabled": false,
+        "is_removable": false
+      },
+      "ata": {
+        "identify": "Wgz/PzfIEAAAAAAAPwAAAAAAAAA2V0QyRjZSMCAgICAgICAgICAgIAAAAAAEADAwMjBYWTFNVFMwNUwwME0xMjEtSks1MSAyICAgICAgICAgICAgICAgICAgICAgIBCAAEAALwBAAAIAAgcA/z8QAD8AEPz7ABAB////DwAABwADAHgAeAB4AHgAAAAAAAAAAAAAAAAAHwAOjQYATABAAPgBKQBrMGl8I2FpMEm8I2F/ICcAJwCAgP7/AAAAAAAAAAAAAAAAAAAwYDg6AAAAAAAAAAADYAAAAFAAxQOc80YAAAAAAAAAAAAAAAAAABxAHEAAAAAAAAAAAAAAAAAAACkAMGA4OjBgODogIAIAQAEIAQBQBjwKPAAAeAAAAAgAAAAAAP98gAIAAAAACAAAAAAAAAAAAAAAAAAAAACGAIAAAAAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD0QAAAAAABAAAAAAAAAAAAAAAAAAAAgHAAAAAAAAAAAPxAAAAEAAAAAAAAAAAAAAAAAAAAAAAAAAQCAAAAAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAApeo=",
+        "warnings": [
+          {
+            "code": "windows_ata_smart",
+            "message": "SMART READ DATA failed: legacy (The request could not be performed because of an I/O device error. (os error 1117)), pass-through (ATA status 0x51, error 0x04)",
+            "severity": "warning"
+          },
+          {
+            "code": "windows_ata_thresholds",
+            "message": "SMART READ THRESHOLDS failed: ATA status 0x51, error 0x04",
+            "severity": "warning"
+          }
+        ]
+      }
+    },
+    {
+      "identity": {
+        "stable_id": "st4000vx000-2ag166:zgy8a4b5",
+        "os_path": "\\\\.\\PhysicalDrive2",
+        "index": 2,
+        "bus": "sata",
+        "model": "ST4000VX000-2AG166",
+        "serial": "ZGY8A4B5",
+        "firmware": "CV11",
+        "capacity_bytes": 0,
+        "smart_capable": false,
+        "smart_enabled": false,
+        "is_removable": false
+      },
+      "ata": {
+        "identify": "Wgz/PzfIEAAAAAAAPwAAAAAAAAAgICAgICAgICAgICBHWjhZNEE1QgAAAEAAAFZDMTEgICAgVFMwNDAwWFYwMC0wQTIxRzY2ICAgICAgICAgICAgICAgICAgICAgIBCAAEAALwBAAAIAAgcA/z8QAD8AEPz7ABBd////DwAABwADAHgAeAB4AHgAAAEAAAAAAAAAAAAAHwAOjUQAzAhAAPAHbQBrNGF9c2FpNEG8c2F/IN4A3gAAAP7/AAAA/gAQAAAAABAnAACwvsDRAQAAAAAAAAADYAAAAFAAxc3HuOwAAAAAAAAAAAAAAAAAAN5AnEAAAAAAAAAAAAAAAAAAACkAsL7A0bC+wNEgIAIAQAEIAQBQBjwKPAAAPAAAAAgAAAAAAP+dgAIAAHAACAAAAAAAIgAAAACAAAAAAQCgaIAAAAAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAL1QAAAAAABAAAAAAAAAAAAAAAAAAABcFwAAAAAAAAAAfxAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAApYQ=",
+        "warnings": [
+          {
+            "code": "windows_ata_smart",
+            "message": "SMART READ DATA failed: legacy (The request could not be performed because of an I/O device error. (os error 1117)), pass-through (ATA status 0x51, error 0x04)",
+            "severity": "warning"
+          },
+          {
+            "code": "windows_ata_thresholds",
+            "message": "SMART READ THRESHOLDS failed: ATA status 0x51, error 0x04",
+            "severity": "warning"
+          }
+        ]
+      }
+    }
+  ]
+}

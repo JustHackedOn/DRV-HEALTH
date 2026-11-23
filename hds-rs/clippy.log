@@ -1,0 +1,30 @@
+    Checking hds-core v0.1.0 (G:\REA\Hard Disk Sentinel\REA_HDSentinel_Report\hds-rs\crates\hds-core)
+    Checking hds-smart v0.1.0 (G:\REA\Hard Disk Sentinel\REA_HDSentinel_Report\hds-rs\crates\hds-smart)
+    Checking hds-report v0.1.0 (G:\REA\Hard Disk Sentinel\REA_HDSentinel_Report\hds-rs\crates\hds-report)
+    Checking hds-score v0.1.0 (G:\REA\Hard Disk Sentinel\REA_HDSentinel_Report\hds-rs\crates\hds-score)
+    Checking hds-history v0.1.0 (G:\REA\Hard Disk Sentinel\REA_HDSentinel_Report\hds-rs\crates\hds-history)
+    Checking hds-capture v0.1.0 (G:\REA\Hard Disk Sentinel\REA_HDSentinel_Report\hds-rs\crates\hds-capture)
+    Checking hds-probe v0.1.0 (G:\REA\Hard Disk Sentinel\REA_HDSentinel_Report\hds-rs\crates\hds-probe)
+    Checking hds-probe-windows v0.1.0 (G:\REA\Hard Disk Sentinel\REA_HDSentinel_Report\hds-rs\crates\hds-probe-windows)
+    Checking hds-probe-linux v0.1.0 (G:\REA\Hard Disk Sentinel\REA_HDSentinel_Report\hds-rs\crates\hds-probe-linux)
+    Checking hds-probe-macos v0.1.0 (G:\REA\Hard Disk Sentinel\REA_HDSentinel_Report\hds-rs\crates\hds-probe-macos)
+    Checking hds-cli v0.1.0 (G:\REA\Hard Disk Sentinel\REA_HDSentinel_Report\hds-rs\crates\hds-cli)
+warning: unused dependency `hds-probe`
+  --> crates\hds-probe-linux\Cargo.toml:12:1
+   |
+12 | hds-probe = { path = "../hds-probe" }
+   | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   |
+   = note: `cargo::unused_dependencies` is set to `warn` by default
+help: consider removing the dependency on `hds-probe`
+warning: `hds-probe-linux` (manifest) generated 1 warning
+warning: unused dependency `hds-probe`
+  --> crates\hds-probe-macos\Cargo.toml:12:1
+   |
+12 | hds-probe = { path = "../hds-probe" }
+   | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   |
+   = note: `cargo::unused_dependencies` is set to `warn` by default
+help: consider removing the dependency on `hds-probe`
+warning: `hds-probe-macos` (manifest) generated 1 warning
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 7.27s

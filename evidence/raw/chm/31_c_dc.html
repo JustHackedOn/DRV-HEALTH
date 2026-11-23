@@ -1,0 +1,39 @@
+<html>
+<head>
+<link rel="stylesheet" href="default.css" type="text/css">
+<title>Configuration: Disk control</title>
+</head>
+<body bgcolor=white link=black vlink=black alink=black text=black TOPMARGIN=0 MARGINWIDTH=0 MARGINHEIGHT=0 LEFTMARGIN=0 RIGHTMARGIN=0>
+<TABLE border=0 width=100% cellspacing=0 cellpadding=0><tr><td valign=top><table border=0 cellspacing=0 cellpadding=0><tr><td class=box>
+
+<font size=5><p align=left>Configuration: Disk control</font></p>
+
+<center><img src=img_25_c_dc.jpg ALT="Disk control"></center><br>
+
+<p>Hard Disk Sentinel continuously examine the used and free space of the logical drives (partitions). By this information, it is possible to display the amount of used space on the <a href=06_diskicon.html>drive icons</a>. Moreover, a sign according the current disk health is displayed on the drive icons.</p>
+
+<p><b>Modify default hard disk icons</b>: by this option, it is possible to globally enable/disable the use of the extended hard disk icons. If the option is disabled, the original Windows drive icons are used. If enabled, the extended icons are used: the amount of used space and the health icons are displayed on the icons. These icons are displayed in all applications, including the Windows Explorer.</p>
+
+<p><b>Monitor space on network disks</b>: it is possible to examine the free space information on remote disks also and automatically update this information in the logical drive panel of the <a href=08_mainwindow.html>main window</a>.</p>
+
+<p><b>Change default system icon for network disks</b>: after the detection, the icon of the network (remote) drives will reflect the amount of used space.</p>
+
+<p><b>Monitor space on removable disks</b>: it is possible to examine the free space information on removable disks (for example, pendrives, external hard disks, card readers) also and automatically update this information in the logical drive panel of the <a hef=08_mainwindow.html>main window</a>.</p>
+
+<p><b>Change default system icon for removable disks</b>: after the detection, the icon of the removable drives will reflect the amount of used space on them.</p>
+
+<p><b>Note</b>: on remote and most removable drives it is not possible to detect S.M.A.R.T. information. This way the icon represent only used/free space information but not health.</p>
+
+<p><b>Note</b>: checking space on remote and removable drives may be slow (especially if a network drive is not accessible or if the card reader has no card inserted). It is recommended to use these options only if they do not reduce the performance of the system and the application.</p>
+
+<p>It is possible to specify which drives should be excluded from the disk space check and which drives should keep the default disk icon. Please list the drive letters (without : or any spaces) into the corresponding field.</p>
+
+<p><b>Note</b>: Hard Disk Sentinel can detect and modify the icons only if it is running. If the application is closed, the previous drive icons are displayed (original system icons or modified icons if a third party application modified them).</p>
+
+<p><b>Note</b>: some operating systems (for example Windows XP SP1) may not display the correct hard disk icons. Please upgrade to the latest service pack if you encounter this problem.</p>
+
+<!-- 070906 --><!-- 120720 --><p>The <b>Disk icon set</b> option is used to specify the style of <a href=06_diskicon.html>hard disk icons</a> (XP or Vista/7 style) to use in Windows Explorer and in other software showing drive icons. These icons reflect the hard disk health status and the used space.<br>Starting from version 4.10, it is possible to load and use external icon image packages (.HDZ files) and get further information about the icon package (view information supplied by the publisher of the icon package) display an example image, showing the possible icons.</p>
+
+<p><b>Disable detection of USB and SCSI drives</b>: this option is available only for compatibility issues, to disable detection of extended information about special devices. This may include also hard disks/SSDs connected to RAID controllers, configured to RAID arrays or just devices used by some hard disk controllers. In most cases, this option is NOT required as it may prevent detection of hard disk status at all. It may be required only when some (especially older) card readers used as they may respond very slowly to the software. If this happens, please use <b>Report -> Send test report to developer</b> option.</p>
+
+<p></p></td></tr></table></html>

@@ -1,0 +1,239 @@
+
+
+
+  -- Physical Disk Information - Disk: #3: ST3500418AS --
+
+    Hard Disk Summary
+   -------------------
+    Hard Disk Number . . . . . . . . . . . . . . . . : 3
+    Interface  . . . . . . . . . . . . . . . . . . . : USB Attached SCSI (UASP) SAT Standard USB/ATA
+    Vendor Information . . . . . . . . . . . . . . . : VID: 152D, PID: 0583
+    Disk Controller  . . . . . . . . . . . . . . . . : Intel(R) USB 3.0 eXtensible Host Controller - 1.0 (Microsoft) (USB 3.0) [VEN: 8086, DEV: 8C31] Version: 10.0.26100.9711, 10-9-2026
+    Disk Location  . . . . . . . . . . . . . . . . . : Bus Number 0, Target Id 0, LUN 0
+    Hard Disk Model ID . . . . . . . . . . . . . . . : ST3500418AS
+    Firmware Revision  . . . . . . . . . . . . . . . : CC38
+    Hard Disk Serial Number  . . . . . . . . . . . . : 9VMEM09R
+    Total Size . . . . . . . . . . . . . . . . . . . : 476937 MB
+    Power State  . . . . . . . . . . . . . . . . . . : Active
+    Current Temperature  . . . . . . . . . . . . . . : 39 °C
+    Maximum Temperature (Ever Measured)  . . . . . . : 41 °C, 10/29/2026 11:10:09 PM
+    Minimum Temperature (Ever Measured)  . . . . . . : 25 °C, 10/29/2026 10:29:31 PM
+    Maximum Temperature (During Entire Lifespan) . . : 51 °C
+    Power On Time  . . . . . . . . . . . . . . . . . : 769 days, 15 hours
+    Estimated Remaining Lifetime . . . . . . . . . . : 675 days
+    Health . . . . . . . . . . . . . . . . . . . . . : ################---- 80 % (Good)
+    Performance  . . . . . . . . . . . . . . . . . . : #################### 100 % (Excellent)
+
+    3161 errors occurred during data transfer.
+    At this point, warranty replacement of the disk is not yet possible, only if the health drops further.
+    In case of sudden system crash, reboot, blue-screen-of-death, inaccessible file(s)/folder(s), it is recommended to verify data and power cables, connections - and if possible try different cables to prevent further problems.
+    More information: https://www.hdsentinel.com/hard_disk_case_communication_error.php
+    It is recommended to examine the log of the disk regularly. All new problems found will be logged there.
+      It is recommended to continuously monitor the hard disk status.
+
+    ATA Information
+   -----------------
+    Hard Disk Cylinders  . . . . . . . . . . . . . . : 969021
+    Hard Disk Heads  . . . . . . . . . . . . . . . . : 16
+    Hard Disk Sectors  . . . . . . . . . . . . . . . : 63
+    ATA Revision . . . . . . . . . . . . . . . . . . : ATA8-ACS version 4
+    Transport Version  . . . . . . . . . . . . . . . : SATA Rev 2.6
+    Total Sectors  . . . . . . . . . . . . . . . . . : 976773168
+    Bytes Per Sector . . . . . . . . . . . . . . . . : 512
+    Buffer Size  . . . . . . . . . . . . . . . . . . : 16384 KB
+    Multiple Sectors . . . . . . . . . . . . . . . . : 16
+    Error Correction Bytes . . . . . . . . . . . . . : 4
+    Unformatted Capacity . . . . . . . . . . . . . . : 476940 MB
+    Maximum PIO Mode . . . . . . . . . . . . . . . . : 4
+    Maximum Multiword DMA Mode . . . . . . . . . . . : 2
+    Maximum UDMA Mode  . . . . . . . . . . . . . . . : 300 MB/s (6)
+    Active UDMA Mode . . . . . . . . . . . . . . . . : 300 MB/s (6)
+    Minimum Multiword DMA Transfer Time  . . . . . . : 120 ns
+    Recommended Multiword DMA Transfer Time  . . . . : 120 ns
+    Minimum PIO Transfer Time Without IORDY  . . . . : 120 ns
+    Minimum PIO Transfer Time With IORDY . . . . . . : 120 ns
+    ATA Control Byte . . . . . . . . . . . . . . . . : Valid
+    ATA Checksum Value . . . . . . . . . . . . . . . : Valid
+
+    Acoustic Management Configuration
+   -----------------------------------
+    Acoustic Management  . . . . . . . . . . . . . . : Supported
+    Acoustic Management  . . . . . . . . . . . . . . : Enabled
+    Current Acoustic Level . . . . . . . . . . . . . : Max performance and volume (FEh)
+    Recommended Acoustic Level . . . . . . . . . . . : Max performance and volume (FEh)
+
+    ATA Features
+   --------------
+    Read Ahead Buffer  . . . . . . . . . . . . . . . : Supported, Enabled
+    DMA  . . . . . . . . . . . . . . . . . . . . . . : Supported
+    Ultra DMA  . . . . . . . . . . . . . . . . . . . : Supported
+    S.M.A.R.T. . . . . . . . . . . . . . . . . . . . : Supported
+    Power Management . . . . . . . . . . . . . . . . : Supported
+    Write Cache  . . . . . . . . . . . . . . . . . . : Supported
+    Host Protected Area  . . . . . . . . . . . . . . : Supported
+    HPA Security Extensions  . . . . . . . . . . . . : Supported
+    Advanced Power Management  . . . . . . . . . . . : Not supported
+    Extended Power Management  . . . . . . . . . . . : Not supported
+    Power Up In Standby  . . . . . . . . . . . . . . : Not supported
+    48-Bit LBA Addressing  . . . . . . . . . . . . . : Supported
+    Device Configuration Overlay . . . . . . . . . . : Supported
+    IORDY Support  . . . . . . . . . . . . . . . . . : Supported
+    Read/Write DMA Queue . . . . . . . . . . . . . . : Not supported
+    NOP Command  . . . . . . . . . . . . . . . . . . : Not supported
+    Trusted Computing  . . . . . . . . . . . . . . . : Not supported
+    64-Bit World Wide ID . . . . . . . . . . . . . . : 5000C500205BB2E2
+    Streaming  . . . . . . . . . . . . . . . . . . . : Not supported
+    Media Card Pass Through  . . . . . . . . . . . . : Not supported
+    General Purpose Logging  . . . . . . . . . . . . : Supported
+    Error Logging  . . . . . . . . . . . . . . . . . : Supported
+    CFA Feature Set  . . . . . . . . . . . . . . . . : Not supported
+    CFast Device . . . . . . . . . . . . . . . . . . : Not supported
+    Long Physical Sectors (1)  . . . . . . . . . . . : Not supported
+    Long Logical Sectors . . . . . . . . . . . . . . : Not supported
+    Write-Read-Verify  . . . . . . . . . . . . . . . : Supported, Disabled
+    NV Cache Feature . . . . . . . . . . . . . . . . : Not supported
+    NV Cache Power Mode  . . . . . . . . . . . . . . : Not supported
+    NV Cache Size  . . . . . . . . . . . . . . . . . : Not supported
+    Free-fall Control  . . . . . . . . . . . . . . . : Not supported
+    Free-fall Control Sensitivity  . . . . . . . . . : Not supported
+    Service Interrupt  . . . . . . . . . . . . . . . : Not supported
+    IDLE IMMEDIATE Command With UNLOAD Feature . . . : Not supported
+    Nominal Media Rotation Rate  . . . . . . . . . . : 7200 RPM
+
+    SSD Features
+   --------------
+    Data Set Management  . . . . . . . . . . . . . . : Not supported
+    TRIM Command . . . . . . . . . . . . . . . . . . : Not supported
+    Deterministic Read After TRIM  . . . . . . . . . : Not supported
+    Read Zeroes After TRIM . . . . . . . . . . . . . : Not supported
+
+    S.M.A.R.T. Details
+   --------------------
+    Off-line Data Collection Status  . . . . . . . . : Successfully Completed
+    Self Test Execution Status . . . . . . . . . . . : Successfully Completed
+    Total Time To Complete Off-line Data Collection  : 600 seconds
+    Execute Off-line Immediate . . . . . . . . . . . : Supported
+    Abort/restart Off-line By Host . . . . . . . . . : Not supported
+    Off-line Read Scanning . . . . . . . . . . . . . : Supported
+    Short Self-test  . . . . . . . . . . . . . . . . : Supported
+    Extended Self-test . . . . . . . . . . . . . . . : Supported
+    Conveyance Self-test . . . . . . . . . . . . . . : Supported
+    Selective Self-Test  . . . . . . . . . . . . . . : Supported
+    Save Data Before/After Power Saving Mode . . . . : Supported
+    Enable/Disable Attribute Autosave  . . . . . . . : Supported
+    Error Logging Capability . . . . . . . . . . . . : Supported
+    Short Self-test Estimated Time . . . . . . . . . : 1 minutes
+    Extended Self-test Estimated Time  . . . . . . . : 85 minutes
+    Conveyance Self-test Estimated Time  . . . . . . : 2 minutes
+    Last Short Self-test Result  . . . . . . . . . . : Never Started
+    Last Short Self-test Date  . . . . . . . . . . . : Never Started
+    Last Extended Self-test Result . . . . . . . . . : Never Started
+    Last Extended Self-test Date . . . . . . . . . . : Never Started
+    Last Conveyance Self-test Result . . . . . . . . : Never Started
+    Last Conveyance Self-test Date . . . . . . . . . : Never Started
+
+    Security Mode
+   ---------------
+    Security Mode  . . . . . . . . . . . . . . . . . : Supported
+    Security Erase . . . . . . . . . . . . . . . . . : Supported
+    Security Erase Time  . . . . . . . . . . . . . . : 80 minutes
+    Security Enhanced Erase Feature  . . . . . . . . : Supported
+    Security Enhanced Erase Time . . . . . . . . . . : 80 minutes
+    Security Enabled . . . . . . . . . . . . . . . . : No
+    Security Locked  . . . . . . . . . . . . . . . . : No
+    Security Frozen  . . . . . . . . . . . . . . . . : No
+    Security Counter Expired . . . . . . . . . . . . : No
+    Security Level . . . . . . . . . . . . . . . . . : High
+    Device Encrypts All User Data  . . . . . . . . . : No
+    Sanitize . . . . . . . . . . . . . . . . . . . . : Not supported
+    Overwrite  . . . . . . . . . . . . . . . . . . . : Not supported
+    Crypto Scramble  . . . . . . . . . . . . . . . . : Not supported
+    Block Erase  . . . . . . . . . . . . . . . . . . : Not supported
+    Sanitize Antifreeze Lock . . . . . . . . . . . . : Not supported
+    ACS-3 Commands Allowed By Sanitize . . . . . . . : No
+
+    Serial ATA Features
+   ---------------------
+    S-ATA Compliance . . . . . . . . . . . . . . . . : Yes
+    S-ATA I Signaling Speed (1.5 Gps)  . . . . . . . : Supported
+    S-ATA II Signaling Speed (3 Gps) . . . . . . . . : Supported
+    S-ATA Gen3 Signaling Speed (6 Gps) . . . . . . . : Not supported
+    Receipt Of Power Management Requests From Host . : Not supported
+    PHY Event Counters . . . . . . . . . . . . . . . : Supported
+    Non-Zero Buffer Offsets In DMA Setup FIS . . . . : Not supported
+    DMA Setup Auto-Activate Optimization . . . . . . : Not supported
+    Device Initiating Interface Power Management . . : Supported, Disabled
+    In-Order Data Delivery . . . . . . . . . . . . . : Not supported
+    Asynchronous Notification  . . . . . . . . . . . : Not supported
+    Software Settings Preservation . . . . . . . . . : Supported, Enabled
+    Native Command Queuing (NCQ) . . . . . . . . . . : Supported
+    Queue Length . . . . . . . . . . . . . . . . . . : 32
+    NCQ Streaming  . . . . . . . . . . . . . . . . . : Not supported
+    NCQ Autosense  . . . . . . . . . . . . . . . . . : Not supported
+    Automatic Partial To Slumber Translations  . . . : Not supported
+    Rebuild Assist . . . . . . . . . . . . . . . . . : Not supported
+    Hybrid Information . . . . . . . . . . . . . . . : Not supported
+    Device Sleep (DevSleep)  . . . . . . . . . . . . : Not supported
+    DevSleep To ReducedPwrState  . . . . . . . . . . : Not supported
+
+    Disk Information
+   ------------------
+    Disk Family  . . . . . . . . . . . . . . . . . . : Barracuda 7200.12 500418
+    Form Factor  . . . . . . . . . . . . . . . . . . : 3.5" 
+    Capacity . . . . . . . . . . . . . . . . . . . . : 500 GB (500 x 1,000,000,000 bytes)
+    Number Of Disks  . . . . . . . . . . . . . . . . : 1
+    Number Of Heads  . . . . . . . . . . . . . . . . : 2
+    Rotational Speed . . . . . . . . . . . . . . . . : 7200 RPM
+    Rotation Time  . . . . . . . . . . . . . . . . . : 8.33 ms
+    Average Rotational Latency . . . . . . . . . . . : 4.17 ms
+    Disk Interface . . . . . . . . . . . . . . . . . : Serial-ATA/300
+    Buffer-Host Max. Rate  . . . . . . . . . . . . . : 300 MB/seconds
+    Buffer Size  . . . . . . . . . . . . . . . . . . : 16384 KB
+    Drive Ready Time (Typical) . . . . . . . . . . . : 8.5 seconds
+    Average Seek Time  . . . . . . . . . . . . . . . : 8.5 ms
+    Track To Track Seek Time . . . . . . . . . . . . : 1.0 ms
+    Full Stroke Seek Time  . . . . . . . . . . . . . : ? ms
+    Width  . . . . . . . . . . . . . . . . . . . . . : 101.6 mm (4.0 inch)
+    Depth  . . . . . . . . . . . . . . . . . . . . . : 147.0 mm (5.8 inch)
+    Height . . . . . . . . . . . . . . . . . . . . . : 20.0 mm (0.8 inch)
+    Weight . . . . . . . . . . . . . . . . . . . . . : 415 grams (0.9 pounds)
+    Acoustic (Idle)  . . . . . . . . . . . . . . . . : 2.1 Bel
+    Acoustic (Min Performance And Volume)  . . . . . : 2.3 Bel
+    Acoustic (Max Performance And Volume)  . . . . . : 2.3 Bel
+    Required Power For Spinup  . . . . . . . . . . . : 2,000 mA
+    Power Required (Seek)  . . . . . . . . . . . . . : 5.8 W
+    Power Required (Idle)  . . . . . . . . . . . . . : 4.5 W
+    Power Required (Standby) . . . . . . . . . . . . : ? W
+    Manufacturer . . . . . . . . . . . . . . . . . . : Seagate Technology
+    Manufacturer Website . . . . . . . . . . . . . . : http://www.seagate.com/www/en-us/products
+
+    S.M.A.R.T.
+   ------------
+No.  Attribute                Thre.. Value  Worst  Data                Status                   Flags                                                  
+1    Raw Read Error Rate      6      117    85     0000096274FF        OK                       Error-Rate, Performance, Statistical, Critical         
+3    Spin Up Time             0      97     97     000000000000        OK (Always passing)      Statistical, Critical                                  
+4    Start/Stop Count         20     72     72     0000000073F7        OK                       Self Preserving, Event Count, Statistical              
+5    Reallocated Sectors Co.. 36     100    100    000000000000        OK                       Self Preserving, Event Count, Statistical, Critical    
+7    Seek Error Rate          30     86     60     00001A666327        OK                       Error-Rate, Performance, Statistical, Critical         
+9    Power On Time Count      0      79     79     000000004827        OK (Always passing)      Self Preserving, Event Count, Statistical              
+10   Spin Retry Count         97     100    100    000000000000        OK                       Event Count, Statistical, Critical                     
+12   Drive Power Cycle Count  20     86     37     0000000039DD        OK                       Self Preserving, Event Count, Statistical              
+183  SATA Downshift Count     0      100    100    000000000000        OK (Always passing)      Self Preserving, Event Count, Statistical              
+184  End-to-End Error Count   99     100    100    000000000000        OK                       Self Preserving, Event Count, Statistical              
+187  Reported Uncorrectable.. 0      1      1      000000000C59        OK (Always passing)      Self Preserving, Event Count, Statistical              
+188  Command Timeout          0      100    96     0000000300CC        OK (Always passing)      Self Preserving, Event Count, Statistical              
+189  High Fly Writes          0      83     83     000000000011        OK (Always passing)      Self Preserving, Event Count, Error-Rate, Statistical  
+190  Airflow Temperature      45     61     49     0000291E0027        OK                       Self Preserving, Statistical                           
+194  Disk Temperature         0      39     51     000B00000027        OK (Always passing)      Self Preserving, Statistical                           
+195  Hardware ECC Recovered   0      44     26     0000096274FF        OK (Always passing)      Event Count, Error-Rate, Statistical                   
+197  Current Pending Sector.. 0      100    100    000000000000        OK (Always passing)      Event Count, Statistical                               
+198  Off-Line Uncorrectable.. 0      100    100    000000000000        OK (Always passing)      Event Count                                            
+199  Ultra ATA CRC Error Co.. 0      200    200    000000000002        OK (Always passing)      Self Preserving, Event Count, Error-Rate, Performanc.. 
+240  Head Flying Hours        0      100    253    ADDF0000DE42        OK (Always passing)                                                             
+241  Total LBA Written        0      100    253    000082D12A44        OK (Always passing)                                                             
+242  Total LBA Read           0      100    253    0000D4974C03        OK (Always passing)                                                             
+
+    Transfer Rate Information
+   ---------------------------
+    Real time performance monitoring is not supported on this disk.
+

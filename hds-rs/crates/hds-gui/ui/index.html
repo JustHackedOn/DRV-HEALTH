@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="dark light" />
+    <title>hds — drive health</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="topbar">
+      <div class="brand">
+        <span class="brand-glyph" aria-hidden="true"></span>
+        <div class="brand-text">
+          <h1>hds</h1>
+          <p>drive health · SMART · temperature</p>
+        </div>
+      </div>
+      <div class="toolbar">
+        <label class="select-field" for="profile">
+          <span>Profile</span>
+          <select id="profile">
+            <option value="hds">hds · parity</option>
+            <option value="modern">modern</option>
+            <option value="raw">raw values</option>
+          </select>
+        </label>
+        <button id="scan" class="btn btn-primary" type="button">
+          <span class="btn-glyph" aria-hidden="true">⟳</span>
+          Scan drives
+        </button>
+        <button
+          id="theme"
+          class="btn btn-quiet"
+          type="button"
+          aria-label="Switch between light and dark theme"
+          title="Switch theme"
+        >
+          <span aria-hidden="true">◐</span>
+        </button>
+      </div>
+    </header>
+
+    <div id="notice" class="notice" role="status" hidden></div>
+
+    <main id="main">
+      <section id="summary" class="summary" aria-label="Scan summary" hidden></section>
+      <section id="cards" class="cards" aria-label="Drives" aria-live="polite"></section>
+
+      <section id="empty" class="empty">
+        <h2>No scan yet</h2>
+        <p>
+          Scan this machine to read ATA SMART, NVMe health logs and SCSI log pages.
+          Raw device access needs root: without it the dashboard still lists every
+          drive and says exactly what was refused — it never guesses a score.
+        </p>
+        <p class="muted">
+          Already have a capture? Drop its JSON file on this window, or type the path
+          in the footer.
+        </p>
+      </section>
+    </main>
+
+    <footer class="statusbar">
+      <form id="capture-form" class="capture" autocomplete="off">
+        <label for="capture-path">Capture file</label>
+        <input
+          id="capture-path"
+          type="text"
+          placeholder="/tmp/live.json"
+          spellcheck="false"
+          aria-describedby="status"
+        />
+        <button class="btn btn-quiet" type="submit">Open</button>
+      </form>
+      <span id="status" class="status" role="status">ready</span>
+    </footer>
+
+    <dialog id="detail" class="detail" aria-labelledby="detail-model"></dialog>
+
+    <script type="module" src="app.js"></script>
+  </body>
+</html>

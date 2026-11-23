@@ -1,0 +1,31 @@
+<html>
+<head>
+<link rel="stylesheet" href="default.css" type="text/css">
+<title>Hardware Self Tests</title>
+
+<style>
+TR.rh { background-color: #ffffff; height=18 }
+TR.rw { background-color: #f0f0f0; height=18 }
+TD.fe { font: 80% arial; text-align: left;  }
+</style>
+
+</head>
+<body bgcolor=white link=black vlink=black alink=black text=black TOPMARGIN=0 MARGINWIDTH=0 MARGINHEIGHT=0 LEFTMARGIN=0 RIGHTMARGIN=0>
+<TABLE border=0 width=100% cellspacing=0 cellpadding=0><tr><td valign=top><table border=0 cellspacing=0 cellpadding=0 width=99%><tr><td class=box>
+
+<font size=5><p align=left>Hardware Self Tests</font></p>
+
+<p>The hardware self tests built in IDE / Serial ATA / SCSI / SAS hard disks are the perfect solution to test the hard disk status quickly or with very high detail. Usually the short and extended self tests are supported by the hard disks but some models support other (conveyance) self test also. The list of all supported self tests and the estimated time of such tests are displayed on the <a href=13_info.html>Information</a> page of the hard disk.</p>
+
+<p><b>The self tests are non-destructive, they do not affect the data stored on the hard disk.</b> During the test, the hard disk is still usable but may be slower (and vice versa: hard disk usage may make the test much longer. It may be important for a system hard disk where the op. system or other software may cause much read/write operations).</p>
+
+<p>The <i>Short</i> self test verifies the major components of the hard disk (read/write heads, servo, electronics, internal memory, etc). This test takes only some minutes.</p>
+
+<p>The <i>Extended</i> self test performs the above and it has a complete surface scan which reveals the problematic areas (if any) and forces the <a href=57_desc.html>bad sector</a> reallocation. It is recommended to periodically use this test to verify the disk health - especially on a hard disk with less than 100% health.</p>
+
+<p>The <i>Conveyance</i> self test (if supported) performs manufacturer-specific test steps. This usually verifies the mechanical parts of the hard disk to ensure that no handling damage occured.</p>
+
+<p>The date and results (successful completion or the failing hard disk element) of the last self tests are displayed on the <a href=13_info.html>Information</a> page. On this page,
+all supported hard disk tests can be started manually - or it is possible to configure automatic  (scheduled) hard disk tests on the <a href=33_op1.html>Operations</a> page (Professional version only).</p>
+
+<p></p></html>

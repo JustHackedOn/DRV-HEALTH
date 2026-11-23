@@ -1,0 +1,28 @@
+function count: 9317
+needle 'Health:' -> 3 occurrence(s)
+OK   000_Health__FUN_00752418.c
+needle 'Performance:' -> 2 occurrence(s)
+needle 'Remaining lifetime' -> 1 occurrence(s)
+OK   001_Remaining_lifetime_FUN_00752418.c
+needle 'smartctl' -> 1 occurrence(s)
+OK   002_smartctl_FUN_004f4c84.c
+needle 'smartmontools.' -> 1 occurrence(s)
+OK   003_smartmontools__FUN_004f4c84.c
+needle 'detw.dll' -> 1 occurrence(s)
+OK   004_detw_dll_FUN_00533644.c
+OK   005_detw_dll_FUN_0053c75c.c
+needle 'detjmx.dll -detect' -> 1 occurrence(s)
+OK   006_detjmx_dll__detect_FUN_0053fdc0.c
+needle ' -detect ' -> 2 occurrence(s)
+needle 'detect.dll' -> 1 occurrence(s)
+OK   007_detect_dll_FUN_004c9b30.c
+needle '-scan 0 63 -detect' -> 1 occurrence(s)
+OK   008__scan_0_63__detect_FUN_005329d8.c
+needle 'WMIC2' -> 1 occurrence(s)
+OK   009_WMIC2_FUN_004c9b30.c
+OK   010_api_CreateProcessA_CreateProcessA.c
+OK   011_api_ShellExecuteA_ShellExecuteA.c
+OK   012_api_DeviceIoControl_DeviceIoControl.c
+OK   013_api_GetProcAddress_GetProcAddress.c
+OK   014_api_GetProcAddress_GetProcAddress.c
+done. decompiled=15

@@ -1,0 +1,26 @@
+function count: 9317
+func 0x007d5a3c -> 007d5a3c
+OK   000_func_0x007d5a3c_FUN_007d5a3c.c
+func 0x004ca094 -> 004ca094
+OK   001_func_0x004ca094_FUN_004ca094.c
+func 0x0049d238 -> 0049d238
+OK   002_func_0x0049d238_FUN_0049d238.c
+func 0x004052cc -> 004052cc
+OK   003_func_0x004052cc_FUN_004052cc.c
+func 0x00405594 -> 00405594
+OK   004_func_0x00405594_FUN_00405594.c
+func 0x004a2b28 -> 004a2b28
+OK   005_func_0x004a2b28_FUN_004a2b28.c
+func 0x005329d8 -> 005329d8
+OK   006_func_0x005329d8_FUN_005329d8.c
+OK   007_xref_0x007e61a4_FUN_004fa108.c
+OK   008_xref_0x007e61a4_FUN_004f9d88.c
+OK   009_xref_0x007e61a4_FUN_004fa3f8.c
+OK   010_xref_0x007e61a4_FUN_007c7028.c
+OK   011_xref_0x007e61a4_FUN_006fafd4.c
+OK   012_xref_0x007e61a4_FUN_00752418.c
+xref 0x007e61a4 -> 44 reference(s)
+OK   013_xref_0x007e5ea0_FUN_006fafd4.c
+OK   014_xref_0x007e5ea0_FUN_007178d8.c
+OK   015_xref_0x007e5ea0_FUN_006f92ec.c
+OK   016_xref_0x007e5ea0_FUN_007af4fc.c

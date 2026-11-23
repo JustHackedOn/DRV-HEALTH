@@ -1,0 +1,204 @@
+{
+ "forms": {
+  "TFORM1": {
+   "root": "TForm1",
+   "components": 46,
+   "classes": 17
+  },
+  "TFORM2": {
+   "root": "TForm2",
+   "components": 424,
+   "classes": 31
+  },
+  "TFORM3": {
+   "root": "TForm3",
+   "components": 222,
+   "classes": 33
+  },
+  "TFORM5": {
+   "root": "TForm5",
+   "components": 11,
+   "classes": 3
+  },
+  "TFORM6": {
+   "root": "TForm6",
+   "components": 24,
+   "classes": 9
+  },
+  "TFORM7": {
+   "root": "TForm7",
+   "components": 13,
+   "classes": 9
+  },
+  "TFORMADDREG": {
+   "root": "TFormAddReg",
+   "components": 9,
+   "classes": 7
+  },
+  "TFORMALARMDISPLAY": {
+   "root": "TFormAlarmDisplay",
+   "components": 6,
+   "classes": 6
+  },
+  "TFORMCUSTOMTEMP": {
+   "root": "TFormCustomTemp",
+   "components": 18,
+   "classes": 8
+  },
+  "TFORMDATEDIALOG": {
+   "root": "TFormDateDialog",
+   "components": 6,
+   "classes": 5
+  },
+  "TFORMDEVICETYPE": {
+   "root": "TFormDeviceType",
+   "components": 20,
+   "classes": 9
+  },
+  "TFORMDISKTEST": {
+   "root": "TFormDiskTest",
+   "components": 21,
+   "classes": 7
+  },
+  "TFORMDRIVEEVENTS": {
+   "root": "TFormDriveEvents",
+   "components": 13,
+   "classes": 9
+  },
+  "TFORMDRIVESELECT": {
+   "root": "TFormDriveSelect",
+   "components": 16,
+   "classes": 11
+  },
+  "TFORMEVALUATIONNOTICE": {
+   "root": "TFormEvaluationNotice",
+   "components": 16,
+   "classes": 7
+  },
+  "TFORMHINTWINDOW": {
+   "root": "TFormHintWindow",
+   "components": 3,
+   "classes": 3
+  },
+  "TFORMNAS": {
+   "root": "TFormNAS",
+   "components": 17,
+   "classes": 7
+  },
+  "TFORMPROGRESS": {
+   "root": "TFormProgress",
+   "components": 4,
+   "classes": 3
+  },
+  "TFORMPROTECTCONFIG": {
+   "root": "TFormProtectConfig",
+   "components": 12,
+   "classes": 6
+  },
+  "TFORMSEEKTEST": {
+   "root": "TFormSeekTest",
+   "components": 58,
+   "classes": 11
+  },
+  "TFORMSENDRAWREPORT": {
+   "root": "TFormSendRawReport",
+   "components": 15,
+   "classes": 9
+  },
+  "TFORMSERVICESTART": {
+   "root": "TFormServiceStart",
+   "components": 2,
+   "classes": 2
+  },
+  "TFORMTEXTINFO": {
+   "root": "TFormTextInfo",
+   "components": 6,
+   "classes": 5
+  }
+ },
+ "all_classes": {
+  "TLabel": 234,
+  "TCheckBox": 111,
+  "TXiButton": 107,
+  "TMenuItem": 88,
+  "TEdit": 63,
+  "TTabSheet": 55,
+  "TImage": 43,
+  "TPageControl": 23,
+  "TToolButton": 20,
+  "TComboBox": 19,
+  "TListView": 16,
+  "TImageList": 14,
+  "TGroupBox": 14,
+  "TSpinEdit": 13,
+  "TTimer": 12,
+  "TPopupMenu": 12,
+  "TPanel": 11,
+  "TBitBtn": 9,
+  "TQProgressBar": 9,
+  "TRadioButton": 8,
+  "TOpenDialog": 7,
+  "TChart": 7,
+  "TSaveDialog": 6,
+  "TMemo": 5,
+  "TTrackBar": 4,
+  "TScrollBar": 4,
+  "TSplitter": 3,
+  "TBevel": 3,
+  "TResListview": 2,
+  "TMaskEdit": 2,
+  "TColorDialog": 2,
+  "THDSDrawGrid": 2,
+  "TRichEdit": 2,
+  "THeartMachine": 2,
+  "TStatusBar": 2,
+  "TForm1": 1,
+  "TMediaPlayer": 1,
+  "TXPMenu": 1,
+  "TIdSMTP": 1,
+  "TIdSNTP": 1,
+  "TIdAntiFreeze": 1,
+  "TIdHTTPServer": 1,
+  "TIdTCPServer": 1,
+  "TIdSASLLogin": 1,
+  "TIdSSLIOHandlerSocketOpenSSL": 1,
+  "TIdUserPassProvider": 1,
+  "TForm2": 1,
+  "\u0005": 1,
+  "TComboBoxEx": 1,
+  "DownColorBorder": 1,
+  "d\u00c5\u0091pont\u0005Width\u00028\u0000\u0001\u0007Caption\u0014\u0011\u0000\u0000\u0000K\u00c3\u00a9s\u00c5\u0091bb indulhat\u0005Width\u0002A\u0000\u0001\u0007Caption\u0014\b\u0000\u0000\u0000K\u00c3\u00a9": 1,
+  "TFontDialog": 1,
+  "THKStreams": 1,
+  "TForm3": 1,
+  "TPieSeries": 1,
+  "TLineSeries": 1,
+  "TVirtualDrawTree": 1,
+  "TToolBar": 1,
+  "TMainMenu": 1,
+  "TForm5": 1,
+  "TForm6": 1,
+  "TForm7": 1,
+  "TFormAddReg": 1,
+  "TFormAlarmDisplay": 1,
+  "TFormCustomTemp": 1,
+  "TFormDateDialog": 1,
+  "TMonthCalendar": 1,
+  "TFormDeviceType": 1,
+  "TFormDiskTest": 1,
+  "TFormDriveEvents": 1,
+  "TFormDriveSelect": 1,
+  "TFormEvaluationNotice": 1,
+  "TFormHintWindow": 1,
+  "TFormNAS": 1,
+  "TFormProgress": 1,
+  "TProgressWheel": 1,
+  "TFormProtectConfig": 1,
+  "TFormSeekTest": 1,
+  "\u0002\fClientHeight\u0003\u00f0\u0001\u000bClientWidth\u0003\u0018\u0003\u0005Color\u0007\tclBtnFace\fFont.Charset\u0007\u000fDEFAULT_CHARSET\nFont.Color\u0007\fclWindowText\u000bFont.Height\u0002\u00f5\tFont.Name\u0006\rMS Sans Serif\nFont.Style\u000b\u0000\nKeyPreview\t\u000eOldCreateOrder\b\bPosition\u0007\u000epoScreenCenter\nScreen": 1,
+  "TEditAlign": 1,
+  "TFormSendRawReport": 1,
+  "TFormServiceStart": 1,
+  "TFormTextInfo": 1
+ }
+}

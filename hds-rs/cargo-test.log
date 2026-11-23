@@ -1,0 +1,195 @@
+   Compiling hds-probe-windows v0.1.0 (G:\REA\Hard Disk Sentinel\REA_HDSentinel_Report\hds-rs\crates\hds-probe-windows)
+   Compiling hds-probe-macos v0.1.0 (G:\REA\Hard Disk Sentinel\REA_HDSentinel_Report\hds-rs\crates\hds-probe-macos)
+   Compiling hds-probe-linux v0.1.0 (G:\REA\Hard Disk Sentinel\REA_HDSentinel_Report\hds-rs\crates\hds-probe-linux)
+   Compiling hds-cli v0.1.0 (G:\REA\Hard Disk Sentinel\REA_HDSentinel_Report\hds-rs\crates\hds-cli)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 9.45s
+     Running unittests src\lib.rs (target\debug\build\hds-capture/f3b6e0209bb26e43\out\hds_capture-f3b6e0209bb26e43.exe)
+
+running 5 tests
+test tests::missing_directory_is_an_error ... ok
+test tests::newer_schema_is_rejected ... ok
+test tests::import_scsi_identity ... ok
+test tests::import_real_hds_folder ... ok
+test tests::capture_json_round_trip ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running unittests src\main.rs (target\debug\build\hds-cli/c55e952c4bd0069f\out\hds-c55e952c4bd0069f.exe)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src\lib.rs (target\debug\build\hds-core/93942c60677646bf\out\hds_core-93942c60677646bf.exe)
+
+running 7 tests
+test id::tests::stable_id_falls_back_to_wwn ... ok
+test id::tests::slugify_basic ... ok
+test id::tests::stable_id_hashes_when_no_unique_field ... ok
+test id::tests::stable_id_prefers_serial ... ok
+test model::tests::raw_attribute_assembly_is_little_endian ... ok
+test model::tests::verdict_thresholds ... ok
+test model::tests::smart_data_lookup ... ok
+
+test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src\lib.rs (target\debug\build\hds-history/5cf34cea7a347dd2\out\hds_history-5cf34cea7a347dd2.exe)
+
+running 3 tests
+test tests::newer_schema_is_rejected ... ok
+test tests::record_and_round_trip ... ok
+test tests::save_and_load ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running unittests src\lib.rs (target\debug\build\hds-probe/a0e25ea171296faa\out\hds_probe-a0e25ea171296faa.exe)
+
+running 3 tests
+test tests::missing_drive_is_an_error ... ok
+test tests::mock_probe_round_trip ... ok
+test replay::tests::replay_uses_capture_drives ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src\lib.rs (target\debug\build\hds-probe-linux/c058d9d97e6ad1c8\out\hds_probe_linux-c058d9d97e6ad1c8.exe)
+
+running 1 test
+test tests::probe_name_is_stable ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src\lib.rs (target\debug\build\hds-probe-macos/c6490c0535218e29\out\hds_probe_macos-c6490c0535218e29.exe)
+
+running 1 test
+test tests::probe_name_is_stable ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src\lib.rs (target\debug\build\hds-probe-windows/847d4c10e12235cf\out\hds_probe_windows-847d4c10e12235cf.exe)
+
+running 5 tests
+test ata::tests::identify_task_file_matches_ata ... ok
+test ata::tests::smart_read_data_task_file_matches_ata ... ok
+test ata::tests::smart_thresholds_task_file_matches_ata ... ok
+test tests::elevation_check_never_panics ... ok
+test tests::probe_name_is_stable ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src\lib.rs (target\debug\build\hds-report/7792bc5802f3bee8\out\hds_report-7792bc5802f3bee8.exe)
+
+running 4 tests
+test tests::byte_and_hour_formatting ... ok
+test tests::empty_snapshot_is_renderable ... ok
+test tests::text_contains_core_fields ... ok
+test tests::json_round_trips ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.04s
+
+     Running unittests src\lib.rs (target\debug\build\hds-score/57b36d1a5aecf16a\out\hds_score-57b36d1a5aecf16a.exe)
+
+running 1 test
+test tests::stub_is_honest ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src\lib.rs (target\debug\build\hds-smart/8dedae3914e1f5e9\out\hds_smart-8dedae3914e1f5e9.exe)
+
+running 34 tests
+test ata::tests::smart_page_and_thresholds_merge ... ok
+test ata::tests::identify_parses_synthetic_buffer ... ok
+test ata::tests::real_hdi_identify_fixture ... ok
+test ata::tests::threshold_failure_is_detected ... ok
+test ata::tests::too_short_is_rejected ... ok
+test catalog::tests::catalog_ids_are_unique_and_nonzero ... ok
+test catalog::tests::common_ids_are_known ... ok
+test hds_snapshot::tests::hdd_attr9_matches_hds_report_for_st3500418as ... ok
+test catalog::tests::unknown_id_falls_back ... ok
+test hds_snapshot::tests::dat_matches_hdd_and_report ... ok
+test hds_snapshot::tests::hds_scsi_identity_parses ... ok
+test hds_snapshot::tests::hds_scsi_identity_rejects_short_data ... ok
+test hds_snapshot::tests::real_hdi_fixture_parses ... ok
+test hds_snapshot::tests::real_hdd_snapshot_fixture ... ok
+test hds_snapshot::tests::short_snapshot_is_rejected ... ok
+test hds_snapshot::tests::threshold_breach_is_failing ... ok
+test hds_snapshot::tests::multi_snapshot_file_is_split ... ok
+test nvme::tests::identify_controller_parses_strings ... ok
+test nvme::tests::smart_log_parses_fields ... ok
+test nvme::tests::too_short_is_rejected ... ok
+test nvme::tests::warning_bits_are_named ... ok
+test quirks::tests::model_normalization ... ok
+test quirks::tests::profile_parsing ... ok
+test quirks::tests::samsung_relations ... ok
+test quirks::tests::samsung_sum_encoding_works ... ok
+test quirks::tests::temperature_sanity ... ok
+test scsi::tests::log_sense_parses_parameters ... ok
+test scsi::tests::inquiry_parses_strings ... ok
+test scsi::tests::too_short_is_rejected ... ok
+test scsi::tests::scsi_health_folds_pages ... ok
+test scsi::tests::vpd_serial_and_naa ... ok
+test tests::parse_raw_merges_ata_identify_and_smart ... ok
+test tests::parse_raw_nvme_merges_identity ... ok
+test tests::parse_raw_without_payload_warns_but_succeeds ... ok
+
+test result: ok. 34 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+   Doc-tests hds_capture
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests hds_core
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests hds_history
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests hds_probe
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests hds_probe_linux
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests hds_probe_macos
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests hds_probe_windows
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests hds_report
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests hds_score
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests hds_smart
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+

@@ -1,0 +1,25 @@
+<html>
+<head>
+<link rel="stylesheet" href="default.css" type="text/css">
+<title>Performance calculation</title>
+</head>
+<body bgcolor=white link=black vlink=black alink=black text=black TOPMARGIN=0 MARGINWIDTH=0 MARGINHEIGHT=0 LEFTMARGIN=0 RIGHTMARGIN=0>
+<TABLE border=0 width=100% cellspacing=0 cellpadding=0><tr><td valign=top><table border=0 cellspacing=0 cellpadding=0><tr><td class=box>
+
+<font size=5><p align=left>Performance calculation</font></p>
+
+<p>The performance value of the hard disk can be calculated differently (like the <a href=52_cond.html>health value</a>). The calculation method option on the <a href=30_c_adv.html>advanced options panel</a> defines the method used to calculate performance value also.</p>
+
+<font size=4><p align=left>Analyse data field</font></p>
+
+<p>Hard Disk Sentinel combines different values to determine this value. The raw values of <a href=12_smart.html>performance related S.M.A.R.T. attributes</a> (for example, seek time) affect the overall performance by maximum 25%. The number of data transfer errors (ultra ATA CRC errors) found in the last month may also reduce the performance value by 25%. These transfer errors are not really indicate the problem of the hard disk, but they can decrease the stability and performance of the system.</p>
+
+<p>The rest 50% of the performance value is calculated by examining the currently used DMA transfer mode and the maximum available transfer mode. If the hard disk works only in PIO (programmed I/O) mode, this part of the condition value is 0 instead of 50.</p>
+
+<p>For example: if the transfer rate is only Ultra DMA mode 2 (33 MB/s) instead of its maximum available transfer rate Ultra DMA mode 5 (100 MB/s) but the performance related S.M.A.R.T. attributes are correct and no data transfer errors found in the past month, the overall performance value will be 25 + 25 + (2/5) x 50 = 70 %. In this example, the problem is probably caused by using an old IDE cable with only 40 wires.</p>
+
+<font size=4><p align=left>Analyse vendor specific values</font></p>
+
+<p>If this option is selected, the <a href=12_smart.html>performance-related S.M.A.R.T. attributes</a> are evaluated. All such attributes will have a value calculated between 0 and 100% based on the actual value, the threshold and the theoretical maximum value (the latter is determined by Hard Disk Sentinel based on the manufacturer and model). Multiplying these values will give the overall performance value of the hard disk condition.</p>
+
+<p></p></td></tr></table></html>

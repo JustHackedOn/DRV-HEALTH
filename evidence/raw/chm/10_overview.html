@@ -1,0 +1,28 @@
+<html>
+<head>
+<link rel="stylesheet" href="default.css" type="text/css">
+<title>Overview</title>
+</head>
+<body bgcolor=white link=black vlink=black alink=black text=black TOPMARGIN=0 MARGINWIDTH=0 MARGINHEIGHT=0 LEFTMARGIN=0 RIGHTMARGIN=0>
+<TABLE border=0 width=100% cellspacing=0 cellpadding=0><tr><td valign=top><table border=0 cellspacing=0 cellpadding=0><tr><td class=box>
+
+<font size=5><p align=left>Overview</font></p>
+
+<p>The current <a href=53_perf.html>performance</a> and <a href=52_cond.html>health</a> values of the selected hard disk are displayed.</p>
+
+<p>Below the values, a text description of the current status is displayed. Hard Disk Sentinel analyses the S.M.A.R.T. attributes provided by the disk and by evaluating these values, it creates and displays a textual rating which may contain the number of problems encountered during the lifetime of the hard disk. This includes but not limited to the amount of bad sectors, weak (pending) sectors, spin up problems, data transfer (communication) errors, etc. depending on the device type (hard disk or SSD), connection (IDE/SATA/SCSI/SAS/USB/NVMe M.2 and so). The background color of the text description area (green, yellow, red) indicates the health of the disk. The text area may contain tips to correct the problems (and perform backup if the health suggests that) so it is recommended to read the details.</p>
+
+<p>In the middle, some statistical information like the <a href=54_pot.html>power on time</a> and <b>estimated remaining lifetime</b> values are displayed. The process of measuring and calculating these values is described in the <a href=46_app.html>appendix</a>. In addition, the total start/stop count and/or the total amount of written data may be displayed there, if applicable and the device provides such information.</p>
+
+<p>Some special devices, like industrial (micro) SD cards require special attention and need to first configured for monitoring.
+This procedure is completely safe for stored information and does not affect the operation, capacity of the device in any ways, just tells Hard Disk Sentinel how to perform detection and display of status information. This can be enabled by clicking on  <b>Control device-specific detection</b> below the text description.</p>
+
+<p>At the bottom of the panel, the graphical history of the previously measured disk health values is displayed. Hard Disk Sentinel saves and displays the <b>daily worst (lowest) health value</b> measured every day and these values are displayed on this graph. If the application is used for a longer period, the scroll bar under the graph can be used to scroll to a previous date. By using the small disk icon, the graph can be saved as image (BMP or JPG).</p>
+
+<font size=4><p align=left>Custom health thresholds</font></p>
+
+<center><img src=img_49_h.jpg ALT="Custom health thresholds"></center><br>
+
+<p>Double click on the Health % bar opens the <b>Custom health thresholds</b> window, where it is possible to specify custom yellow (warning) and red (alert) levels for this particular device, which is used when determining if the device should trigger alert (instead of the global thresholds set at <a href=24_c_tti.html>Configuration: Thresholds / tray icon</a> page. These values are useful (for example) to specify different, custom health thresholds for SSDs (where health % decrease is normal) and keep the default health thresholds for hard disks).</p>
+
+<p></p></td></tr></table></html>
