@@ -1,19 +1,17 @@
 [package]
-name = "hds-smart"
+name = "hds-probe"
 version.workspace = true
 edition.workspace = true
 rust-version.workspace = true
 license.workspace = true
-description = "ATA SMART/IDENTIFY, NVMe and SCSI parsers for hds-rs"
+description = "Probe trait, replay backend and snapshot assembly for Rust-DRV"
 
 [dependencies]
 hds-core = { path = "../hds-core" }
+hds-smart = { path = "../hds-smart" }
+hds-capture = { path = "../hds-capture" }
 serde.workspace = true
 thiserror.workspace = true
-base64.workspace = true
-
-[dev-dependencies]
-serde_json.workspace = true
 
 [lints]
 workspace = true

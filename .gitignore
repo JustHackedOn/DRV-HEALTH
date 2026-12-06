@@ -2,8 +2,8 @@
 *.log
 
 # build output
-hds-rs/target/
-target/
+/target/
+**/*.rs.bk
 
 # local snapshot/artefact trees
 home/
@@ -13,6 +13,6 @@ home/
 *.db
 *.db-shm
 *.db-wal
-hds-rs/fixtures/local/
+fixtures/local/
 .env
 .DS_Store

@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="hds-rs/assets/logo-256.png" width="128" height="128" alt="Rust-DRV logo">
+  <img src="assets/logo-256.png" width="128" height="128" alt="Rust-DRV logo">
 </p>
 
 <h1 align="center">Rust-DRV</h1>
@@ -17,7 +17,7 @@
 </p>
 
 <p align="center">
-  <img src="hds-rs/assets/screenshot-overview.png" alt="Rust-DRV overview" width="900">
+  <img src="assets/screenshot-overview.png" alt="Rust-DRV overview" width="900">
 </p>
 
 ## Features
@@ -52,15 +52,14 @@ desktop libraries (`libwayland-client0` or X11, `libxkbcommon0`), loaded at runt
 ## Build from source
 
 ```sh
-cd hds-rs
 cargo build --release          # target/release/rust-drv and target/release/hds
 cargo test --workspace
 ```
 
 On Windows the GNU toolchain needs MinGW-w64 binutils (`dlltool`, `as`, `windres`) on
 `PATH`. Developer notes, architecture and the test plan are in
-[`hds-rs/HANDOVER.md`](hds-rs/HANDOVER.md); the scoring specification is in
-[`hds-rs/docs/scoring.md`](hds-rs/docs/scoring.md).
+[`HANDOVER.md`](HANDOVER.md) and [`docs/development.md`](docs/development.md); the
+scoring specification is in [`docs/scoring.md`](docs/scoring.md).
 
 ## Support the project
 

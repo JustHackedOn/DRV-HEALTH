@@ -1,9 +1,9 @@
-# Rust-DRV — the `hds-rs` workspace
+# Rust-DRV — developer guide
 
 Cross-platform HDD/SSD/NVMe health inspector: SMART, temperature, performance
 score and estimated remaining life, as a desktop app (`rust-drv`) and a CLI
 (`hds`). The project overview, downloads and screenshots are in the
-[top-level README](../README.md).
+[README](../README.md).
 
 This is an independent Rust implementation. It is **not** Hard Disk Sentinel and
 contains no HDS code, assets or language files. The formulas come from the
@@ -11,9 +11,9 @@ static reverse-engineering report that lived in this repository until v0.7.0
 (still in the git history, commit `69c28d9`); `docs/scoring.md` is the
 specification.
 
-**Start here:** [`HANDOVER.md`](HANDOVER.md) — project map, current state, and
+**Start here:** [`HANDOVER.md`](../HANDOVER.md) — project map, current state, and
 the Linux test plan (T1–T10) in one file. The measured results of that plan are
-in [`docs/parity-linux.md`](docs/parity-linux.md).
+in [`parity-linux.md`](parity-linux.md).
 
 ## Status
 

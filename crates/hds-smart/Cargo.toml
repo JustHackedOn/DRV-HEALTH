@@ -1,19 +1,19 @@
 [package]
-name = "hds-report"
+name = "hds-smart"
 version.workspace = true
 edition.workspace = true
 rust-version.workspace = true
 license.workspace = true
-description = "Text and JSON rendering for hds-rs"
+description = "ATA SMART/IDENTIFY, NVMe and SCSI parsers for Rust-DRV"
 
 [dependencies]
 hds-core = { path = "../hds-core" }
-serde_json.workspace = true
+serde.workspace = true
 thiserror.workspace = true
+base64.workspace = true
 
 [dev-dependencies]
-hds-capture = { path = "../hds-capture" }
-hds-smart = { path = "../hds-smart" }
+serde_json.workspace = true
 
 [lints]
 workspace = true

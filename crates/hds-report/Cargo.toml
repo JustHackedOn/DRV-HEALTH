@@ -1,20 +1,19 @@
 [package]
-name = "hds-history"
+name = "hds-report"
 version.workspace = true
 edition.workspace = true
 rust-version.workspace = true
 license.workspace = true
-description = "Per-drive health history storage for hds-rs"
+description = "Text and JSON rendering for Rust-DRV"
 
 [dependencies]
 hds-core = { path = "../hds-core" }
-serde.workspace = true
 serde_json.workspace = true
 thiserror.workspace = true
-time.workspace = true
 
 [dev-dependencies]
-tempfile = "3"
+hds-capture = { path = "../hds-capture" }
+hds-smart = { path = "../hds-smart" }
 
 [lints]
 workspace = true

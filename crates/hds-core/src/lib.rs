@@ -1,4 +1,4 @@
-//! Core data model shared by every hds-rs crate.
+//! Core data model shared by every Rust-DRV crate.
 //!
 //! Nothing in this crate touches hardware. All values are normalized: bytes,
 //! degrees Celsius, hours, days, seconds. JSON output is stable and versioned.

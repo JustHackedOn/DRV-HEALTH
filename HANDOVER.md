@@ -1,4 +1,4 @@
-# Handover guide — hds-rs
+# Handover guide — Rust-DRV
 
 One file to read before touching this project. It explains what the code is,
 where the truth lives, what is already proven, and exactly what to test on
@@ -11,7 +11,7 @@ assistant with no prior context.
 
 ## 1. What this project is
 
-`hds-rs` is a **cross-platform disk health inspector** in Rust: it reads ATA
+Rust-DRV is a **cross-platform disk health inspector** in Rust: it reads ATA
 SMART / NVMe health logs / SCSI log pages and reports
 
 * **health** (0–100 %),
@@ -29,9 +29,14 @@ vendors' binaries**, and no licensing/nag/update logic.
 Two directories matter:
 
 ```
-DRV-HEALTH/                     ← the GitHub repo (product name: Rust-DRV)
+DRV-HEALTH/                     ← the GitHub repo = the Cargo workspace (Rust-DRV)
 ├── README.md                   ← project page: features, downloads, support
-└── hds-rs/                     ← the Rust workspace (the code)  ← you are here
+├── HANDOVER.md                 ← this guide
+├── Cargo.toml, Cargo.lock      ← workspace
+├── crates/                     ← every crate (engine, probes, CLI, GUI)
+├── docs/                       ← scoring spec, parity, development guide
+├── fixtures/                   ← reference data every test uses
+└── assets/                     ← logo sources, icons, screenshot
 ```
 
 The reverse-engineering report (`01..10-*.md`, `RUST-PLAN.md`, `evidence/`)
@@ -98,10 +103,10 @@ Global flags: `--profile hds|modern|raw`, `--json`.
 
 | question | answer |
 |---|---|
-| which formula, which constant? | `hds-rs/docs/scoring.md` — every branch, every guard, every assumption |
+| which formula, which constant? | `docs/scoring.md` — every branch, every guard, every assumption |
 | why do we believe the formula? | report §4.5.3–§4.5.5, §4.7 with function addresses: `git show 69c28d9:04-storage-and-smart-engine.md` |
 | what evidence backs a claim? | evidence table E-01…E-21 (`git show 69c28d9:README.md`) + `evidence/ghidra/` dumps at the same commit |
-| how close are we to HDS? | `hds-rs/docs/parity.md` — measured, with the one open gap |
+| how close are we to HDS? | `docs/parity.md` — measured, with the one open gap |
 | what is left to build? | `RUST-PLAN.md` §11–§13 at `69c28d9`, plus the open items in §8 below |
 
 ### The three health formulas (short form)
@@ -161,7 +166,7 @@ resolution chain with a hard 2…98 °C sanity gate; lifetime is
 curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh -s -- -y --profile minimal
 . "$HOME/.cargo/env"
 
-cd DRV-HEALTH/hds-rs
+cd DRV-HEALTH
 rustc --version          # 1.85+ works; the workspace pins rust-version = 1.85
 cargo build --release -p hds-cli
 ```
@@ -197,7 +202,7 @@ sudo setcap cap_sys_rawio,cap_dac_read_search+ep ./target/release/hds
 ## 6. Linux test plan (run in this order)
 
 Record command, output and verdict for each; put results in a new
-`hds-rs/docs/parity-linux.md`.
+`docs/parity-linux.md`.
 
 ### T1 — build and unit tests (no hardware, must be 100 % green)
 
@@ -336,7 +341,7 @@ means an unstable input (e.g. a counter that moves) or a sorting bug.
 
 ### T10 — record results
 
-Create `hds-rs/docs/parity-linux.md` with: distro, kernel, `lsblk` output,
+Create `docs/parity-linux.md` with: distro, kernel, `lsblk` output,
 drive models, the table from T5, T6 comparison, and every `n/a` with its
 warning. That file is the Linux half of `docs/parity.md`.
 
@@ -399,7 +404,7 @@ warning. That file is the Linux half of `docs/parity.md`.
 
 ```sh
 # everything at once
-cd DRV-HEALTH/hds-rs
+cd DRV-HEALTH
 cargo fmt --all -- --check && \
 cargo clippy --workspace --all-targets -- -D warnings && \
 cargo test --workspace

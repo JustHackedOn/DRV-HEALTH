@@ -1,19 +1,19 @@
 [package]
-name = "hds-score"
+name = "hds-probe-macos"
 version.workspace = true
 edition.workspace = true
 rust-version.workspace = true
 license.workspace = true
-description = "Health, performance, temperature and lifetime scoring for hds-rs"
+description = "macOS raw device backend for Rust-DRV"
 
 [dependencies]
 hds-core = { path = "../hds-core" }
-serde.workspace = true
-thiserror.workspace = true
-
-[dev-dependencies]
-hds-capture = { path = "../hds-capture" }
 hds-smart = { path = "../hds-smart" }
+hds-probe = { path = "../hds-probe" }
+serde_json.workspace = true
+
+[target.'cfg(target_os = "macos")'.dependencies]
+plist = "1"
 
 [lints]
 workspace = true

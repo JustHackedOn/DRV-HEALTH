@@ -4,7 +4,7 @@ version.workspace = true
 edition.workspace = true
 rust-version.workspace = true
 license.workspace = true
-description = "Capture, save, load and replay raw drive payloads for hds-rs"
+description = "Capture, save, load and replay raw drive payloads for Rust-DRV"
 
 [dependencies]
 hds-core = { path = "../hds-core" }

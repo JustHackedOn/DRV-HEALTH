@@ -1,19 +1,20 @@
 [package]
-name = "hds-probe-macos"
+name = "hds-history"
 version.workspace = true
 edition.workspace = true
 rust-version.workspace = true
 license.workspace = true
-description = "macOS raw device backend for hds-rs"
+description = "Per-drive health history storage for Rust-DRV"
 
 [dependencies]
 hds-core = { path = "../hds-core" }
-hds-smart = { path = "../hds-smart" }
-hds-probe = { path = "../hds-probe" }
+serde.workspace = true
 serde_json.workspace = true
+thiserror.workspace = true
+time.workspace = true
 
-[target.'cfg(target_os = "macos")'.dependencies]
-plist = "1"
+[dev-dependencies]
+tempfile = "3"
 
 [lints]
 workspace = true
