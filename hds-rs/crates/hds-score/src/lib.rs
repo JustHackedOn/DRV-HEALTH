@@ -4,6 +4,7 @@
 //!
 //! * [`ScoreProfile::Hds`] — numeric parity with the reverse-engineered HDS
 //!   5.30.8 formulas. Every constant comes from `04-storage-and-smart-engine.md`
+//!   (in the git history at commit `69c28d9`)
 //!   and the Ghidra dumps it cites; the places where an operand could not be
 //!   recovered are listed in `docs/scoring.md` and marked `assumed`.
 //! * [`ScoreProfile::Modern`] — NVMe/SSD-aware scoring built from values the
@@ -35,7 +36,7 @@ use hds_core::{
 };
 
 /// Bumped whenever a score changes for identical input.
-pub const ENGINE_VERSION: &str = "0.6.0+hds-5.30.8";
+pub const ENGINE_VERSION: &str = "0.6.1+hds-5.30.8";
 
 /// Verdict thresholds. HDS turns red below 50 %.
 pub const VERDICT_WARNING_BELOW: u8 = 80;
@@ -246,7 +247,7 @@ mod tests {
 
     #[test]
     fn engine_version_is_stable() {
-        assert_eq!(ENGINE_VERSION, "0.6.0+hds-5.30.8");
+        assert_eq!(ENGINE_VERSION, "0.6.1+hds-5.30.8");
     }
 
     #[test]

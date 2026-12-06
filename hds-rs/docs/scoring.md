@@ -1,7 +1,8 @@
 # Scoring specification (`hds` profile)
 
 Everything here is implemented in `crates/hds-score`. The source of truth is the
-report in `REA_HDSentinel_Report/` — sections §4.5.3 (health), §4.5.4
+reverse-engineering report (removed from the tree for v0.7.0; read it with
+`git show 69c28d9:04-storage-and-smart-engine.md`) — sections §4.5.3 (health), §4.5.4
 (performance), §4.5.5 (lifetime) and §4.7 (temperature) — plus the Ghidra
 listings under `evidence/ghidra/`. `ENGINE_VERSION` in
 `crates/hds-score/src/lib.rs` is bumped whenever a number changes for identical

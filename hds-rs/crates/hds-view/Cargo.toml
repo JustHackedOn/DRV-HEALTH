@@ -1,0 +1,29 @@
+[package]
+name = "hds-view"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+description = "UI-free scan orchestration and view model for the hds desktop window"
+
+[dependencies]
+hds-capture = { path = "../hds-capture" }
+hds-core = { path = "../hds-core" }
+hds-probe = { path = "../hds-probe" }
+hds-score = { path = "../hds-score" }
+hds-smart = { path = "../hds-smart" }
+serde = { workspace = true }
+serde_json = { workspace = true }
+time = { workspace = true }
+
+[target.'cfg(windows)'.dependencies]
+hds-probe-windows = { path = "../hds-probe-windows" }
+
+[target.'cfg(target_os = "linux")'.dependencies]
+hds-probe-linux = { path = "../hds-probe-linux" }
+
+[target.'cfg(target_os = "macos")'.dependencies]
+hds-probe-macos = { path = "../hds-probe-macos" }
+
+[lints]
+workspace = true

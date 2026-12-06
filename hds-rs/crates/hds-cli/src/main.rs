@@ -184,7 +184,10 @@ fn main() -> Result<()> {
 /// unreadable disk never hides the others.
 fn collect_live(profile: ScoreProfile) -> Result<(Capture, Vec<DriveSnapshot>)> {
     let probe = native_probe();
-    let host = HostInfo::current();
+    // `HostInfo::current` cannot know the rights; record what the probe has,
+    // so a capture opened later says whether its SMART reads were privileged.
+    let mut host = HostInfo::current();
+    host.elevated = probe.is_elevated();
     let identities = probe.enumerate().context("enumerating drives")?;
     let mut capture = Capture::new(host.clone());
     let mut snapshots = Vec::with_capacity(identities.len());

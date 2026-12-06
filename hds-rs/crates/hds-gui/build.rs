@@ -1,27 +1,36 @@
-fn main() {
-    let attributes = tauri_build::Attributes::new()
-        .windows_attributes(tauri_build::WindowsAttributes::new().app_manifest(WINDOWS_MANIFEST));
-    tauri_build::try_build(attributes).expect("tauri-build could not configure the app");
-}
+//! Windows: every build embeds the Rust-DRV icon (`assets/rust-drv.ico`), so
+//! Explorer, the taskbar and Alt-Tab show the logo. Release builds also
+//! embed a manifest asking for administrator rights, so one UAC prompt at
+//! launch gives the window raw SMART access. Debug builds leave that out so
+//! `cargo run` and the headless `--snap` tooling work from an ordinary shell
+//! (they then show the "limited" banner instead).
 
-/// The window reads raw devices, so Windows is asked for administrator rights at
-/// launch (one UAC prompt). Without them the SMART tables would be incomplete —
-/// the same reason Linux runs its collector through polkit.
-const WINDOWS_MANIFEST: &str = r#"<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<assembly xmlns="urn:schemas-microsoft-com:asm.v1" manifestVersion="1.0">
-  <assemblyIdentity type="win32" name="io.hds.rs" version="1.0.0.0" processorArchitecture="*"/>
-  <description>hds — drive health</description>
-  <trustInfo xmlns="urn:schemas-microsoft-com:asm.v3">
-    <security>
-      <requestedPrivileges>
-        <requestedExecutionLevel level="requireAdministrator" uiAccess="false"/>
-      </requestedPrivileges>
-    </security>
-  </trustInfo>
-  <dependency>
-    <dependentAssembly>
-      <assemblyIdentity type="win32" name="Microsoft.Windows.Common-Controls" version="6.0.0.0" processorArchitecture="*" publicKeyToken="6595b64144ccf1df" language="*"/>
-    </dependentAssembly>
-  </dependency>
-</assembly>
-"#;
+fn main() {
+    println!("cargo:rerun-if-changed=build.rs");
+    println!("cargo:rerun-if-changed=../../assets/rust-drv.ico");
+    #[cfg(windows)]
+    {
+        use embed_manifest::manifest::ExecutionLevel;
+        use embed_manifest::{embed_manifest, new_manifest};
+
+        if std::env::var("CARGO_CFG_TARGET_OS").as_deref() != Ok("windows") {
+            return;
+        }
+        let dir = std::path::PathBuf::from(std::env::var("CARGO_MANIFEST_DIR").unwrap());
+        let ico = dir.join("../../assets/rust-drv.ico");
+        let out = std::path::PathBuf::from(std::env::var("OUT_DIR").unwrap());
+        let rc = out.join("rust-drv.rc");
+        // windres wants forward slashes inside the script.
+        let ico = ico.to_string_lossy().replace('\\', "/");
+        std::fs::write(&rc, format!("1 ICON \"{ico}\"\n")).expect("writing the icon resource script");
+        embed_resource::compile(&rc, embed_resource::NONE)
+            .manifest_optional()
+            .expect("embedding the Windows icon failed");
+
+        if std::env::var("PROFILE").as_deref() == Ok("release") {
+            let manifest = new_manifest("RustDRV")
+                .requested_execution_level(ExecutionLevel::RequireAdministrator);
+            embed_manifest(manifest).expect("embedding the Windows manifest failed");
+        }
+    }
+}

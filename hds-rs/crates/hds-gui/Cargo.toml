@@ -4,30 +4,24 @@ version.workspace = true
 edition.workspace = true
 rust-version.workspace = true
 license.workspace = true
-description = "Desktop UI for hds-rs: read-only drive health dashboard"
+description = "Rust-DRV: native, read-only drive health dashboard (Rune)"
+
+[[bin]]
+name = "rust-drv"
+path = "src/main.rs"
 
 [dependencies]
 hds-capture = { path = "../hds-capture" }
 hds-core = { path = "../hds-core" }
-hds-probe = { path = "../hds-probe" }
-hds-score = { path = "../hds-score" }
-hds-smart = { path = "../hds-smart" }
+hds-view = { path = "../hds-view" }
+rune = { workspace = true, features = ["native-file-dialog"] }
+rune-kit = { workspace = true }
 serde = { workspace = true }
 serde_json = { workspace = true }
-tauri = { version = "2", features = [] }
-time = { workspace = true }
 
-[target.'cfg(windows)'.dependencies]
-hds-probe-windows = { path = "../hds-probe-windows" }
-
-[target.'cfg(target_os = "linux")'.dependencies]
-hds-probe-linux = { path = "../hds-probe-linux" }
-
-[target.'cfg(target_os = "macos")'.dependencies]
-hds-probe-macos = { path = "../hds-probe-macos" }
-
-[build-dependencies]
-tauri-build = { version = "2", features = [] }
+[target.'cfg(windows)'.build-dependencies]
+embed-manifest = "1.4"
+embed-resource = "3"
 
 [lints]
 workspace = true

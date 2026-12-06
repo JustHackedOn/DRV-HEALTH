@@ -22,18 +22,21 @@ SMART / NVMe health logs / SCSI log pages and reports
 plus the raw evidence behind every number.
 
 It is a *reimplementation of observed behaviour* of **Hard Disk Sentinel 5.30.8
-PRO**, reverse engineered statically in the report that sits next to it
-(`REA_HDSentinel_Report/`). It contains **no HDS code, icons, language files or
+PRO**, reverse engineered statically in a report
+(kept in the git history, see below). It contains **no HDS code, icons, language files or
 vendors' binaries**, and no licensing/nag/update logic.
 
 Two directories matter:
 
 ```
-REA_HDSentinel_Report/
-├── 01..10-*.md, README.md      ← the reverse-engineering report (the "why")
-├── RUST-PLAN.md                ← the build plan (the "how")
+DRV-HEALTH/                     ← the GitHub repo (product name: Rust-DRV)
+├── README.md                   ← project page: features, downloads, support
 └── hds-rs/                     ← the Rust workspace (the code)  ← you are here
 ```
+
+The reverse-engineering report (`01..10-*.md`, `RUST-PLAN.md`, `evidence/`)
+was removed from the tree for v0.7.0 to keep the repo to the project itself.
+It is still in the git history: `git show 69c28d9:04-storage-and-smart-engine.md`.
 
 **Golden rule for the whole project:** never print a number that was not
 derived from evidence. If an input is missing, the score is `None`/`n/a` plus a
@@ -73,7 +76,8 @@ probe (per OS)  →  RawDriveData (raw bytes)  →  parser (hds-smart)  →  Dri
 | `hds-history` | on-disk history/state |
 | `hds-report` | text detail, summary table, JSON |
 | `hds-cli` | the `hds` binary |
-| `hds-gui` | Tauri v2 desktop dashboard (`crates/hds-gui/ui` is a static, bundler-free frontend; the window exposes only `scan` and `load_capture`) |
+| `hds-view` | UI-free scan orchestration (live / capture / Linux polkit collector) and the `GuiScan` view model |
+| `hds-gui` | native Rune desktop dashboard over `hds-view`; scenes for headless `--snap` checks |
 
 ### CLI surface today
 
@@ -95,10 +99,10 @@ Global flags: `--profile hds|modern|raw`, `--json`.
 | question | answer |
 |---|---|
 | which formula, which constant? | `hds-rs/docs/scoring.md` — every branch, every guard, every assumption |
-| why do we believe the formula? | `REA_HDSentinel_Report/04-storage-and-smart-engine.md` §4.5.3–§4.5.5, §4.7, with function addresses |
-| what evidence backs a claim? | `REA_HDSentinel_Report/README.md` evidence table E-01…E-21 + `evidence/ghidra/` dumps |
+| why do we believe the formula? | report §4.5.3–§4.5.5, §4.7 with function addresses: `git show 69c28d9:04-storage-and-smart-engine.md` |
+| what evidence backs a claim? | evidence table E-01…E-21 (`git show 69c28d9:README.md`) + `evidence/ghidra/` dumps at the same commit |
 | how close are we to HDS? | `hds-rs/docs/parity.md` — measured, with the one open gap |
-| what is left to build? | `REA_HDSentinel_Report/RUST-PLAN.md` §11–§13 + progress log |
+| what is left to build? | `RUST-PLAN.md` §11–§13 at `69c28d9`, plus the open items in §8 below |
 
 ### The three health formulas (short form)
 
@@ -142,9 +146,9 @@ resolution chain with a hard 2…98 °C sanity gate; lifetime is
    1.0 constant verified); whether the two bytes are "threshold" and "current"
    is conventional. Every class-2 score carries a note saying so.
 3. **`(1 − v/30)` penalty factor** is read from an FPU constant (`[INF]`).
-4. **Live SMART on this Windows host is impossible** — it is a hypervisor guest
-   (`HypervisorPresent: True`), so every `0xB0` aborts even elevated. Evidence:
-   `hds-rs/fixtures/live/matrix.txt`.
+4. **Live SMART on Windows works** (verified 2026-12-06 on three SATA drives).
+   The old "hypervisor guest" explanation was wrong: the SMART signature
+   `0x4F`/`0xC2` was in the wrong task-file registers. See `docs/parity.md`.
 5. No self-test, no watch/alerts, no GUI yet.
 
 ---
@@ -157,7 +161,7 @@ resolution chain with a hard 2…98 °C sanity gate; lifetime is
 curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh -s -- -y --profile minimal
 . "$HOME/.cargo/env"
 
-cd REA_HDSentinel_Report/hds-rs
+cd DRV-HEALTH/hds-rs
 rustc --version          # 1.85+ works; the workspace pins rust-version = 1.85
 cargo build --release -p hds-cli
 ```
@@ -367,7 +371,7 @@ warning. That file is the Linux half of `docs/parity.md`.
 6. **`hds watch --interval`** — only print changes.
 7. **Packaging**: `cargo-dist` or plain CI artefacts (Windows MSVC+GNU, Linux
    musl static, macOS universal).
-8. **GUI** (last): Tauri over the same `--json` contract; no engine changes.
+8. **GUI**: done as a native Rune window (`hds-gui`); next is history graphs once Part 8 lands.
 
 ---
 
@@ -395,7 +399,7 @@ warning. That file is the Linux half of `docs/parity.md`.
 
 ```sh
 # everything at once
-cd REA_HDSentinel_Report/hds-rs
+cd DRV-HEALTH/hds-rs
 cargo fmt --all -- --check && \
 cargo clippy --workspace --all-targets -- -D warnings && \
 cargo test --workspace
@@ -413,7 +417,7 @@ cargo run -p hds-gui
 |---|---|
 | `docs/scoring.md` | every formula and assumption |
 | `docs/parity.md` | measured agreement with HDS + the open gap |
-| `../../REA_HDSentinel_Report/04-storage-and-smart-engine.md` | the disassembly evidence |
+| `git show 69c28d9:04-storage-and-smart-engine.md` | the disassembly evidence |
 | `crates/hds-score/src/{health,performance,temperature,lifetime,saturation}.rs` | the implementation |
 | `crates/hds-probe-linux/src/{sg,nvme,enumerate}.rs` | Linux hardware access |
 | `fixtures/hds/` | the reference data every test uses |

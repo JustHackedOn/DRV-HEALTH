@@ -18,8 +18,13 @@ const ATA_IDENTIFY: u8 = 0xEC;
 const ATA_SMART: u8 = 0xB0;
 const SMART_READ_DATA: u8 = 0xD0;
 const SMART_READ_THRESHOLDS: u8 = 0xD1;
-const SMART_LBA_LOW: u8 = 0x4F;
-const SMART_LBA_MID: u8 = 0xC2;
+// The SMART command's signature lives in the cylinder registers: LBA Mid
+// (cylinder low) = 0x4F and LBA High (cylinder high) = 0xC2 (ACS-3 §7.43).
+// A drive that does not see it aborts the command (status 0x51, error 0x04).
+// LBA Low (sector number) is 1 by convention, as smartmontools sends it.
+const SMART_LBA_LOW: u8 = 0x01;
+const SMART_LBA_MID: u8 = 0x4F;
+const SMART_LBA_HIGH: u8 = 0xC2;
 
 #[derive(Debug, Default)]
 pub struct AtaPages {
@@ -32,7 +37,7 @@ pub struct AtaPages {
 pub fn read_pages(device: &Device, drive_number: u8) -> AtaPages {
     let mut pages = AtaPages::default();
 
-    match ata_command(device, ATA_IDENTIFY, 0, 0, 0, 0) {
+    match ata_command(device, ATA_IDENTIFY, 0, 0, 0, 0, 0) {
         Ok(data) => pages.identify = Some(data),
         Err(error) => pages.warnings.push(Warning::warn(
             "windows_ata_identify",
@@ -40,10 +45,10 @@ pub fn read_pages(device: &Device, drive_number: u8) -> AtaPages {
         )),
     }
 
-    // SMART goes through the legacy `SMART_RCV_DRIVE_DATA` ioctl first: it is
-    // what HDS itself uses (§4.7) and it is accepted by miniports that abort a
-    // SMART opcode submitted through `IOCTL_ATA_PASS_THROUGH` (observed here as
-    // status 0x51 / error 0x04 on three SATA drives).
+    // SMART goes through the legacy `SMART_RCV_DRIVE_DATA` ioctl first (what
+    // HDS itself uses, §4.7), then `IOCTL_ATA_PASS_THROUGH`. Both need the
+    // 0x4F/0xC2 signature in LBA Mid/High; putting it one register lower made
+    // every SATA drive abort with status 0x51 / error 0x04.
     let mut legacy_error = String::new();
     let smart = smart_legacy(device, drive_number, SMART_READ_DATA)
         .inspect_err(|error| legacy_error = error.to_string())
@@ -54,6 +59,7 @@ pub fn read_pages(device: &Device, drive_number: u8) -> AtaPages {
                 SMART_READ_DATA,
                 SMART_LBA_LOW,
                 SMART_LBA_MID,
+                SMART_LBA_HIGH,
                 1,
             )
         });
@@ -72,6 +78,7 @@ pub fn read_pages(device: &Device, drive_number: u8) -> AtaPages {
             SMART_READ_THRESHOLDS,
             SMART_LBA_LOW,
             SMART_LBA_MID,
+            SMART_LBA_HIGH,
             1,
         )
     });
@@ -104,8 +111,10 @@ fn smart_legacy(device: &Device, drive_number: u8, feature: u8) -> io::Result<Ve
     input[5] = 1;
     input[6] = SMART_LBA_LOW;
     input[7] = SMART_LBA_MID;
-    input[8] = 0;
-    input[9] = 0xA0;
+    input[8] = SMART_LBA_HIGH;
+    // Drive/head: obsolete bits 7 and 5 set, bit 4 selects the slave on a
+    // legacy PATA channel (the old SMARTVSD numbering).
+    input[9] = 0xA0 | ((drive_number & 1) << 4);
     input[10] = ATA_SMART;
     input[12] = drive_number;
 
@@ -130,6 +139,7 @@ fn ata_command(
     features: u8,
     lba_low: u8,
     lba_mid: u8,
+    lba_high: u8,
     sector_count: u8,
 ) -> io::Result<Vec<u8>> {
     // `ATA_PASS_THROUGH_EX` embeds the data buffer by offset, so keep the
@@ -145,7 +155,8 @@ fn ata_command(
         (*header).DataTransferLength = SECTOR as u32;
         (*header).TimeOutValue = 10;
         (*header).DataBufferOffset = HEADER;
-        (*header).CurrentTaskFile = task_file(command, features, sector_count, lba_low, lba_mid);
+        (*header).CurrentTaskFile =
+            task_file(command, features, sector_count, lba_low, lba_mid, lba_high);
     }
 
     // SAFETY: `storage` is a single allocation used as both the input and
@@ -175,13 +186,20 @@ fn ata_command(
 ///
 /// Order: features, sector count, LBA low, LBA mid, LBA high, device,
 /// command, reserved.
-fn task_file(command: u8, features: u8, sector_count: u8, lba_low: u8, lba_mid: u8) -> [u8; 8] {
+fn task_file(
+    command: u8,
+    features: u8,
+    sector_count: u8,
+    lba_low: u8,
+    lba_mid: u8,
+    lba_high: u8,
+) -> [u8; 8] {
     [
         features,
         sector_count,
         lba_low,
         lba_mid,
-        0,
+        lba_high,
         0xA0,
         command,
         0,
@@ -195,16 +213,28 @@ mod tests {
     #[test]
     fn identify_task_file_matches_ata() {
         assert_eq!(
-            task_file(ATA_IDENTIFY, 0, 0, 0, 0),
+            task_file(ATA_IDENTIFY, 0, 0, 0, 0, 0),
             [0, 0, 0, 0, 0, 0xA0, 0xEC, 0]
         );
     }
 
+    /// Regression: the signature was sent in LBA Low/Mid, and real SATA
+    /// drives aborted SMART READ DATA with status 0x51 / error 0x04.
     #[test]
-    fn smart_read_data_task_file_matches_ata() {
+    fn smart_signature_sits_in_lba_mid_and_high() {
+        let tf = task_file(
+            ATA_SMART,
+            SMART_READ_DATA,
+            1,
+            SMART_LBA_LOW,
+            SMART_LBA_MID,
+            SMART_LBA_HIGH,
+        );
+        assert_eq!(tf, [0xD0, 1, 0x01, 0x4F, 0xC2, 0xA0, 0xB0, 0]);
         assert_eq!(
-            task_file(ATA_SMART, SMART_READ_DATA, 1, SMART_LBA_LOW, SMART_LBA_MID),
-            [0xD0, 1, 0x4F, 0xC2, 0, 0xA0, 0xB0, 0]
+            (tf[3], tf[4]),
+            (0x4F, 0xC2),
+            "cylinder low/high carry the signature"
         );
     }
 
@@ -216,9 +246,10 @@ mod tests {
                 SMART_READ_THRESHOLDS,
                 1,
                 SMART_LBA_LOW,
-                SMART_LBA_MID
+                SMART_LBA_MID,
+                SMART_LBA_HIGH
             ),
-            [0xD1, 1, 0x4F, 0xC2, 0, 0xA0, 0xB0, 0]
+            [0xD1, 1, 0x01, 0x4F, 0xC2, 0xA0, 0xB0, 0]
         );
     }
 }

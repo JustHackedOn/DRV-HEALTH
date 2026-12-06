@@ -57,6 +57,22 @@ pub(crate) fn hds_performance(
 fn ata_performance(ctx: &DriveContext<'_>, profile: &ModelProfile) -> PerformanceOutcome {
     let mut outcome = PerformanceOutcome::default();
 
+    // Without a SMART attribute table the pending-sector term would read a
+    // missing attribute 197 as zero and the score would be 75 % of a guess.
+    // A table that exists but lacks 197 is still scored (HDS counts it as 0).
+    if ctx
+        .snapshot
+        .smart
+        .as_ref()
+        .is_none_or(|smart| smart.attributes.is_empty())
+    {
+        outcome.notes.push(
+            "no SMART attribute table was read, so the pending-sector term is unknown and              performance is not computed"
+                .to_string(),
+        );
+        return outcome;
+    }
+
     // No transfer mode at all means the probe could not read IDENTIFY (a raw
     // read without privileges, or a bus that does not report one). The rest of
     // the formula would then add its 25-point baseline and 25-point seek term
@@ -304,11 +320,37 @@ mod tests {
         assert_eq!(outcome.score, Some(100));
     }
 
+    /// Regression: a drive whose SMART read failed scored 80 % because the
+    /// missing attribute 197 was read as zero pending sectors.
+    #[test]
+    fn no_smart_table_means_no_performance_score() {
+        let mut snapshot = snapshot(
+            BusKind::Sata,
+            Vec::new(),
+            Some(TransferMode {
+                current: Some(5),
+                max: Some(6),
+                label: None,
+            }),
+        );
+        let ctx = DriveContext::new(&snapshot);
+        let outcome = hds_performance(&ctx, &ModelProfile::default());
+        assert_eq!(outcome.score, None);
+        assert!(outcome
+            .notes
+            .iter()
+            .any(|n| n.contains("no SMART attribute table")));
+
+        snapshot.smart = None;
+        let ctx = DriveContext::new(&snapshot);
+        assert_eq!(hds_performance(&ctx, &ModelProfile::default()).score, None);
+    }
+
     #[test]
     fn downshifted_mode_loses_half_of_the_base() {
         let snapshot = snapshot(
             BusKind::Sata,
-            Vec::new(),
+            vec![attr(197, 100, 100, 0, 0, 3)],
             Some(TransferMode {
                 current: Some(50),
                 max: Some(100),
@@ -346,7 +388,7 @@ mod tests {
     fn unknown_current_mode_with_a_maximum_scores_zero_base() {
         let snapshot = snapshot(
             BusKind::Sata,
-            Vec::new(),
+            vec![attr(197, 100, 100, 0, 0, 3)],
             Some(TransferMode {
                 current: None,
                 max: Some(100),
@@ -365,7 +407,7 @@ mod tests {
     fn sata_6g_label_pins_the_base_to_fifty() {
         let snapshot = snapshot(
             BusKind::Sata,
-            Vec::new(),
+            vec![attr(197, 100, 100, 0, 0, 3)],
             Some(TransferMode {
                 current: Some(1),
                 max: Some(10),
@@ -384,7 +426,7 @@ mod tests {
     fn ssd_is_capped_at_eighty() {
         let mut snapshot = snapshot(
             BusKind::Sata,
-            Vec::new(),
+            vec![attr(197, 100, 100, 0, 0, 3)],
             Some(TransferMode {
                 current: Some(100),
                 max: Some(100),
@@ -403,7 +445,7 @@ mod tests {
     fn exempt_ssd_keeps_one_hundred() {
         let mut snapshot = snapshot(
             BusKind::Sata,
-            Vec::new(),
+            vec![attr(197, 100, 100, 0, 0, 3)],
             Some(TransferMode {
                 current: Some(100),
                 max: Some(100),

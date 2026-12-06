@@ -104,12 +104,26 @@ this host at all**, and the evidence says it is the host, not the code.
 | …via legacy `SMART_RCV_DRIVE_DATA` (the HDS path, §4.7) | Win32 `1117` (I/O device error) |
 | SMART ENABLE (`0xB0`/`0xD8`) via `SMART_SEND_DRIVE_COMMAND` | Win32 `1117` |
 
-The drive is *ready* (status bit `0x40`) and returns *aborted* (`0x04`) for
-**every** `0xB0` command, including ENABLE, while `0xEC` succeeds. That is the
-signature of a hypervisor-emulated disk: `Win32_ComputerSystem` reports
-`HypervisorPresent: True` on a Gigabyte H81M-DS2V host, so this Windows is a
-guest and its "SATA" disks are virtual. SMART pass-through is simply not
-forwarded to the guest.
+**Correction (2026-12-06): this was a bug in our code, not the host.** Every
+SMART request put the `0x4F`/`0xC2` signature one register too low (LBA Low/Mid
+instead of LBA Mid/High, i.e. cylinder low/high), so the drives aborted the
+command as ATA requires. `HypervisorPresent: True` on this Gigabyte H81M-DS2V
+only means Windows runs with Hyper-V/VBS; the disks are physical. With the
+registers fixed (`crates/hds-probe-windows/src/ata.rs`, regression test
+`smart_signature_sits_in_lba_mid_and_high`), an elevated probe reads SMART data
+and thresholds from all three drives:
+
+| drive | health | perf | temp | power-on |
+|---|---|---|---|---|
+| SK hynix SC311 SATA 256GB | 95 % | 80 % | 31 °C | 1555 d |
+| ST500LM021-1KJ152 | 100 % | 91 % | 31 °C | 754 d |
+| ST4000VX000-2AG166 | 100 % | 91 % | 28 °C | 186 d |
+
+The first two drives are in the HDS fixtures from this same machine (95 % and
+1536 d, and 735 d): same health, 19 more days powered on. The matrix below is
+kept as the record of the buggy run.
+
+Original (wrong) reading, kept for history:
 
 Consequences:
 

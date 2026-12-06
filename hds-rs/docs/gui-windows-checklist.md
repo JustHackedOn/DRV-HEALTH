@@ -1,4 +1,4 @@
-# `hds-gui` on Windows — manual UAC checklist
+# Rust-DRV (`hds-gui`) on Windows — manual UAC checklist
 
 The Windows side of the elevation work cannot be exercised on this Linux host, so
 this is the short list to run once on a real Windows machine. Everything here is
@@ -13,7 +13,8 @@ engine and is already covered by the Linux tests and the fixture parity test.
 <requestedExecutionLevel level="requireAdministrator" uiAccess="false"/>
 ```
 
-so Windows shows one UAC prompt when the app starts. Once started, the window is
+in **release** builds only (via the `embed-manifest` crate), so Windows shows one
+UAC prompt when the app starts. Debug builds carry no such manifest. Once started, the window is
 already elevated and `scan` reads raw devices in-process — the Linux
 `pkexec` collector (`--elevated-scan`) is not used on Windows at all.
 
@@ -49,16 +50,16 @@ below).
    rustup target add x86_64-pc-windows-msvc
    cargo build --release -p hds-gui
    ```
-   Expect `target\release\hds-gui.exe`, no build-script error.
+   Expect `target\release\rust-drv.exe`, no build-script error.
 
 3. **Manifest is embedded**
    ```
-   mt.exe -inputresource:target\release\hds-gui.exe;#1 -out:extracted.manifest
+   mt.exe -inputresource:target\release\rust-drv.exe;#1 -out:extracted.manifest
    ```
-   or Sysinternals `sigcheck -m hds-gui.exe`. Expect `level="requireAdministrator"`.
+   or Sysinternals `sigcheck -m rust-drv.exe`. Expect `level="requireAdministrator"`.
 
 4. **UAC prompt at launch**
-   Run `hds-gui.exe` (e.g. from Explorer or an admin-free shell). Expect one UAC
+   Run `rust-drv.exe` (e.g. from Explorer or an admin-free shell). Expect one UAC
    dialog, shield icon, publisher shown as unsigned/unknown for a local build.
    No window appears before this prompt.
 
@@ -67,7 +68,7 @@ below).
 
 6. **Accepting UAC starts an elevated window**
    Run again, click **Yes**. Task Manager → Details → add the **Elevated**
-   column → `hds-gui.exe` shows **Yes**.
+   column → `rust-drv.exe` shows **Yes**.
 
 7. **Exact data, no banner**
    In the window: real percentages, ring says a number (not `n/a`), temperature

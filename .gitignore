@@ -1,3 +1,6 @@
+# logs
+*.log
+
 # build output
 hds-rs/target/
 target/

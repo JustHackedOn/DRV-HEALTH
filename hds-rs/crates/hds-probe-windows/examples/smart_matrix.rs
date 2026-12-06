@@ -65,8 +65,18 @@ fn open(path: &str) -> HANDLE {
 }
 
 #[cfg(windows)]
-fn task_file(command: u8, features: u8, count: u8, lba_low: u8, lba_mid: u8) -> [u8; 8] {
-    [features, count, lba_low, lba_mid, 0, 0xA0, command, 0]
+/// Order: features, count, LBA low, LBA mid, LBA high, device, command, reserved.
+fn task_file(
+    command: u8,
+    features: u8,
+    count: u8,
+    lba_low: u8,
+    lba_mid: u8,
+    lba_high: u8,
+) -> [u8; 8] {
+    [
+        features, count, lba_low, lba_mid, lba_high, 0xA0, command, 0,
+    ]
 }
 
 /// ATA pass-through in place (header + 512-byte payload in one buffer).
@@ -158,9 +168,10 @@ fn legacy(handle: HANDLE, drive: u8, feature: u8, send: bool) -> Result<u64, Str
     input[0..4].copy_from_slice(&(SECTOR as u32).to_le_bytes());
     input[4] = feature;
     input[5] = 1;
-    input[6] = 0x4F;
-    input[7] = 0xC2;
-    input[8] = 0;
+    // SMART signature: cylinder low 0x4F, cylinder high 0xC2.
+    input[6] = 1;
+    input[7] = 0x4F;
+    input[8] = 0xC2;
     input[9] = 0xA0;
     input[10] = 0xB0;
     input[12] = drive;
@@ -206,13 +217,13 @@ fn main() {
         println!("--- drive {index} ({path}) ---");
         let handle = open(path);
 
-        let identify = task_file(0xEC, 0, 0, 0, 0);
+        let identify = task_file(0xEC, 0, 0, 0, 0, 0);
         println!(
             "identify pass-through      : {:?}",
             pass_through(handle, IOCTL_ATA_PASS_THROUGH, identify, true)
         );
 
-        let smart = task_file(0xB0, 0xD0, 1, 0x4F, 0xC2);
+        let smart = task_file(0xB0, 0xD0, 1, 0x01, 0x4F, 0xC2);
         println!(
             "smart  pass-through drdy   : {:?}",
             pass_through(handle, IOCTL_ATA_PASS_THROUGH, smart, true)
