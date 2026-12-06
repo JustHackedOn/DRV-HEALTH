@@ -1,0 +1,6 @@
+# Rust sources and configs stay LF on every OS (rustfmt newline_style = "Unix").
+*.rs   text eol=lf
+*.toml text eol=lf
+*.md   text eol=lf
+*.yml  text eol=lf
+*.json text eol=lf
