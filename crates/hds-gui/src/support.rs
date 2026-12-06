@@ -23,9 +23,15 @@ pub fn card(l: &Look) -> El {
         .accent_fill(col().size(52.0, 52.0).radius(16.0).center())
         .shadow(6.0, 24.0, l.accent.alpha(0.45))
         .child(text("★").font(ty::H1).color(rune::Color::WHITE));
-    let star = primary_button(l, "support/star", "★  Star the repo", false, |_: &mut State, tx| {
-        open(tx, REPO_URL);
-    })
+    let star = primary_button(
+        l,
+        "support/star",
+        "★  Star the repo",
+        false,
+        |_: &mut State, tx| {
+            open(tx, REPO_URL);
+        },
+    )
     .w(200.0);
     let follow = ghost_button(
         l,
@@ -33,9 +39,14 @@ pub fn card(l: &Look) -> El {
         &format!("Follow @{GITHUB_USER}"),
         |_: &mut State, tx| open(tx, PROFILE_URL),
     );
-    let issues = ghost_button(l, "support/issues", "Report an issue", |_: &mut State, tx| {
-        open(tx, ISSUES_URL);
-    });
+    let issues = ghost_button(
+        l,
+        "support/issues",
+        "Report an issue",
+        |_: &mut State, tx| {
+            open(tx, ISSUES_URL);
+        },
+    );
     let sheen = l.accent.alpha(if l.dark { 0.14 } else { 0.10 });
     l.glass(col(), 16.0)
         .key("support")
@@ -110,5 +121,9 @@ pub fn sidebar_link(l: &Look) -> El {
                 .child(text("★").font(ty::BODY).color(l.warn))
                 .child(text("Star on GitHub").font(ty::SMALL_STRONG).color(l.text)),
         )
-        .child(text(format!("@{GITHUB_USER}")).font(ty::SMALL).color(l.faint))
+        .child(
+            text(format!("@{GITHUB_USER}"))
+                .font(ty::SMALL)
+                .color(l.faint),
+        )
 }

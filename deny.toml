@@ -1,0 +1,37 @@
+# cargo-deny policy, checked by the `audit` job in .github/workflows/ci.yml.
+
+[advisories]
+# Unmaintained/yanked crates stay warnings; known vulnerabilities fail the job.
+yanked = "warn"
+
+[licenses]
+# Every licence in the current dependency tree, all OSI-approved and compatible
+# with shipping Rust-DRV under MIT OR Apache-2.0. MPL-2.0 is file-level copyleft
+# (symphonia, pulled in by Rune's media stack) and does not affect our code.
+allow = [
+    "MIT",
+    "MIT-0",
+    "Apache-2.0",
+    "Apache-2.0 WITH LLVM-exception",
+    "BSD-2-Clause",
+    "BSD-3-Clause",
+    "BSL-1.0",
+    "ISC",
+    "Zlib",
+    "0BSD",
+    "CC0-1.0",
+    "Unlicense",
+    "Unicode-3.0",
+    "MPL-2.0",
+]
+confidence-threshold = 0.9
+
+[bans]
+multiple-versions = "allow"
+wildcards = "allow"
+
+[sources]
+unknown-registry = "deny"
+unknown-git = "deny"
+# Rune is used from git at a pinned revision (see [patch.crates-io] in Cargo.toml).
+allow-git = ["https://github.com/anomalyco/rune"]

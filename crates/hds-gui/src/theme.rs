@@ -216,7 +216,11 @@ impl Look {
             el().size(d, d).absolute(x, y).radial_gradient(
                 [0.5, 0.5],
                 d / 2.0,
-                [(0.0, c.alpha(a)), (0.55, c.alpha(a * 0.35)), (1.0, c.alpha(0.0))],
+                [
+                    (0.0, c.alpha(a)),
+                    (0.55, c.alpha(a * 0.35)),
+                    (1.0, c.alpha(0.0)),
+                ],
             )
         };
         el().size(w, h)
@@ -357,9 +361,7 @@ impl FontChoice {
 pub mod ty {
     use super::TextStyle;
 
-    pub const DISPLAY: TextStyle = TextStyle::new(38.0, 700.0)
-        .features("tnum")
-        .tracking(-0.8);
+    pub const DISPLAY: TextStyle = TextStyle::new(38.0, 700.0).features("tnum").tracking(-0.8);
     pub const H1: TextStyle = TextStyle::new(26.0, 700.0).tracking(-0.5);
     pub const H2: TextStyle = TextStyle::new(15.0, 620.0).tracking(-0.1);
     pub const BODY: TextStyle = TextStyle::new(13.0, 420.0);
@@ -367,9 +369,7 @@ pub mod ty {
     pub const SMALL: TextStyle = TextStyle::new(12.0, 420.0);
     pub const SMALL_STRONG: TextStyle = TextStyle::new(12.0, 620.0);
     pub const CAPS: TextStyle = TextStyle::new(10.5, 680.0).tracking(0.9);
-    pub const METRIC: TextStyle = TextStyle::new(24.0, 700.0)
-        .features("tnum")
-        .tracking(-0.4);
+    pub const METRIC: TextStyle = TextStyle::new(24.0, 700.0).features("tnum").tracking(-0.4);
     pub const NUM: TextStyle = TextStyle::new(12.5, 560.0).features("tnum");
     pub const MONO: TextStyle = TextStyle::new(12.0, 420.0).mono();
 }

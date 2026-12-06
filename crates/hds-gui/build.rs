@@ -22,7 +22,8 @@ fn main() {
         let rc = out.join("rust-drv.rc");
         // windres wants forward slashes inside the script.
         let ico = ico.to_string_lossy().replace('\\', "/");
-        std::fs::write(&rc, format!("1 ICON \"{ico}\"\n")).expect("writing the icon resource script");
+        std::fs::write(&rc, format!("1 ICON \"{ico}\"\n"))
+            .expect("writing the icon resource script");
         embed_resource::compile(&rc, embed_resource::NONE)
             .manifest_optional()
             .expect("embedding the Windows icon failed");

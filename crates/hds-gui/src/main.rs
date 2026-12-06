@@ -17,9 +17,9 @@ mod settings;
 mod sidebar;
 mod smart;
 mod sound;
+mod state;
 mod support;
 mod systray;
-mod state;
 mod theme;
 mod widgets;
 
@@ -111,10 +111,7 @@ fn fixture_scene(s: &mut State) {
         return;
     };
     let n = NEXT.fetch_add(1, std::sync::atomic::Ordering::Relaxed);
-    let path = std::env::temp_dir().join(format!(
-        "hds-gui-scene-{}-{n}.json",
-        std::process::id()
-    ));
+    let path = std::env::temp_dir().join(format!("hds-gui-scene-{}-{n}.json", std::process::id()));
     if capture.save(&path).is_ok() {
         s.load_now(&path);
         let _ = std::fs::remove_file(&path);
@@ -199,8 +196,15 @@ fn headless_run() -> bool {
     std::env::args().any(|a| {
         matches!(
             a.as_str(),
-            "--snap" | "--scene" | "--tree" | "--script" | "--list-scenes" | "--trace" | "--strip"
-                | "--video" | "--html"
+            "--snap"
+                | "--scene"
+                | "--tree"
+                | "--script"
+                | "--list-scenes"
+                | "--trace"
+                | "--strip"
+                | "--video"
+                | "--html"
         )
     })
 }

@@ -160,7 +160,9 @@ pub fn load() -> &'static Prefs {
             .and_then(|p| std::fs::read_to_string(p).ok())
             .and_then(|text| serde_json::from_str::<Prefs>(&text).ok())
             .unwrap_or_default();
-        *LAST.lock().unwrap_or_else(std::sync::PoisonError::into_inner) = Some(prefs.clone());
+        *LAST
+            .lock()
+            .unwrap_or_else(std::sync::PoisonError::into_inner) = Some(prefs.clone());
         prefs
     })
 }
@@ -176,7 +178,9 @@ pub fn save_if_changed(s: &State) {
         return;
     }
     let now = Prefs::of(s);
-    let mut last = LAST.lock().unwrap_or_else(std::sync::PoisonError::into_inner);
+    let mut last = LAST
+        .lock()
+        .unwrap_or_else(std::sync::PoisonError::into_inner);
     if last.as_ref() == Some(&now) {
         return;
     }
@@ -217,7 +221,9 @@ mod tests {
         let text = serde_json::to_string(&Prefs::of(&s)).unwrap();
 
         let mut back = State::default();
-        serde_json::from_str::<Prefs>(&text).unwrap().apply(&mut back);
+        serde_json::from_str::<Prefs>(&text)
+            .unwrap()
+            .apply(&mut back);
         assert_eq!(Prefs::of(&back), Prefs::of(&s));
     }
 

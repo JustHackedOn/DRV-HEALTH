@@ -123,7 +123,11 @@ fn summary(scan: &GuiScan, l: &Look) -> El {
                 row()
                     .gap(8.0)
                     .items_center()
-                    .child(el().size(8.0, 8.0).radius(4.0).fill(color).shadow(0.0, 8.0, color.alpha(0.6)))
+                    .child(el().size(8.0, 8.0).radius(4.0).fill(color).shadow(
+                        0.0,
+                        8.0,
+                        color.alpha(0.6),
+                    ))
                     .child(caps(l, label)),
             )
             .child(text(value).font(ty::METRIC).color(l.text))
@@ -226,7 +230,11 @@ fn empty(s: &State, l: &Look) -> El {
     let scan = primary_button(
         l,
         "empty/scan",
-        if busy { "Scanning…" } else { "Scan this machine" },
+        if busy {
+            "Scanning…"
+        } else {
+            "Scan this machine"
+        },
         busy,
         |s: &mut State, _| s.request(Source::Live),
     )

@@ -35,7 +35,9 @@ fn with_tray(f: impl FnOnce(&Tray)) {
 
 /// Whether a tray icon is up (so closing the window may hide to it).
 pub fn present() -> bool {
-    TRAY.lock().unwrap_or_else(PoisonError::into_inner).is_some()
+    TRAY.lock()
+        .unwrap_or_else(PoisonError::into_inner)
+        .is_some()
 }
 
 /// Put the icon up and start the scheduler. Call once for a real window.
@@ -116,7 +118,11 @@ fn menu() -> Vec<TrayItem> {
             ScanEvery::Off => "Auto-scan: off".to_string(),
             _ => format!("Auto-scan every {}", ScanEvery::LABELS[i]),
         };
-        items.push(TrayItem::check(format!("every/{i}"), label, e.minutes() == every));
+        items.push(TrayItem::check(
+            format!("every/{i}"),
+            label,
+            e.minutes() == every,
+        ));
     }
     items.push(TrayItem::Separator);
     items.push(TrayItem::check(
@@ -195,7 +201,11 @@ pub fn summary(scan: &GuiScan) -> (String, bool) {
     let count = |v: &str| scan.drives.iter().filter(|d| d.verdict == v).count();
     let (critical, warning, healthy) = (count("critical"), count("warning"), count("healthy"));
     let n = scan.drives.len();
-    let drives = if n == 1 { "1 drive".to_string() } else { format!("{n} drives") };
+    let drives = if n == 1 {
+        "1 drive".to_string()
+    } else {
+        format!("{n} drives")
+    };
     let state = if critical + warning > 0 {
         let mut parts = Vec::new();
         if critical > 0 {
@@ -240,7 +250,10 @@ mod tests {
         crate::fixture_scene(&mut s);
         let (tip, alert) = summary(s.scan.as_ref().unwrap());
         assert!(alert);
-        assert!(tip.starts_with("Rust-DRV") && tip.contains("7 drives") && tip.contains("1 critical"), "{tip}");
+        assert!(
+            tip.starts_with("Rust-DRV") && tip.contains("7 drives") && tip.contains("1 critical"),
+            "{tip}"
+        );
         assert!(tip.chars().count() <= 127);
     }
 

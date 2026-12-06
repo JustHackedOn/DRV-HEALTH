@@ -108,34 +108,37 @@ struct Voice {
     at_ms: f32,
 }
 
+/// `Voice` in table order: glide `f0`→`f1` Hz, length, decay, gain, delay.
+const fn voice(f0: f32, f1: f32, ms: f32, tau_ms: f32, gain: f32, at_ms: f32) -> Voice {
+    Voice {
+        f0,
+        f1,
+        ms,
+        tau_ms,
+        gain,
+        at_ms,
+    }
+}
+
 fn synth(sound: Sound, rate: u32) -> Vec<f32> {
     let (voices, click): (&[Voice], f32) = match sound {
-        Sound::Tap => (
-            &[Voice { f0: 230.0, f1: 120.0, ms: 45.0, tau_ms: 11.0, gain: 1.0, at_ms: 0.0 }],
-            0.35,
-        ),
-        Sound::Select => (
-            &[Voice { f0: 1250.0, f1: 900.0, ms: 32.0, tau_ms: 7.0, gain: 0.55, at_ms: 0.0 }],
-            0.20,
-        ),
+        Sound::Tap => (&[voice(230.0, 120.0, 45.0, 11.0, 1.0, 0.0)], 0.35),
+        Sound::Select => (&[voice(1250.0, 900.0, 32.0, 7.0, 0.55, 0.0)], 0.20),
         Sound::Toggle => (
             &[
-                Voice { f0: 660.0, f1: 620.0, ms: 40.0, tau_ms: 10.0, gain: 0.55, at_ms: 0.0 },
-                Voice { f0: 990.0, f1: 940.0, ms: 55.0, tau_ms: 14.0, gain: 0.50, at_ms: 38.0 },
+                voice(660.0, 620.0, 40.0, 10.0, 0.55, 0.0),
+                voice(990.0, 940.0, 55.0, 14.0, 0.50, 38.0),
             ],
             0.15,
         ),
         Sound::Confirm => (
             &[
-                Voice { f0: 520.0, f1: 560.0, ms: 60.0, tau_ms: 16.0, gain: 0.55, at_ms: 0.0 },
-                Voice { f0: 780.0, f1: 840.0, ms: 90.0, tau_ms: 26.0, gain: 0.55, at_ms: 55.0 },
+                voice(520.0, 560.0, 60.0, 16.0, 0.55, 0.0),
+                voice(780.0, 840.0, 90.0, 26.0, 0.55, 55.0),
             ],
             0.20,
         ),
-        Sound::Close => (
-            &[Voice { f0: 420.0, f1: 260.0, ms: 50.0, tau_ms: 12.0, gain: 0.7, at_ms: 0.0 }],
-            0.25,
-        ),
+        Sound::Close => (&[voice(420.0, 260.0, 50.0, 12.0, 0.7, 0.0)], 0.25),
     };
     let sr = rate as f32;
     let len_ms = voices
@@ -195,10 +198,16 @@ mod tests {
             Sound::Close,
         ] {
             let pcm = synth(sound, RATE);
-            assert!(pcm.len() < RATE as usize / 5, "{sound:?} longer than 200 ms");
+            assert!(
+                pcm.len() < RATE as usize / 5,
+                "{sound:?} longer than 200 ms"
+            );
             assert!(pcm.iter().all(|s| s.abs() <= 1.0));
             assert!(pcm.iter().any(|s| s.abs() > 0.01), "{sound:?} is silent");
-            assert!(pcm.last().unwrap().abs() < 0.01, "{sound:?} ends in a click");
+            assert!(
+                pcm.last().unwrap().abs() < 0.01,
+                "{sound:?} ends in a click"
+            );
         }
     }
 }

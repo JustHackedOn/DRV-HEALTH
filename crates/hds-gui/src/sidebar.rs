@@ -36,15 +36,12 @@ fn brand(l: &Look) -> El {
         .child(
             col()
                 .gap(1.0)
-                .child(
-                    text("Rust-DRV")
-                        .font(ty::H2)
-                        .color(l.text)
-                        .text_gradient(rune::Gradient::linear(
-                            std::f32::consts::FRAC_PI_2,
-                            [(0.0, l.text), (1.0, l.accent)],
-                        )),
-                )
+                .child(text("Rust-DRV").font(ty::H2).color(l.text).text_gradient(
+                    rune::Gradient::linear(
+                        std::f32::consts::FRAC_PI_2,
+                        [(0.0, l.text), (1.0, l.accent)],
+                    ),
+                ))
                 .child(text("Drive health · SMART").font(ty::SMALL).color(l.faint)),
         )
 }
@@ -115,7 +112,11 @@ fn nav_item(l: &Look, key: String, active: bool, page: Page, body: El) -> El {
                 rune::Color::TRANSPARENT
             },
         )
-        .hover_fill(if active { l.accent.alpha(0.18) } else { l.hover })
+        .hover_fill(if active {
+            l.accent.alpha(0.18)
+        } else {
+            l.hover
+        })
         .on_press(move |s: &mut State| {
             if s.page != page {
                 crate::sound::play(crate::sound::Sound::Select);

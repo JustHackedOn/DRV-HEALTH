@@ -80,7 +80,11 @@ fn swatch(l: &Look, p: Preset, active: bool) -> El {
         .radial_gradient(
             [0.78, 0.15],
             [150.0, 90.0],
-            [(0.0, a.alpha(0.55)), (0.6, b.alpha(0.18)), (1.0, b.alpha(0.0))],
+            [
+                (0.0, a.alpha(0.55)),
+                (0.6, b.alpha(0.18)),
+                (1.0, b.alpha(0.0)),
+            ],
         )
         .border(1.0, ink.alpha(0.10))
         .clip_rounded(10.0)
@@ -107,7 +111,11 @@ fn swatch(l: &Look, p: Preset, active: bool) -> El {
         .gap(10.0)
         .padding(10.0)
         .radius(14.0)
-        .fill(if active { a.alpha(0.10) } else { l.hover.alpha(0.0) })
+        .fill(if active {
+            a.alpha(0.10)
+        } else {
+            l.hover.alpha(0.0)
+        })
         .border(
             if active { 1.5 } else { 1.0 },
             if active { a.alpha(0.75) } else { l.card_border },
